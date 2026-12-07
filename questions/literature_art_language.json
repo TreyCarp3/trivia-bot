@@ -1,0 +1,1861 @@
+[
+ {
+  "text": "Who wrote the novel Pride and Prejudice?",
+  "choices": [
+   "Charlotte Brontë",
+   "Jane Austen",
+   "George Eliot",
+   "Mary Shelley"
+  ],
+  "answer": "Jane Austen",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Moby-Dick, what is the name of the captain obsessed with hunting the white whale?",
+  "choices": [
+   "Nemo",
+   "Hook",
+   "Ahab",
+   "Bligh"
+  ],
+  "answer": "Ahab",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote the dystopian novel Nineteen Eighty-Four?",
+  "choices": [
+   "H.G. Wells",
+   "Ray Bradbury",
+   "Aldous Huxley",
+   "George Orwell"
+  ],
+  "answer": "George Orwell",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote The Great Gatsby?",
+  "choices": [
+   "John Steinbeck",
+   "F. Scott Fitzgerald",
+   "Ernest Hemingway",
+   "William Faulkner"
+  ],
+  "answer": "F. Scott Fitzgerald",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who is the narrator of The Great Gatsby?",
+  "choices": [
+   "Jay Gatsby",
+   "Nick Carraway",
+   "Tom Buchanan",
+   "George Wilson"
+  ],
+  "answer": "Nick Carraway",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote To Kill a Mockingbird?",
+  "choices": [
+   "Truman Capote",
+   "Carson McCullers",
+   "Harper Lee",
+   "Flannery O'Connor"
+  ],
+  "answer": "Harper Lee",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In To Kill a Mockingbird, what is the nickname of Atticus Finch's daughter, the narrator?",
+  "choices": [
+   "Boo",
+   "Dill",
+   "Scout",
+   "Jem"
+  ],
+  "answer": "Scout",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What was the real name of the author known as Mark Twain?",
+  "choices": [
+   "Eric Blair",
+   "William Sydney Porter",
+   "Charles Dodgson",
+   "Samuel Clemens"
+  ],
+  "answer": "Samuel Clemens",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Victorian novelist published under the pen name George Eliot?",
+  "choices": [
+   "Mary Ann Evans",
+   "Anne Brontë",
+   "Elizabeth Gaskell",
+   "Charlotte Brontë"
+  ],
+  "answer": "Mary Ann Evans",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote The Hobbit?",
+  "choices": [
+   "Philip Pullman",
+   "C.S. Lewis",
+   "Terry Pratchett",
+   "J.R.R. Tolkien"
+  ],
+  "answer": "J.R.R. Tolkien",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In The Lord of the Rings, who is Frodo's loyal gardener and companion?",
+  "choices": [
+   "Bilbo Baggins",
+   "Samwise Gamgee",
+   "Peregrin Took",
+   "Meriadoc Brandybuck"
+  ],
+  "answer": "Samwise Gamgee",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote The Wonderful Wizard of Oz?",
+  "choices": [
+   "L. Frank Baum",
+   "Lewis Carroll",
+   "E. Nesbit",
+   "Edgar Rice Burroughs"
+  ],
+  "answer": "L. Frank Baum",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote the novel Frankenstein?",
+  "choices": [
+   "Percy Bysshe Shelley",
+   "Bram Stoker",
+   "Mary Shelley",
+   "Ann Radcliffe"
+  ],
+  "answer": "Mary Shelley",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote The Picture of Dorian Gray?",
+  "choices": [
+   "Henry James",
+   "Thomas Hardy",
+   "Robert Louis Stevenson",
+   "Oscar Wilde"
+  ],
+  "answer": "Oscar Wilde",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which author created the detective Sherlock Holmes?",
+  "choices": [
+   "Wilkie Collins",
+   "Agatha Christie",
+   "Arthur Conan Doyle",
+   "G.K. Chesterton"
+  ],
+  "answer": "Arthur Conan Doyle",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "At what London address did Sherlock Holmes live?",
+  "choices": [
+   "10 Downing Street",
+   "32 Windsor Gardens",
+   "4 Privet Drive",
+   "221B Baker Street"
+  ],
+  "answer": "221B Baker Street",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is the name of Agatha Christie's famous Belgian detective?",
+  "choices": [
+   "Jules Maigret",
+   "Philip Marlowe",
+   "Hercule Poirot",
+   "Auguste Dupin"
+  ],
+  "answer": "Hercule Poirot",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Agatha Christie's novels, in which English village does Miss Marple live?",
+  "choices": [
+   "Cabot Cove",
+   "St. Mary Mead",
+   "Little Whinging",
+   "Grantchester"
+  ],
+  "answer": "St. Mary Mead",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In which Italian city is Shakespeare's Romeo and Juliet set?",
+  "choices": [
+   "Florence",
+   "Padua",
+   "Venice",
+   "Verona"
+  ],
+  "answer": "Verona",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Shakespeare's Othello, which character schemes to make Othello jealous?",
+  "choices": [
+   "Roderigo",
+   "Cassio",
+   "Brabantio",
+   "Iago"
+  ],
+  "answer": "Iago",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In which English town was William Shakespeare born?",
+  "choices": [
+   "Bath",
+   "Oxford",
+   "Canterbury",
+   "Stratford-upon-Avon"
+  ],
+  "answer": "Stratford-upon-Avon",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Shakespeare play features the magician Prospero and the spirit Ariel?",
+  "choices": [
+   "A Midsummer Night's Dream",
+   "The Tempest",
+   "As You Like It",
+   "Twelfth Night"
+  ],
+  "answer": "The Tempest",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In A Midsummer Night's Dream, which character is given the head of a donkey?",
+  "choices": [
+   "Bottom",
+   "Puck",
+   "Oberon",
+   "Lysander"
+  ],
+  "answer": "Bottom",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "How many lines does a traditional sonnet have?",
+  "choices": [
+   "16",
+   "14",
+   "10",
+   "12"
+  ],
+  "answer": "14",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "How many syllables does a traditional haiku have in total?",
+  "choices": [
+   "14",
+   "19",
+   "21",
+   "17"
+  ],
+  "answer": "17",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "How many metrical feet are in a line of iambic pentameter?",
+  "choices": [
+   "4",
+   "6",
+   "5",
+   "10"
+  ],
+  "answer": "5",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which ancient Greek poet is credited with the Iliad and the Odyssey?",
+  "choices": [
+   "Sophocles",
+   "Virgil",
+   "Ovid",
+   "Homer"
+  ],
+  "answer": "Homer",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is the name of the Cyclops blinded by Odysseus?",
+  "choices": [
+   "Polyphemus",
+   "Cerberus",
+   "Typhon",
+   "Argus"
+  ],
+  "answer": "Polyphemus",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote the novel Don Quixote?",
+  "choices": [
+   "Lope de Vega",
+   "Jorge Luis Borges",
+   "Gabriel García Márquez",
+   "Miguel de Cervantes"
+  ],
+  "answer": "Miguel de Cervantes",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is the name of Don Quixote's loyal squire?",
+  "choices": [
+   "Dulcinea",
+   "Sancho Panza",
+   "Rocinante",
+   "Lazarillo"
+  ],
+  "answer": "Sancho Panza",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is the surname of the protagonist of Dostoevsky's Crime and Punishment?",
+  "choices": [
+   "Oblomov",
+   "Karamazov",
+   "Raskolnikov",
+   "Vronsky"
+  ],
+  "answer": "Raskolnikov",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote the novel Les Misérables?",
+  "choices": [
+   "Victor Hugo",
+   "Alexandre Dumas",
+   "Émile Zola",
+   "Gustave Flaubert"
+  ],
+  "answer": "Victor Hugo",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Les Misérables, which police inspector relentlessly pursues Jean Valjean?",
+  "choices": [
+   "Marius",
+   "Thénardier",
+   "Enjolras",
+   "Javert"
+  ],
+  "answer": "Javert",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which young Gascon travels to Paris hoping to join the king's Musketeers in The Three Musketeers?",
+  "choices": [
+   "Jean Valjean",
+   "d'Artagnan",
+   "Cyrano de Bergerac",
+   "Edmond Dantès"
+  ],
+  "answer": "d'Artagnan",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote the novel Madame Bovary?",
+  "choices": [
+   "Stendhal",
+   "Gustave Flaubert",
+   "Guy de Maupassant",
+   "Honoré de Balzac"
+  ],
+  "answer": "Gustave Flaubert",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote One Hundred Years of Solitude?",
+  "choices": [
+   "Pablo Neruda",
+   "Gabriel García Márquez",
+   "Mario Vargas Llosa",
+   "Isabel Allende"
+  ],
+  "answer": "Gabriel García Márquez",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who is the teenage narrator of The Catcher in the Rye?",
+  "choices": [
+   "Billy Pilgrim",
+   "Nick Adams",
+   "Holden Caulfield",
+   "Dean Moriarty"
+  ],
+  "answer": "Holden Caulfield",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Heathcliff is a central character in which novel?",
+  "choices": [
+   "Rebecca",
+   "Wuthering Heights",
+   "Jane Eyre",
+   "Great Expectations"
+  ],
+  "answer": "Wuthering Heights",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Charles Dickens novel features the orphan Pip and the jilted Miss Havisham?",
+  "choices": [
+   "David Copperfield",
+   "Oliver Twist",
+   "Bleak House",
+   "Great Expectations"
+  ],
+  "answer": "Great Expectations",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Oliver Twist, who leads the gang of young pickpockets?",
+  "choices": [
+   "Uriah Heep",
+   "Mr. Micawber",
+   "Jacob Marley",
+   "Fagin"
+  ],
+  "answer": "Fagin",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which one-legged pirate is a central character in Treasure Island?",
+  "choices": [
+   "Long John Silver",
+   "Captain Kidd",
+   "Blackbeard",
+   "Captain Hook"
+  ],
+  "answer": "Long John Silver",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is the name of Captain Nemo's submarine in Twenty Thousand Leagues Under the Seas?",
+  "choices": [
+   "Argonaut",
+   "Nautilus",
+   "Leviathan",
+   "Neptune"
+  ],
+  "answer": "Nautilus",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Gulliver's Travels, what is the name of the land of tiny people?",
+  "choices": [
+   "Lilliput",
+   "Laputa",
+   "Brobdingnag",
+   "Narnia"
+  ],
+  "answer": "Lilliput",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Little Women, which of the March sisters dreams of becoming a writer?",
+  "choices": [
+   "Beth",
+   "Meg",
+   "Jo",
+   "Amy"
+  ],
+  "answer": "Jo",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Anne of Green Gables is set in which Canadian province?",
+  "choices": [
+   "New Brunswick",
+   "Newfoundland and Labrador",
+   "Prince Edward Island",
+   "Nova Scotia"
+  ],
+  "answer": "Prince Edward Island",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Dr. Seuss was the pen name of Theodor Seuss what?",
+  "choices": [
+   "Silverstein",
+   "Sendak",
+   "Steig",
+   "Geisel"
+  ],
+  "answer": "Geisel",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is the name of the forest where Winnie-the-Pooh and his friends live?",
+  "choices": [
+   "Sherwood Forest",
+   "The Wild Wood",
+   "Hundred Acre Wood",
+   "Mirkwood"
+  ],
+  "answer": "Hundred Acre Wood",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In The Wind in the Willows, what is the name of Mr. Toad's grand home?",
+  "choices": [
+   "Green Gables",
+   "Thrushcross Grange",
+   "Bag End",
+   "Toad Hall"
+  ],
+  "answer": "Toad Hall",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is the name of Harry Potter's snowy owl?",
+  "choices": [
+   "Errol",
+   "Hedwig",
+   "Crookshanks",
+   "Pigwidgeon"
+  ],
+  "answer": "Hedwig",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote the novel Beloved?",
+  "choices": [
+   "Alice Walker",
+   "Zora Neale Hurston",
+   "Toni Morrison",
+   "Maya Angelou"
+  ],
+  "answer": "Toni Morrison",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote the poem The Raven?",
+  "choices": [
+   "Edgar Allan Poe",
+   "Henry Wadsworth Longfellow",
+   "Walt Whitman",
+   "Emily Dickinson"
+  ],
+  "answer": "Edgar Allan Poe",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "T.S. Eliot's Old Possum's Book of Practical Cats inspired which hit musical?",
+  "choices": [
+   "Wicked",
+   "Les Misérables",
+   "The Lion King",
+   "Cats"
+  ],
+  "answer": "Cats",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Romantic poet wrote Ode to a Nightingale?",
+  "choices": [
+   "Percy Bysshe Shelley",
+   "William Wordsworth",
+   "John Keats",
+   "Lord Byron"
+  ],
+  "answer": "John Keats",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Coleridge's The Rime of the Ancient Mariner, what bird does the mariner shoot?",
+  "choices": [
+   "Seagull",
+   "Raven",
+   "Pelican",
+   "Albatross"
+  ],
+  "answer": "Albatross",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Poet Emily Dickinson spent most of her life in which U.S. state?",
+  "choices": [
+   "Vermont",
+   "Massachusetts",
+   "Maine",
+   "Connecticut"
+  ],
+  "answer": "Massachusetts",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is the name of the monster that Beowulf fights first?",
+  "choices": [
+   "Fafnir",
+   "Grendel",
+   "Smaug",
+   "Jabberwock"
+  ],
+  "answer": "Grendel",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is the name of King Arthur's legendary sword?",
+  "choices": [
+   "Durendal",
+   "Gram",
+   "Excalibur",
+   "Joyeuse"
+  ],
+  "answer": "Excalibur",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Kafka's The Metamorphosis, what does Gregor Samsa wake up to find he has become?",
+  "choices": [
+   "A giant insect",
+   "A stone statue",
+   "A wolf",
+   "A bird"
+  ],
+  "answer": "A giant insect",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote the play Waiting for Godot?",
+  "choices": [
+   "Eugène Ionesco",
+   "Samuel Beckett",
+   "Harold Pinter",
+   "Tom Stoppard"
+  ],
+  "answer": "Samuel Beckett",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote the play Death of a Salesman?",
+  "choices": [
+   "Arthur Miller",
+   "Eugene O'Neill",
+   "Edward Albee",
+   "Tennessee Williams"
+  ],
+  "answer": "Arthur Miller",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Norwegian playwright wrote A Doll's House?",
+  "choices": [
+   "George Bernard Shaw",
+   "Henrik Ibsen",
+   "Anton Chekhov",
+   "August Strindberg"
+  ],
+  "answer": "Henrik Ibsen",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "The musical My Fair Lady is based on which George Bernard Shaw play?",
+  "choices": [
+   "Major Barbara",
+   "Man and Superman",
+   "Pygmalion",
+   "Candida"
+  ],
+  "answer": "Pygmalion",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What physical feature is the title character of Cyrano de Bergerac famous for?",
+  "choices": [
+   "A missing eye",
+   "A very large nose",
+   "Unusually long hair",
+   "A hunched back"
+  ],
+  "answer": "A very large nose",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which French author wrote the novel The Stranger (L'Étranger)?",
+  "choices": [
+   "André Gide",
+   "Albert Camus",
+   "Marcel Proust",
+   "Jean-Paul Sartre"
+  ],
+  "answer": "Albert Camus",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which French author wrote the multi-volume novel In Search of Lost Time?",
+  "choices": [
+   "Honoré de Balzac",
+   "André Gide",
+   "Marcel Proust",
+   "Émile Zola"
+  ],
+  "answer": "Marcel Proust",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Irish writer wrote the novel Ulysses?",
+  "choices": [
+   "Samuel Beckett",
+   "Oscar Wilde",
+   "W.B. Yeats",
+   "James Joyce"
+  ],
+  "answer": "James Joyce",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote the novel Mrs Dalloway?",
+  "choices": [
+   "E.M. Forster",
+   "Virginia Woolf",
+   "Katherine Mansfield",
+   "Iris Murdoch"
+  ],
+  "answer": "Virginia Woolf",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Orwell's Animal Farm, what kind of animals are Napoleon and Snowball?",
+  "choices": [
+   "Dogs",
+   "Pigs",
+   "Goats",
+   "Horses"
+  ],
+  "answer": "Pigs",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Lord of the Flies, what object do the stranded boys use to call meetings?",
+  "choices": [
+   "A drum",
+   "A bell",
+   "A whistle",
+   "A conch shell"
+  ],
+  "answer": "A conch shell",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Down which river do Huck and Jim travel by raft in Adventures of Huckleberry Finn?",
+  "choices": [
+   "Mississippi",
+   "Hudson",
+   "Ohio",
+   "Missouri"
+  ],
+  "answer": "Mississippi",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote The Legend of Sleepy Hollow?",
+  "choices": [
+   "Edgar Allan Poe",
+   "Washington Irving",
+   "James Fenimore Cooper",
+   "Nathaniel Hawthorne"
+  ],
+  "answer": "Washington Irving",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Frank Herbert's Dune, what is the desert planet also known as Dune?",
+  "choices": [
+   "Trantor",
+   "Tatooine",
+   "Arrakis",
+   "Gallifrey"
+  ],
+  "answer": "Arrakis",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Isaac Asimov's famous fictional Three Laws govern the behavior of what?",
+  "choices": [
+   "Robots",
+   "Time travelers",
+   "Aliens",
+   "Starships"
+  ],
+  "answer": "Robots",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In The Hitchhiker's Guide to the Galaxy, what is the answer to the ultimate question of life?",
+  "choices": [
+   "7",
+   "3.14",
+   "100",
+   "42"
+  ],
+  "answer": "42",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Pride and Prejudice, whom does Elizabeth Bennet marry?",
+  "choices": [
+   "Mr. Knightley",
+   "Mr. Bingley",
+   "Mr. Darcy",
+   "Mr. Rochester"
+  ],
+  "answer": "Mr. Darcy",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is the surname of the sisters Elinor and Marianne in Sense and Sensibility?",
+  "choices": [
+   "Dashwood",
+   "Bennet",
+   "Woodhouse",
+   "Bertram"
+  ],
+  "answer": "Dashwood",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote the novel Rebecca, set at the estate of Manderley?",
+  "choices": [
+   "Daphne du Maurier",
+   "Agatha Christie",
+   "Virginia Woolf",
+   "Dorothy L. Sayers"
+  ],
+  "answer": "Daphne du Maurier",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote the novel Tess of the d'Urbervilles?",
+  "choices": [
+   "Thomas Hardy",
+   "E.M. Forster",
+   "George Eliot",
+   "Anthony Trollope"
+  ],
+  "answer": "Thomas Hardy",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Russian writer, also a physician, wrote the play The Cherry Orchard?",
+  "choices": [
+   "Nikolai Gogol",
+   "Maxim Gorky",
+   "Leo Tolstoy",
+   "Anton Chekhov"
+  ],
+  "answer": "Anton Chekhov",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote the novel Things Fall Apart?",
+  "choices": [
+   "Chinua Achebe",
+   "Ben Okri",
+   "Wole Soyinka",
+   "Ngũgĩ wa Thiong'o"
+  ],
+  "answer": "Chinua Achebe",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote The Tale of Genji, often called one of the world's first novels?",
+  "choices": [
+   "Matsuo Bashō",
+   "Yukio Mishima",
+   "Sei Shōnagon",
+   "Murasaki Shikibu"
+  ],
+  "answer": "Murasaki Shikibu",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote the Mary Poppins books?",
+  "choices": [
+   "Beatrix Potter",
+   "P.L. Travers",
+   "E. Nesbit",
+   "Enid Blyton"
+  ],
+  "answer": "P.L. Travers",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Paddington Bear comes to London from which country?",
+  "choices": [
+   "Brazil",
+   "Chile",
+   "Peru",
+   "Bolivia"
+  ],
+  "answer": "Peru",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Belgian cartoonist created Tintin?",
+  "choices": [
+   "Goscinny",
+   "Peyo",
+   "Hergé",
+   "Moebius"
+  ],
+  "answer": "Hergé",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which author created the spy James Bond?",
+  "choices": [
+   "Len Deighton",
+   "Ian Fleming",
+   "John le Carré",
+   "Graham Greene"
+  ],
+  "answer": "Ian Fleming",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote The Phantom of the Opera, the novel that inspired the musical?",
+  "choices": [
+   "Victor Hugo",
+   "Gaston Leroux",
+   "Jules Verne",
+   "Alexandre Dumas"
+  ],
+  "answer": "Gaston Leroux",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who wrote The Adventures of Pinocchio?",
+  "choices": [
+   "Gianni Rodari",
+   "Umberto Eco",
+   "Carlo Collodi",
+   "Italo Calvino"
+  ],
+  "answer": "Carlo Collodi",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In One Thousand and One Nights, who tells the stories to the king each night?",
+  "choices": [
+   "Ali Baba",
+   "Aladdin",
+   "Scheherazade",
+   "Sinbad"
+  ],
+  "answer": "Scheherazade",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Danish author wrote The Little Mermaid and The Ugly Duckling?",
+  "choices": [
+   "Hans Christian Andersen",
+   "Charles Perrault",
+   "The Brothers Grimm",
+   "Aesop"
+  ],
+  "answer": "Hans Christian Andersen",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "The fable The Tortoise and the Hare is traditionally attributed to which ancient storyteller?",
+  "choices": [
+   "Plato",
+   "Aesop",
+   "Ovid",
+   "Homer"
+  ],
+  "answer": "Aesop",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which ancient Greek playwright wrote Oedipus Rex?",
+  "choices": [
+   "Sophocles",
+   "Euripides",
+   "Aeschylus",
+   "Aristophanes"
+  ],
+  "answer": "Sophocles",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Tolkien's books, what was Gollum's original name?",
+  "choices": [
+   "Sméagol",
+   "Déagol",
+   "Gríma",
+   "Glorfindel"
+  ],
+  "answer": "Sméagol",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Wonderland character fades away until only its grin remains?",
+  "choices": [
+   "The Cheshire Cat",
+   "The White Rabbit",
+   "The Dormouse",
+   "The March Hare"
+  ],
+  "answer": "The Cheshire Cat",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is the Roman name for the Greek god Zeus?",
+  "choices": [
+   "Neptune",
+   "Mars",
+   "Saturn",
+   "Jupiter"
+  ],
+  "answer": "Jupiter",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Greek god is the messenger of the gods, known for his winged sandals?",
+  "choices": [
+   "Apollo",
+   "Ares",
+   "Hermes",
+   "Hephaestus"
+  ],
+  "answer": "Hermes",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who is the Roman goddess of love and beauty?",
+  "choices": [
+   "Minerva",
+   "Juno",
+   "Diana",
+   "Venus"
+  ],
+  "answer": "Venus",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Greek hero beheaded the Gorgon Medusa?",
+  "choices": [
+   "Perseus",
+   "Heracles",
+   "Jason",
+   "Theseus"
+  ],
+  "answer": "Perseus",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Greek hero slew the Minotaur in the labyrinth?",
+  "choices": [
+   "Perseus",
+   "Odysseus",
+   "Theseus",
+   "Achilles"
+  ],
+  "answer": "Theseus",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What did Jason and the Argonauts set out to find?",
+  "choices": [
+   "The Helm of Darkness",
+   "The Trident of Poseidon",
+   "The Apple of Discord",
+   "The Golden Fleece"
+  ],
+  "answer": "The Golden Fleece",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Greek myth, which part of Achilles's body was his only weak spot?",
+  "choices": [
+   "His shoulder",
+   "His neck",
+   "His heel",
+   "His knee"
+  ],
+  "answer": "His heel",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In the myth, what remained inside Pandora's jar after the world's evils escaped?",
+  "choices": [
+   "Luck",
+   "Wisdom",
+   "Love",
+   "Hope"
+  ],
+  "answer": "Hope",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who was the father of Icarus, who built the wings of feathers and wax?",
+  "choices": [
+   "Minos",
+   "Daedalus",
+   "Theseus",
+   "Prometheus"
+  ],
+  "answer": "Daedalus",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Greek myth, what did Prometheus steal from the gods to give to humanity?",
+  "choices": [
+   "Ambrosia",
+   "The secret of flight",
+   "Fire",
+   "Gold"
+  ],
+  "answer": "Fire",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who is the ferryman who carries souls across the river Styx?",
+  "choices": [
+   "Hypnos",
+   "Hades",
+   "Charon",
+   "Cerberus"
+  ],
+  "answer": "Charon",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Trojan prince's abduction of Helen sparked the Trojan War?",
+  "choices": [
+   "Paris",
+   "Aeneas",
+   "Priam",
+   "Hector"
+  ],
+  "answer": "Paris",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is the name of Thor's hammer in Norse mythology?",
+  "choices": [
+   "Mjölnir",
+   "Durendal",
+   "Gram",
+   "Gungnir"
+  ],
+  "answer": "Mjölnir",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Norse mythology, what is the great hall where slain warriors feast?",
+  "choices": [
+   "Valhalla",
+   "Midgard",
+   "Asgard",
+   "Bifröst"
+  ],
+  "answer": "Valhalla",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Norse god gave up one of his eyes in exchange for wisdom?",
+  "choices": [
+   "Baldur",
+   "Odin",
+   "Freyr",
+   "Tyr"
+  ],
+  "answer": "Odin",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is the name of the immense tree that connects the nine worlds in Norse mythology?",
+  "choices": [
+   "Mímir",
+   "Yggdrasil",
+   "Niflheim",
+   "Ginnungagap"
+  ],
+  "answer": "Yggdrasil",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "How many labors did Heracles have to perform?",
+  "choices": [
+   "9",
+   "10",
+   "7",
+   "12"
+  ],
+  "answer": "12",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In Greek myth, Sisyphus was condemned to do what for eternity?",
+  "choices": [
+   "Hold up the sky",
+   "Roll a boulder up a hill",
+   "Guard the gates of the underworld",
+   "Carry water in a sieve"
+  ],
+  "answer": "Roll a boulder up a hill",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who painted the Mona Lisa?",
+  "choices": [
+   "Titian",
+   "Michelangelo",
+   "Leonardo da Vinci",
+   "Raphael"
+  ],
+  "answer": "Leonardo da Vinci",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Renaissance artist sculpted the colossal marble David in Florence's Accademia Gallery?",
+  "choices": [
+   "Michelangelo",
+   "Botticelli",
+   "Raphael",
+   "Titian"
+  ],
+  "answer": "Michelangelo",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which artist painted The Persistence of Memory, with its melting clocks?",
+  "choices": [
+   "Joan Miró",
+   "Max Ernst",
+   "Salvador Dalí",
+   "René Magritte"
+  ],
+  "answer": "Salvador Dalí",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who painted The Scream?",
+  "choices": [
+   "Egon Schiele",
+   "Edvard Munch",
+   "Gustav Klimt",
+   "Wassily Kandinsky"
+  ],
+  "answer": "Edvard Munch",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Austrian painter created The Kiss, famous for its use of gold leaf?",
+  "choices": [
+   "Gustav Klimt",
+   "Egon Schiele",
+   "Alphonse Mucha",
+   "Henri Matisse"
+  ],
+  "answer": "Gustav Klimt",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which artist painted Guernica?",
+  "choices": [
+   "Diego Rivera",
+   "Francisco Goya",
+   "Pablo Picasso",
+   "Joan Miró"
+  ],
+  "answer": "Pablo Picasso",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Pablo Picasso and Georges Braque pioneered which art movement?",
+  "choices": [
+   "Fauvism",
+   "Cubism",
+   "Futurism",
+   "Impressionism"
+  ],
+  "answer": "Cubism",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which French Impressionist painted a famous series of water lilies at Giverny?",
+  "choices": [
+   "Pierre-Auguste Renoir",
+   "Camille Pissarro",
+   "Edgar Degas",
+   "Claude Monet"
+  ],
+  "answer": "Claude Monet",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "The Impressionist movement took its name from which Monet painting?",
+  "choices": [
+   "Impression, Sunrise",
+   "Poppy Field",
+   "Water Lilies",
+   "Women in the Garden"
+  ],
+  "answer": "Impression, Sunrise",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Dutch painter created Girl with a Pearl Earring?",
+  "choices": [
+   "Johannes Vermeer",
+   "Jan van Eyck",
+   "Frans Hals",
+   "Rembrandt van Rijn"
+  ],
+  "answer": "Johannes Vermeer",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who painted The Birth of Venus, showing the goddess standing on a seashell?",
+  "choices": [
+   "Titian",
+   "Caravaggio",
+   "Raphael",
+   "Sandro Botticelli"
+  ],
+  "answer": "Sandro Botticelli",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Andy Warhol was a leading figure in which art movement?",
+  "choices": [
+   "Dada",
+   "Cubism",
+   "Art Nouveau",
+   "Pop Art"
+  ],
+  "answer": "Pop Art",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Jackson Pollock's drip paintings are associated with which movement?",
+  "choices": [
+   "Pointillism",
+   "Surrealism",
+   "Abstract Expressionism",
+   "Cubism"
+  ],
+  "answer": "Abstract Expressionism",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Georges Seurat is known for painting with tiny dots of color, a technique called what?",
+  "choices": [
+   "Sfumato",
+   "Fauvism",
+   "Impasto",
+   "Pointillism"
+  ],
+  "answer": "Pointillism",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who painted American Gothic, showing a farmer holding a pitchfork?",
+  "choices": [
+   "Edward Hopper",
+   "Andrew Wyeth",
+   "Norman Rockwell",
+   "Grant Wood"
+  ],
+  "answer": "Grant Wood",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Mexican painter is famous for her many self-portraits?",
+  "choices": [
+   "Georgia O'Keeffe",
+   "Frida Kahlo",
+   "Mary Cassatt",
+   "Tamara de Lempicka"
+  ],
+  "answer": "Frida Kahlo",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "A fresco is a painting made on what surface?",
+  "choices": [
+   "Glass",
+   "Stretched canvas",
+   "Wet plaster",
+   "Wood panel"
+  ],
+  "answer": "Wet plaster",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In art, what does the Italian term chiaroscuro describe?",
+  "choices": [
+   "Tiny dots of color",
+   "Strong contrast of light and dark",
+   "Painting on wet plaster",
+   "Thick layers of paint"
+  ],
+  "answer": "Strong contrast of light and dark",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who created the woodblock print The Great Wave off Kanagawa?",
+  "choices": [
+   "Sesshū Tōyō",
+   "Kitagawa Utamaro",
+   "Katsushika Hokusai",
+   "Utagawa Hiroshige"
+  ],
+  "answer": "Katsushika Hokusai",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which architect designed Fallingwater, the house built over a waterfall in Pennsylvania?",
+  "choices": [
+   "Le Corbusier",
+   "Mies van der Rohe",
+   "I.M. Pei",
+   "Frank Lloyd Wright"
+  ],
+  "answer": "Frank Lloyd Wright",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which architect designed the glass pyramid at the Louvre?",
+  "choices": [
+   "I.M. Pei",
+   "Norman Foster",
+   "Renzo Piano",
+   "Frank Gehry"
+  ],
+  "answer": "I.M. Pei",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which architect designed Park Güell in Barcelona?",
+  "choices": [
+   "Joan Miró",
+   "Santiago Calatrava",
+   "Antoni Gaudí",
+   "Ricardo Bofill"
+  ],
+  "answer": "Antoni Gaudí",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which Danish architect designed the Sydney Opera House?",
+  "choices": [
+   "Jørn Utzon",
+   "Henning Larsen",
+   "Arne Jacobsen",
+   "Bjarke Ingels"
+  ],
+  "answer": "Jørn Utzon",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which architect designed the Guggenheim Museum in Bilbao, Spain?",
+  "choices": [
+   "Renzo Piano",
+   "Zaha Hadid",
+   "Rem Koolhaas",
+   "Frank Gehry"
+  ],
+  "answer": "Frank Gehry",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "On which hill in Athens does the Parthenon stand?",
+  "choices": [
+   "The Capitoline",
+   "The Palatine",
+   "The Acropolis",
+   "Mount Olympus"
+  ],
+  "answer": "The Acropolis",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Doric, Ionic, and Corinthian are styles of which architectural element?",
+  "choices": [
+   "Columns",
+   "Windows",
+   "Arches",
+   "Domes"
+  ],
+  "answer": "Columns",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which classical column order has capitals decorated with carved acanthus leaves?",
+  "choices": [
+   "Corinthian",
+   "Ionic",
+   "Tuscan",
+   "Doric"
+  ],
+  "answer": "Corinthian",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Flying buttresses are a hallmark of which architectural style?",
+  "choices": [
+   "Art Deco",
+   "Romanesque",
+   "Neoclassical",
+   "Gothic"
+  ],
+  "answer": "Gothic",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "The Eiffel Tower was built for the world's fair held in Paris in which year?",
+  "choices": [
+   "1889",
+   "1925",
+   "1851",
+   "1900"
+  ],
+  "answer": "1889",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What was the original name of Rome's Colosseum?",
+  "choices": [
+   "Pantheon",
+   "Theatre of Marcellus",
+   "Flavian Amphitheatre",
+   "Circus Maximus"
+  ],
+  "answer": "Flavian Amphitheatre",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which architect founded the Bauhaus school in Germany in 1919?",
+  "choices": [
+   "Walter Gropius",
+   "Alvar Aalto",
+   "Frank Lloyd Wright",
+   "Le Corbusier"
+  ],
+  "answer": "Walter Gropius",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What practical job were gargoyles originally designed to do on buildings?",
+  "choices": [
+   "Let in light",
+   "Drain rainwater away",
+   "Ring the bells",
+   "Hold up the roof"
+  ],
+  "answer": "Drain rainwater away",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Ziggurats, massive stepped temple towers, are most associated with which ancient region?",
+  "choices": [
+   "Gaul",
+   "Mesopotamia",
+   "Greece",
+   "Scandinavia"
+  ],
+  "answer": "Mesopotamia",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "The Brutalist architecture style takes its name from the French term for what?",
+  "choices": [
+   "Raw concrete",
+   "Bare steel",
+   "Broken glass",
+   "Rough stone"
+  ],
+  "answer": "Raw concrete",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is a word that reads the same backward as forward, such as level?",
+  "choices": [
+   "Palindrome",
+   "Acronym",
+   "Anagram",
+   "Homonym"
+  ],
+  "answer": "Palindrome",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Words that imitate the sound they describe, like buzz or sizzle, are examples of what?",
+  "choices": [
+   "Assonance",
+   "Alliteration",
+   "Onomatopoeia",
+   "Hyperbole"
+  ],
+  "answer": "Onomatopoeia",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "A comparison using the word like or as is called what?",
+  "choices": [
+   "Simile",
+   "Metaphor",
+   "Personification",
+   "Hyperbole"
+  ],
+  "answer": "Simile",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "The repetition of the same starting consonant sound, as in Peter Piper picked, is called what?",
+  "choices": [
+   "Rhyme",
+   "Onomatopoeia",
+   "Assonance",
+   "Alliteration"
+  ],
+  "answer": "Alliteration",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Phrases like jumbo shrimp and deafening silence are examples of what?",
+  "choices": [
+   "Oxymoron",
+   "Pun",
+   "Alliteration",
+   "Euphemism"
+  ],
+  "answer": "Oxymoron",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "In the sentence She ran quickly, what part of speech is quickly?",
+  "choices": [
+   "Verb",
+   "Adjective",
+   "Adverb",
+   "Noun"
+  ],
+  "answer": "Adverb",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "The word alphabet comes from the names of the first two letters of which alphabet?",
+  "choices": [
+   "Runic",
+   "Cyrillic",
+   "Latin",
+   "Greek"
+  ],
+  "answer": "Greek",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "The word disaster comes from roots meaning what?",
+  "choices": [
+   "Dark sky",
+   "Broken ship",
+   "Bad star",
+   "Fallen tower"
+  ],
+  "answer": "Bad star",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "The word robot was popularized by a 1920 play written in which language?",
+  "choices": [
+   "German",
+   "Czech",
+   "Polish",
+   "Russian"
+  ],
+  "answer": "Czech",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "The sandwich is named after an English nobleman with which title?",
+  "choices": [
+   "Baron",
+   "Viscount",
+   "Earl",
+   "Duke"
+  ],
+  "answer": "Earl",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "The word quarantine comes from the Italian for which number of days?",
+  "choices": [
+   "40",
+   "10",
+   "14",
+   "30"
+  ],
+  "answer": "40",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "The word muscle comes from a Latin word meaning what?",
+  "choices": [
+   "Little mouse",
+   "Small bone",
+   "Strong rope",
+   "Moving water"
+  ],
+  "answer": "Little mouse",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What does the French phrase déjà vu literally mean?",
+  "choices": [
+   "Seen twice",
+   "Already seen",
+   "Never again",
+   "Long ago"
+  ],
+  "answer": "Already seen",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What is the Spanish word for library?",
+  "choices": [
+   "Escuela",
+   "Tienda",
+   "Librería",
+   "Biblioteca"
+  ],
+  "answer": "Biblioteca",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What does the Japanese greeting konnichiwa mean?",
+  "choices": [
+   "Goodbye",
+   "Hello",
+   "Excuse me",
+   "Thank you"
+  ],
+  "answer": "Hello",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "What does the German word Schadenfreude describe?",
+  "choices": [
+   "Fear of missing out",
+   "Pleasure at another's misfortune",
+   "Longing to travel",
+   "Cozy contentment"
+  ],
+  "answer": "Pleasure at another's misfortune",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which alphabet is used to write Russian?",
+  "choices": [
+   "Arabic",
+   "Devanagari",
+   "Latin",
+   "Cyrillic"
+  ],
+  "answer": "Cyrillic",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who created the constructed language Esperanto?",
+  "choices": [
+   "Noam Chomsky",
+   "L.L. Zamenhof",
+   "Jacob Grimm",
+   "J.R.R. Tolkien"
+  ],
+  "answer": "L.L. Zamenhof",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Their, there, and they're are examples of what?",
+  "choices": [
+   "Synonyms",
+   "Palindromes",
+   "Homophones",
+   "Antonyms"
+  ],
+  "answer": "Homophones",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Words like brunch and smog, formed by blending two words, are called what?",
+  "choices": [
+   "Eponyms",
+   "Portmanteaus",
+   "Palindromes",
+   "Homonyms"
+  ],
+  "answer": "Portmanteaus",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Which is the correct spelling?",
+  "choices": [
+   "Accomodate",
+   "Acommodate",
+   "Acomodate",
+   "Accommodate"
+  ],
+  "answer": "Accommodate",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "The mnemonic FANBOYS helps people remember which type of word?",
+  "choices": [
+   "Coordinating conjunctions",
+   "Pronouns",
+   "Linking verbs",
+   "Prepositions"
+  ],
+  "answer": "Coordinating conjunctions",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "Who published an influential Dictionary of the English Language in 1755?",
+  "choices": [
+   "James Murray",
+   "Noah Webster",
+   "John Locke",
+   "Samuel Johnson"
+  ],
+  "answer": "Samuel Johnson",
+  "category": "Literature, Art & Language"
+ },
+ {
+  "text": "The Rosetta Stone was the key to deciphering which writing system?",
+  "choices": [
+   "Egyptian hieroglyphs",
+   "Cuneiform",
+   "Linear B",
+   "Mayan glyphs"
+  ],
+  "answer": "Egyptian hieroglyphs",
+  "category": "Literature, Art & Language"
+ }
+]

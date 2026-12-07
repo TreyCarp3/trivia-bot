@@ -1,0 +1,1861 @@
+[
+ {
+  "text": "Which country won the first FIFA World Cup, held in 1930?",
+  "choices": [
+   "Argentina",
+   "Italy",
+   "Brazil",
+   "Uruguay"
+  ],
+  "answer": "Uruguay",
+  "category": "Sports"
+ },
+ {
+  "text": "How long is a regulation soccer match, not counting stoppage time or extra time?",
+  "choices": [
+   "90 minutes",
+   "120 minutes",
+   "80 minutes",
+   "100 minutes"
+  ],
+  "answer": "90 minutes",
+  "category": "Sports"
+ },
+ {
+  "text": "What color card does a soccer referee show to send a player off?",
+  "choices": [
+   "Green",
+   "Blue",
+   "Red",
+   "Yellow"
+  ],
+  "answer": "Red",
+  "category": "Sports"
+ },
+ {
+  "text": "In soccer, what is it called when one player scores three goals in a single game?",
+  "choices": [
+   "Turkey",
+   "Grand slam",
+   "Hat trick",
+   "Triple play"
+  ],
+  "answer": "Hat trick",
+  "category": "Sports"
+ },
+ {
+  "text": "Which country won the 1966 FIFA World Cup on home soil?",
+  "choices": [
+   "Brazil",
+   "West Germany",
+   "Portugal",
+   "England"
+  ],
+  "answer": "England",
+  "category": "Sports"
+ },
+ {
+  "text": "How many FIFA World Cups did Pele win as a player?",
+  "choices": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "answer": "3",
+  "category": "Sports"
+ },
+ {
+  "text": "In soccer, how far is the penalty mark from the goal line?",
+  "choices": [
+   "18 yards",
+   "12 yards",
+   "10 yards",
+   "15 yards"
+  ],
+  "answer": "12 yards",
+  "category": "Sports"
+ },
+ {
+  "text": "Diego Maradona's 'Hand of God' goal at the 1986 World Cup came against which team?",
+  "choices": [
+   "Italy",
+   "Belgium",
+   "West Germany",
+   "England"
+  ],
+  "answer": "England",
+  "category": "Sports"
+ },
+ {
+  "text": "How wide is a regulation soccer goal, measured between the posts?",
+  "choices": [
+   "6 yards (18 feet)",
+   "7 yards (21 feet)",
+   "10 yards (30 feet)",
+   "8 yards (24 feet)"
+  ],
+  "answer": "8 yards (24 feet)",
+  "category": "Sports"
+ },
+ {
+  "text": "Which country won the 2010 FIFA World Cup, beating the Netherlands in the final?",
+  "choices": [
+   "Germany",
+   "Argentina",
+   "Spain",
+   "Brazil"
+  ],
+  "answer": "Spain",
+  "category": "Sports"
+ },
+ {
+  "text": "Which country hosted the 2010 FIFA World Cup, the first held in Africa?",
+  "choices": [
+   "Nigeria",
+   "Egypt",
+   "South Africa",
+   "Morocco"
+  ],
+  "answer": "South Africa",
+  "category": "Sports"
+ },
+ {
+  "text": "In soccer, which player is allowed to handle the ball inside their own penalty area?",
+  "choices": [
+   "Center back",
+   "Goalkeeper",
+   "Captain",
+   "Sweeper"
+  ],
+  "answer": "Goalkeeper",
+  "category": "Sports"
+ },
+ {
+  "text": "Johan Cruyff, famed for the 'Cruyff Turn', played for which national team?",
+  "choices": [
+   "Denmark",
+   "Germany",
+   "Netherlands",
+   "Belgium"
+  ],
+  "answer": "Netherlands",
+  "category": "Sports"
+ },
+ {
+  "text": "Which German soccer legend was nicknamed 'Der Kaiser'?",
+  "choices": [
+   "Gerd Muller",
+   "Franz Beckenbauer",
+   "Karl-Heinz Rummenigge",
+   "Lothar Matthaus"
+  ],
+  "answer": "Franz Beckenbauer",
+  "category": "Sports"
+ },
+ {
+  "text": "Eusebio, top scorer at the 1966 World Cup, played for which national team?",
+  "choices": [
+   "Brazil",
+   "Spain",
+   "Portugal",
+   "Italy"
+  ],
+  "answer": "Portugal",
+  "category": "Sports"
+ },
+ {
+  "text": "Which country won the first FIFA Women's World Cup, held in 1991?",
+  "choices": [
+   "Norway",
+   "Germany",
+   "China",
+   "United States"
+  ],
+  "answer": "United States",
+  "category": "Sports"
+ },
+ {
+  "text": "Soviet soccer legend Lev Yashin, 'The Black Spider', played which position?",
+  "choices": [
+   "Winger",
+   "Striker",
+   "Goalkeeper",
+   "Midfielder"
+  ],
+  "answer": "Goalkeeper",
+  "category": "Sports"
+ },
+ {
+  "text": "In soccer, what restart is awarded when a defender last touches the ball over their own goal line?",
+  "choices": [
+   "Goal kick",
+   "Corner kick",
+   "Throw-in",
+   "Penalty kick"
+  ],
+  "answer": "Corner kick",
+  "category": "Sports"
+ },
+ {
+  "text": "Who invented basketball in 1891?",
+  "choices": [
+   "Walter Camp",
+   "William G. Morgan",
+   "James Naismith",
+   "Abner Doubleday"
+  ],
+  "answer": "James Naismith",
+  "category": "Sports"
+ },
+ {
+  "text": "What did James Naismith use as the first basketball hoops?",
+  "choices": [
+   "Peach baskets",
+   "Laundry baskets",
+   "Fishing nets",
+   "Barrel hoops"
+  ],
+  "answer": "Peach baskets",
+  "category": "Sports"
+ },
+ {
+  "text": "How high off the floor is a regulation basketball rim?",
+  "choices": [
+   "12 feet",
+   "11 feet",
+   "9 feet",
+   "10 feet"
+  ],
+  "answer": "10 feet",
+  "category": "Sports"
+ },
+ {
+  "text": "How many NBA championships did Michael Jordan win?",
+  "choices": [
+   "4",
+   "7",
+   "5",
+   "6"
+  ],
+  "answer": "6",
+  "category": "Sports"
+ },
+ {
+  "text": "Who scored 100 points in a single NBA game in 1962?",
+  "choices": [
+   "Bill Russell",
+   "Wilt Chamberlain",
+   "Elgin Baylor",
+   "Oscar Robertson"
+  ],
+  "answer": "Wilt Chamberlain",
+  "category": "Sports"
+ },
+ {
+  "text": "Bill Russell spent his entire NBA playing career with which team?",
+  "choices": [
+   "New York Knicks",
+   "Boston Celtics",
+   "Philadelphia 76ers",
+   "Los Angeles Lakers"
+  ],
+  "answer": "Boston Celtics",
+  "category": "Sports"
+ },
+ {
+  "text": "How many seconds is the full NBA shot clock?",
+  "choices": [
+   "24",
+   "35",
+   "20",
+   "30"
+  ],
+  "answer": "24",
+  "category": "Sports"
+ },
+ {
+  "text": "In basketball, taking too many steps while holding the ball without dribbling is called what?",
+  "choices": [
+   "Backcourt violation",
+   "Traveling",
+   "Charging",
+   "Goaltending"
+  ],
+  "answer": "Traveling",
+  "category": "Sports"
+ },
+ {
+  "text": "What nickname was given to the 1992 U.S. Olympic men's basketball team?",
+  "choices": [
+   "The Fab Five",
+   "The Redeem Team",
+   "The Miracle Team",
+   "The Dream Team"
+  ],
+  "answer": "The Dream Team",
+  "category": "Sports"
+ },
+ {
+  "text": "Kareem Abdul-Jabbar's signature shot was known by what name?",
+  "choices": [
+   "Floater",
+   "Fadeaway",
+   "Finger roll",
+   "Skyhook"
+  ],
+  "answer": "Skyhook",
+  "category": "Sports"
+ },
+ {
+  "text": "How long is each quarter in a FIBA international basketball game?",
+  "choices": [
+   "10 minutes",
+   "12 minutes",
+   "15 minutes",
+   "8 minutes"
+  ],
+  "answer": "10 minutes",
+  "category": "Sports"
+ },
+ {
+  "text": "Magic Johnson spent his entire NBA career with which team?",
+  "choices": [
+   "Boston Celtics",
+   "Detroit Pistons",
+   "Los Angeles Lakers",
+   "Chicago Bulls"
+  ],
+  "answer": "Los Angeles Lakers",
+  "category": "Sports"
+ },
+ {
+  "text": "How many players does each basketball team have on the court at one time?",
+  "choices": [
+   "7",
+   "4",
+   "6",
+   "5"
+  ],
+  "answer": "5",
+  "category": "Sports"
+ },
+ {
+  "text": "Which Houston Rockets center was nicknamed 'The Dream'?",
+  "choices": [
+   "Hakeem Olajuwon",
+   "Patrick Ewing",
+   "Moses Malone",
+   "David Robinson"
+  ],
+  "answer": "Hakeem Olajuwon",
+  "category": "Sports"
+ },
+ {
+  "text": "How long is a regulation NBA court?",
+  "choices": [
+   "100 feet",
+   "90 feet",
+   "84 feet",
+   "94 feet"
+  ],
+  "answer": "94 feet",
+  "category": "Sports"
+ },
+ {
+  "text": "How many points is a touchdown worth in American football?",
+  "choices": [
+   "3",
+   "6",
+   "5",
+   "7"
+  ],
+  "answer": "6",
+  "category": "Sports"
+ },
+ {
+  "text": "How many yards long is an NFL field between the two goal lines?",
+  "choices": [
+   "110",
+   "90",
+   "100",
+   "120"
+  ],
+  "answer": "100",
+  "category": "Sports"
+ },
+ {
+  "text": "Which team won Super Bowl I?",
+  "choices": [
+   "Green Bay Packers",
+   "New York Jets",
+   "Kansas City Chiefs",
+   "Dallas Cowboys"
+  ],
+  "answer": "Green Bay Packers",
+  "category": "Sports"
+ },
+ {
+  "text": "Which team went undefeated through the entire 1972 NFL season, including the Super Bowl?",
+  "choices": [
+   "Oakland Raiders",
+   "Pittsburgh Steelers",
+   "Miami Dolphins",
+   "Dallas Cowboys"
+  ],
+  "answer": "Miami Dolphins",
+  "category": "Sports"
+ },
+ {
+  "text": "How many players per side are on the field in Canadian football?",
+  "choices": [
+   "10",
+   "13",
+   "11",
+   "12"
+  ],
+  "answer": "12",
+  "category": "Sports"
+ },
+ {
+  "text": "The Super Bowl trophy is named after which coach?",
+  "choices": [
+   "Paul Brown",
+   "Tom Landry",
+   "Vince Lombardi",
+   "George Halas"
+  ],
+  "answer": "Vince Lombardi",
+  "category": "Sports"
+ },
+ {
+  "text": "How wide is an NFL field?",
+  "choices": [
+   "60 yards",
+   "53 1/3 yards",
+   "55 yards",
+   "50 yards"
+  ],
+  "answer": "53 1/3 yards",
+  "category": "Sports"
+ },
+ {
+  "text": "In American football, which player snaps the ball to start most plays?",
+  "choices": [
+   "Tackle",
+   "Guard",
+   "Quarterback",
+   "Center"
+  ],
+  "answer": "Center",
+  "category": "Sports"
+ },
+ {
+  "text": "Which Chicago Bears running back was nicknamed 'Sweetness'?",
+  "choices": [
+   "Jim Brown",
+   "Barry Sanders",
+   "Gale Sayers",
+   "Walter Payton"
+  ],
+  "answer": "Walter Payton",
+  "category": "Sports"
+ },
+ {
+  "text": "Which college football award's trophy depicts a player doing a stiff-arm?",
+  "choices": [
+   "Larry O'Brien Trophy",
+   "Conn Smythe Trophy",
+   "Heisman Trophy",
+   "Hart Trophy"
+  ],
+  "answer": "Heisman Trophy",
+  "category": "Sports"
+ },
+ {
+  "text": "In American football, how many downs does the offense get to gain 10 yards?",
+  "choices": [
+   "4",
+   "6",
+   "5",
+   "3"
+  ],
+  "answer": "4",
+  "category": "Sports"
+ },
+ {
+  "text": "In American football, what is it called when the quarterback is tackled behind the line of scrimmage?",
+  "choices": [
+   "Blitz",
+   "Sack",
+   "Fumble",
+   "Safety"
+  ],
+  "answer": "Sack",
+  "category": "Sports"
+ },
+ {
+  "text": "How many innings are in a regulation Major League Baseball game?",
+  "choices": [
+   "8",
+   "10",
+   "9",
+   "7"
+  ],
+  "answer": "9",
+  "category": "Sports"
+ },
+ {
+  "text": "How far is the pitcher's rubber from home plate in Major League Baseball?",
+  "choices": [
+   "60 feet",
+   "60 feet, 6 inches",
+   "58 feet, 6 inches",
+   "62 feet"
+  ],
+  "answer": "60 feet, 6 inches",
+  "category": "Sports"
+ },
+ {
+  "text": "How far apart are the bases on a Major League Baseball diamond?",
+  "choices": [
+   "90 feet",
+   "100 feet",
+   "75 feet",
+   "80 feet"
+  ],
+  "answer": "90 feet",
+  "category": "Sports"
+ },
+ {
+  "text": "Babe Ruth was sold to the New York Yankees by which team?",
+  "choices": [
+   "Boston Red Sox",
+   "Detroit Tigers",
+   "Baltimore Orioles",
+   "Chicago Cubs"
+  ],
+  "answer": "Boston Red Sox",
+  "category": "Sports"
+ },
+ {
+  "text": "Which New York Yankees great was nicknamed 'The Iron Horse'?",
+  "choices": [
+   "Mickey Mantle",
+   "Joe DiMaggio",
+   "Lou Gehrig",
+   "Babe Ruth"
+  ],
+  "answer": "Lou Gehrig",
+  "category": "Sports"
+ },
+ {
+  "text": "Jackie Robinson broke Major League Baseball's color barrier in 1947 with which team?",
+  "choices": [
+   "Brooklyn Dodgers",
+   "New York Giants",
+   "Boston Braves",
+   "St. Louis Cardinals"
+  ],
+  "answer": "Brooklyn Dodgers",
+  "category": "Sports"
+ },
+ {
+  "text": "Which slugger earned the nickname 'Mr. October' for his postseason heroics?",
+  "choices": [
+   "Reggie Jackson",
+   "Willie Mays",
+   "Babe Ruth",
+   "Mickey Mantle"
+  ],
+  "answer": "Reggie Jackson",
+  "category": "Sports"
+ },
+ {
+  "text": "In baseball, what is a grand slam?",
+  "choices": [
+   "A triple play in the ninth inning",
+   "A home run in every inning",
+   "A home run with the bases loaded",
+   "Four hits in one game"
+  ],
+  "answer": "A home run with the bases loaded",
+  "category": "Sports"
+ },
+ {
+  "text": "In baseball, what makes a perfect game different from a no-hitter?",
+  "choices": [
+   "No opposing batter reaches base",
+   "The pitcher throws under 100 pitches",
+   "The game goes extra innings",
+   "The pitcher strikes out every batter"
+  ],
+  "answer": "No opposing batter reaches base",
+  "category": "Sports"
+ },
+ {
+  "text": "In which village is the National Baseball Hall of Fame located?",
+  "choices": [
+   "Toronto, Ontario",
+   "Cooperstown, New York",
+   "Canton, Ohio",
+   "Springfield, Massachusetts"
+  ],
+  "answer": "Cooperstown, New York",
+  "category": "Sports"
+ },
+ {
+  "text": "The 'Green Monster' is the famous left-field wall at which ballpark?",
+  "choices": [
+   "Yankee Stadium",
+   "Wrigley Field",
+   "Fenway Park",
+   "Dodger Stadium"
+  ],
+  "answer": "Fenway Park",
+  "category": "Sports"
+ },
+ {
+  "text": "In which year did Hank Aaron hit his 715th home run, passing Babe Ruth?",
+  "choices": [
+   "1974",
+   "1977",
+   "1971",
+   "1968"
+  ],
+  "answer": "1974",
+  "category": "Sports"
+ },
+ {
+  "text": "Baseball's Cy Young Award honors the best what?",
+  "choices": [
+   "Pitchers",
+   "Managers",
+   "Rookies",
+   "Hitters"
+  ],
+  "answer": "Pitchers",
+  "category": "Sports"
+ },
+ {
+  "text": "In baseball scorekeeping, which number denotes the shortstop?",
+  "choices": [
+   "5",
+   "6",
+   "7",
+   "4"
+  ],
+  "answer": "6",
+  "category": "Sports"
+ },
+ {
+  "text": "In Major League Baseball, what material must bats be made of?",
+  "choices": [
+   "Aluminum",
+   "Carbon fiber",
+   "Wood",
+   "Titanium"
+  ],
+  "answer": "Wood",
+  "category": "Sports"
+ },
+ {
+  "text": "Ivy-covered outfield walls are a famous feature of which ballpark?",
+  "choices": [
+   "Fenway Park",
+   "Wrigley Field",
+   "Dodger Stadium",
+   "Yankee Stadium"
+  ],
+  "answer": "Wrigley Field",
+  "category": "Sports"
+ },
+ {
+  "text": "How many players per team are on the ice in ice hockey, including the goalie?",
+  "choices": [
+   "5",
+   "6",
+   "8",
+   "7"
+  ],
+  "answer": "6",
+  "category": "Sports"
+ },
+ {
+  "text": "Which hockey legend was nicknamed 'The Great One'?",
+  "choices": [
+   "Maurice Richard",
+   "Bobby Hull",
+   "Gordie Howe",
+   "Wayne Gretzky"
+  ],
+  "answer": "Wayne Gretzky",
+  "category": "Sports"
+ },
+ {
+  "text": "What trophy is awarded to the NHL champion?",
+  "choices": [
+   "Calder Cup",
+   "Stanley Cup",
+   "Grey Cup",
+   "Davis Cup"
+  ],
+  "answer": "Stanley Cup",
+  "category": "Sports"
+ },
+ {
+  "text": "In the 1980 'Miracle on Ice', the U.S. Olympic hockey team defeated which team?",
+  "choices": [
+   "Finland",
+   "Sweden",
+   "Canada",
+   "Soviet Union"
+  ],
+  "answer": "Soviet Union",
+  "category": "Sports"
+ },
+ {
+  "text": "What is the diameter of a regulation ice hockey puck?",
+  "choices": [
+   "4 inches",
+   "5 inches",
+   "3 inches",
+   "2 inches"
+  ],
+  "answer": "3 inches",
+  "category": "Sports"
+ },
+ {
+  "text": "In ice hockey, what is it called when a player shoots the puck from their own half across the opponent's goal line untouched?",
+  "choices": [
+   "Boarding",
+   "Offside",
+   "Hooking",
+   "Icing"
+  ],
+  "answer": "Icing",
+  "category": "Sports"
+ },
+ {
+  "text": "Bobby Orr's famous 'flying' overtime goal in 1970 clinched the Stanley Cup for which team?",
+  "choices": [
+   "Montreal Canadiens",
+   "Chicago Black Hawks",
+   "St. Louis Blues",
+   "Boston Bruins"
+  ],
+  "answer": "Boston Bruins",
+  "category": "Sports"
+ },
+ {
+  "text": "In which year did the NHL's 'Original Six' era end with league expansion?",
+  "choices": [
+   "1972",
+   "1967",
+   "1957",
+   "1979"
+  ],
+  "answer": "1967",
+  "category": "Sports"
+ },
+ {
+  "text": "Which tennis Grand Slam tournament is played on grass?",
+  "choices": [
+   "Wimbledon",
+   "French Open",
+   "Australian Open",
+   "US Open"
+  ],
+  "answer": "Wimbledon",
+  "category": "Sports"
+ },
+ {
+  "text": "On what surface is the French Open at Roland Garros played?",
+  "choices": [
+   "Clay",
+   "Hard court",
+   "Grass",
+   "Carpet"
+  ],
+  "answer": "Clay",
+  "category": "Sports"
+ },
+ {
+  "text": "In tennis, what is a score of 40-40 called?",
+  "choices": [
+   "Advantage",
+   "Deuce",
+   "Love",
+   "Tiebreak"
+  ],
+  "answer": "Deuce",
+  "category": "Sports"
+ },
+ {
+  "text": "In 1938, who became the first player to win all four major singles titles in one calendar year?",
+  "choices": [
+   "Fred Perry",
+   "Don Budge",
+   "Bill Tilden",
+   "Rod Laver"
+  ],
+  "answer": "Don Budge",
+  "category": "Sports"
+ },
+ {
+  "text": "Rod Laver won the calendar-year Grand Slam in which two years?",
+  "choices": [
+   "1960 and 1965",
+   "1964 and 1970",
+   "1958 and 1967",
+   "1962 and 1969"
+  ],
+  "answer": "1962 and 1969",
+  "category": "Sports"
+ },
+ {
+  "text": "In 1988, who won all four Grand Slam singles titles plus Olympic gold, the 'Golden Slam'?",
+  "choices": [
+   "Chris Evert",
+   "Martina Navratilova",
+   "Steffi Graf",
+   "Monica Seles"
+  ],
+  "answer": "Steffi Graf",
+  "category": "Sports"
+ },
+ {
+  "text": "In 1975, who became the first Black man to win the Wimbledon singles title?",
+  "choices": [
+   "Arthur Ashe",
+   "Yannick Noah",
+   "MaliVai Washington",
+   "James Blake"
+  ],
+  "answer": "Arthur Ashe",
+  "category": "Sports"
+ },
+ {
+  "text": "Which Swedish player won five consecutive Wimbledon singles titles from 1976 to 1980?",
+  "choices": [
+   "Stefan Edberg",
+   "Mats Wilander",
+   "Ivan Lendl",
+   "Bjorn Borg"
+  ],
+  "answer": "Bjorn Borg",
+  "category": "Sports"
+ },
+ {
+  "text": "How high is a tennis net at the center?",
+  "choices": [
+   "3.5 feet",
+   "2.5 feet",
+   "3 feet",
+   "4 feet"
+  ],
+  "answer": "3 feet",
+  "category": "Sports"
+ },
+ {
+  "text": "In tennis, what is a legal serve that the receiver fails to touch called?",
+  "choices": [
+   "Volley",
+   "Fault",
+   "Ace",
+   "Let"
+  ],
+  "answer": "Ace",
+  "category": "Sports"
+ },
+ {
+  "text": "How many Wimbledon singles titles did Martina Navratilova win?",
+  "choices": [
+   "6",
+   "9",
+   "8",
+   "7"
+  ],
+  "answer": "9",
+  "category": "Sports"
+ },
+ {
+  "text": "Which treat is a famous tradition for spectators at Wimbledon?",
+  "choices": [
+   "Funnel cake",
+   "Churros",
+   "Strawberries and cream",
+   "Pretzels with mustard"
+  ],
+  "answer": "Strawberries and cream",
+  "category": "Sports"
+ },
+ {
+  "text": "What is the term for a score of three under par on a single golf hole?",
+  "choices": [
+   "Phoenix",
+   "Albatross",
+   "Eagle",
+   "Condor"
+  ],
+  "answer": "Albatross",
+  "category": "Sports"
+ },
+ {
+  "text": "Under the Rules of Golf, what is the maximum number of clubs a player may carry?",
+  "choices": [
+   "14",
+   "13",
+   "12",
+   "16"
+  ],
+  "answer": "14",
+  "category": "Sports"
+ },
+ {
+  "text": "What does the winner of the Masters Tournament traditionally receive?",
+  "choices": [
+   "A green jacket",
+   "A silver plate",
+   "A gold belt",
+   "The Claret Jug"
+  ],
+  "answer": "A green jacket",
+  "category": "Sports"
+ },
+ {
+  "text": "The Claret Jug is awarded to the winner of which golf championship?",
+  "choices": [
+   "The U.S. Open",
+   "The Masters",
+   "The PGA Championship",
+   "The Open Championship"
+  ],
+  "answer": "The Open Championship",
+  "category": "Sports"
+ },
+ {
+  "text": "St Andrews, known as the 'Home of Golf', is in which country?",
+  "choices": [
+   "England",
+   "Scotland",
+   "Wales",
+   "Ireland"
+  ],
+  "answer": "Scotland",
+  "category": "Sports"
+ },
+ {
+  "text": "Which golf legend was nicknamed 'The Golden Bear'?",
+  "choices": [
+   "Jack Nicklaus",
+   "Greg Norman",
+   "Gary Player",
+   "Arnold Palmer"
+  ],
+  "answer": "Jack Nicklaus",
+  "category": "Sports"
+ },
+ {
+  "text": "Which amateur golfer won all four of golf's major titles of the time in 1930?",
+  "choices": [
+   "Gene Sarazen",
+   "Ben Hogan",
+   "Walter Hagen",
+   "Bobby Jones"
+  ],
+  "answer": "Bobby Jones",
+  "category": "Sports"
+ },
+ {
+  "text": "What is the diameter of a regulation golf hole?",
+  "choices": [
+   "4.25 inches",
+   "4.75 inches",
+   "3.5 inches",
+   "5 inches"
+  ],
+  "answer": "4.25 inches",
+  "category": "Sports"
+ },
+ {
+  "text": "In golf, what is a score of one over par on a hole called?",
+  "choices": [
+   "Par-plus",
+   "Bogey",
+   "Birdie",
+   "Eagle"
+  ],
+  "answer": "Bogey",
+  "category": "Sports"
+ },
+ {
+  "text": "How many holes are in a standard round of golf?",
+  "choices": [
+   "12",
+   "24",
+   "18",
+   "9"
+  ],
+  "answer": "18",
+  "category": "Sports"
+ },
+ {
+  "text": "Which golf club is mainly used to roll the ball into the hole on the green?",
+  "choices": [
+   "Fairway wood",
+   "Driver",
+   "Wedge",
+   "Putter"
+  ],
+  "answer": "Putter",
+  "category": "Sports"
+ },
+ {
+  "text": "The Masters golf tournament is played at which course?",
+  "choices": [
+   "Pebble Beach",
+   "St Andrews",
+   "Augusta National",
+   "Pinehurst No. 2"
+  ],
+  "answer": "Augusta National",
+  "category": "Sports"
+ },
+ {
+  "text": "How many points is a field goal worth in American football?",
+  "choices": [
+   "2",
+   "1",
+   "4",
+   "3"
+  ],
+  "answer": "3",
+  "category": "Sports"
+ },
+ {
+  "text": "Which Frenchman is credited as the founder of the modern Olympic Games?",
+  "choices": [
+   "Pierre de Coubertin",
+   "Gustave Eiffel",
+   "Jules Rimet",
+   "Henri Delaunay"
+  ],
+  "answer": "Pierre de Coubertin",
+  "category": "Sports"
+ },
+ {
+  "text": "At which Olympics did Jesse Owens win four gold medals?",
+  "choices": [
+   "Amsterdam 1928",
+   "Los Angeles 1932",
+   "London 1948",
+   "Berlin 1936"
+  ],
+  "answer": "Berlin 1936",
+  "category": "Sports"
+ },
+ {
+  "text": "Who scored the first perfect 10 in Olympic gymnastics, at the 1976 Games?",
+  "choices": [
+   "Olga Korbut",
+   "Ludmilla Tourischeva",
+   "Nadia Comaneci",
+   "Mary Lou Retton"
+  ],
+  "answer": "Nadia Comaneci",
+  "category": "Sports"
+ },
+ {
+  "text": "How many gold medals did swimmer Mark Spitz win at the 1972 Munich Olympics?",
+  "choices": [
+   "6",
+   "7",
+   "5",
+   "8"
+  ],
+  "answer": "7",
+  "category": "Sports"
+ },
+ {
+  "text": "At the 1984 Olympics, Carl Lewis won the 100m, 200m, 4x100m relay and which other event?",
+  "choices": [
+   "Triple jump",
+   "Long jump",
+   "High jump",
+   "400 meters"
+  ],
+  "answer": "Long jump",
+  "category": "Sports"
+ },
+ {
+  "text": "Where were the first Winter Olympic Games held in 1924?",
+  "choices": [
+   "Lake Placid, USA",
+   "Oslo, Norway",
+   "St. Moritz, Switzerland",
+   "Chamonix, France"
+  ],
+  "answer": "Chamonix, France",
+  "category": "Sports"
+ },
+ {
+  "text": "What is the official distance of a marathon?",
+  "choices": [
+   "42.195 km (26.2 miles)",
+   "41.3 km (25.7 miles)",
+   "45 km (28 miles)",
+   "40 km (24.9 miles)"
+  ],
+  "answer": "42.195 km (26.2 miles)",
+  "category": "Sports"
+ },
+ {
+  "text": "Ethiopia's Abebe Bikila won the 1960 Olympic marathon in Rome while running how?",
+  "choices": [
+   "Backwards for the last mile",
+   "In sandals",
+   "With a broken wrist",
+   "Barefoot"
+  ],
+  "answer": "Barefoot",
+  "category": "Sports"
+ },
+ {
+  "text": "Bob Beamon's famous leap at the 1968 Olympics came in which event?",
+  "choices": [
+   "High jump",
+   "Triple jump",
+   "Long jump",
+   "Pole vault"
+  ],
+  "answer": "Long jump",
+  "category": "Sports"
+ },
+ {
+  "text": "The 'Fosbury Flop' is a technique used in which event?",
+  "choices": [
+   "Pole vault",
+   "High jump",
+   "Diving",
+   "Long jump"
+  ],
+  "answer": "High jump",
+  "category": "Sports"
+ },
+ {
+  "text": "Where were the ancient Olympic Games held?",
+  "choices": [
+   "Olympia",
+   "Athens",
+   "Sparta",
+   "Delphi"
+  ],
+  "answer": "Olympia",
+  "category": "Sports"
+ },
+ {
+  "text": "At the 1980 Lake Placid Olympics, Eric Heiden won all five men's events in which sport?",
+  "choices": [
+   "Cross-country skiing",
+   "Alpine skiing",
+   "Biathlon",
+   "Speed skating"
+  ],
+  "answer": "Speed skating",
+  "category": "Sports"
+ },
+ {
+  "text": "Olympic gold medals awarded in modern times are made mostly of which metal?",
+  "choices": [
+   "Platinum",
+   "Silver",
+   "Bronze",
+   "Gold"
+  ],
+  "answer": "Silver",
+  "category": "Sports"
+ },
+ {
+  "text": "The biathlon combines cross-country skiing with what?",
+  "choices": [
+   "Archery",
+   "Ski jumping",
+   "Rifle shooting",
+   "Speed skating"
+  ],
+  "answer": "Rifle shooting",
+  "category": "Sports"
+ },
+ {
+  "text": "Norway's Sonja Henie won three Olympic gold medals in which sport?",
+  "choices": [
+   "Speed skating",
+   "Figure skating",
+   "Alpine skiing",
+   "Luge"
+  ],
+  "answer": "Figure skating",
+  "category": "Sports"
+ },
+ {
+  "text": "Jean-Claude Killy swept all three men's alpine skiing events at which Winter Olympics?",
+  "choices": [
+   "Squaw Valley 1960",
+   "Innsbruck 1964",
+   "Sapporo 1972",
+   "Grenoble 1968"
+  ],
+  "answer": "Grenoble 1968",
+  "category": "Sports"
+ },
+ {
+  "text": "At the 1948 Olympics, 'The Flying Housewife' Fanny Blankers-Koen won four golds for which country?",
+  "choices": [
+   "Denmark",
+   "Norway",
+   "Belgium",
+   "Netherlands"
+  ],
+  "answer": "Netherlands",
+  "category": "Sports"
+ },
+ {
+  "text": "At the 1952 Olympics, Emil Zatopek won the 5,000m, the 10,000m and which other race?",
+  "choices": [
+   "3,000 meters",
+   "Steeplechase",
+   "Marathon",
+   "1,500 meters"
+  ],
+  "answer": "Marathon",
+  "category": "Sports"
+ },
+ {
+  "text": "Which gymnastics apparatus is used only in women's artistic gymnastics?",
+  "choices": [
+   "Rings",
+   "Pommel horse",
+   "Balance beam",
+   "Parallel bars"
+  ],
+  "answer": "Balance beam",
+  "category": "Sports"
+ },
+ {
+  "text": "In curling, what is the circular target area called?",
+  "choices": [
+   "The house",
+   "The rink",
+   "The end",
+   "The hack"
+  ],
+  "answer": "The house",
+  "category": "Sports"
+ },
+ {
+  "text": "In alpine skiing, which discipline is the fastest, with the fewest turns?",
+  "choices": [
+   "Super-G",
+   "Downhill",
+   "Slalom",
+   "Giant slalom"
+  ],
+  "answer": "Downhill",
+  "category": "Sports"
+ },
+ {
+  "text": "In modern cricket, how many legal deliveries make up an over?",
+  "choices": [
+   "10",
+   "5",
+   "8",
+   "6"
+  ],
+  "answer": "6",
+  "category": "Sports"
+ },
+ {
+  "text": "How long is a cricket pitch between the two sets of stumps?",
+  "choices": [
+   "22 yards",
+   "20 yards",
+   "18 yards",
+   "24 yards"
+  ],
+  "answer": "22 yards",
+  "category": "Sports"
+ },
+ {
+  "text": "In cricket, what is it called when a batter is dismissed without scoring a run?",
+  "choices": [
+   "Zip",
+   "Goose",
+   "Duck",
+   "Blob"
+  ],
+  "answer": "Duck",
+  "category": "Sports"
+ },
+ {
+  "text": "Cricket's Ashes series is contested between England and which country?",
+  "choices": [
+   "Australia",
+   "India",
+   "New Zealand",
+   "South Africa"
+  ],
+  "answer": "Australia",
+  "category": "Sports"
+ },
+ {
+  "text": "What was Sir Donald Bradman's career Test batting average?",
+  "choices": [
+   "95.14",
+   "89.78",
+   "99.94",
+   "100.00"
+  ],
+  "answer": "99.94",
+  "category": "Sports"
+ },
+ {
+  "text": "Which team won the first men's Cricket World Cup in 1975?",
+  "choices": [
+   "England",
+   "West Indies",
+   "Australia",
+   "India"
+  ],
+  "answer": "West Indies",
+  "category": "Sports"
+ },
+ {
+  "text": "In 2010, who scored the first double century in men's One Day International cricket?",
+  "choices": [
+   "Ricky Ponting",
+   "Sachin Tendulkar",
+   "Virender Sehwag",
+   "Brian Lara"
+  ],
+  "answer": "Sachin Tendulkar",
+  "category": "Sports"
+ },
+ {
+  "text": "In cricket, what does LBW stand for?",
+  "choices": [
+   "Line behind wicket",
+   "Long ball wide",
+   "Leg before wicket",
+   "Lost bat warning"
+  ],
+  "answer": "Leg before wicket",
+  "category": "Sports"
+ },
+ {
+  "text": "How many players does each side have on the field in rugby union?",
+  "choices": [
+   "15",
+   "13",
+   "12",
+   "11"
+  ],
+  "answer": "15",
+  "category": "Sports"
+ },
+ {
+  "text": "How many points is a try worth in rugby union?",
+  "choices": [
+   "3",
+   "5",
+   "6",
+   "4"
+  ],
+  "answer": "5",
+  "category": "Sports"
+ },
+ {
+  "text": "The Rugby World Cup trophy is named after which person?",
+  "choices": [
+   "Rowland Hill",
+   "Pierre de Coubertin",
+   "Thomas Arnold",
+   "William Webb Ellis"
+  ],
+  "answer": "William Webb Ellis",
+  "category": "Sports"
+ },
+ {
+  "text": "Which country won the first Rugby World Cup, in 1987?",
+  "choices": [
+   "New Zealand",
+   "Australia",
+   "England",
+   "France"
+  ],
+  "answer": "New Zealand",
+  "category": "Sports"
+ },
+ {
+  "text": "In rugby, what is the restart where the forwards bind together and push against each other?",
+  "choices": [
+   "Maul",
+   "Lineout",
+   "Scrum",
+   "Ruck"
+  ],
+  "answer": "Scrum",
+  "category": "Sports"
+ },
+ {
+  "text": "What was Muhammad Ali's birth name?",
+  "choices": [
+   "Floyd Patterson",
+   "Cassius Clay",
+   "Joe Louis Barrow",
+   "Sonny Liston"
+  ],
+  "answer": "Cassius Clay",
+  "category": "Sports"
+ },
+ {
+  "text": "Muhammad Ali fought whom in the 1974 'Rumble in the Jungle'?",
+  "choices": [
+   "Joe Frazier",
+   "Ken Norton",
+   "Sonny Liston",
+   "George Foreman"
+  ],
+  "answer": "George Foreman",
+  "category": "Sports"
+ },
+ {
+  "text": "The martial art of judo originated in which country?",
+  "choices": [
+   "China",
+   "Japan",
+   "Korea",
+   "Brazil"
+  ],
+  "answer": "Japan",
+  "category": "Sports"
+ },
+ {
+  "text": "The martial art of taekwondo originated in which country?",
+  "choices": [
+   "Japan",
+   "Korea",
+   "Thailand",
+   "China"
+  ],
+  "answer": "Korea",
+  "category": "Sports"
+ },
+ {
+  "text": "What is the name of the ring in which sumo wrestlers compete?",
+  "choices": [
+   "Tatami",
+   "Mawashi",
+   "Dohyo",
+   "Dojo"
+  ],
+  "answer": "Dohyo",
+  "category": "Sports"
+ },
+ {
+  "text": "Olympic fencing uses three weapons: the foil, the epee, and which other?",
+  "choices": [
+   "Sabre",
+   "Scimitar",
+   "Cutlass",
+   "Rapier"
+  ],
+  "answer": "Sabre",
+  "category": "Sports"
+ },
+ {
+  "text": "Heavyweight champion Rocky Marciano retired undefeated with what professional record?",
+  "choices": [
+   "49-0",
+   "47-0",
+   "52-0",
+   "50-0"
+  ],
+  "answer": "49-0",
+  "category": "Sports"
+ },
+ {
+  "text": "Modern boxing's foundational rules, published in 1867, are named after whom?",
+  "choices": [
+   "Lord Lonsdale",
+   "The Marquess of Queensberry",
+   "The Duke of Wellington",
+   "The Earl of Sandwich"
+  ],
+  "answer": "The Marquess of Queensberry",
+  "category": "Sports"
+ },
+ {
+  "text": "What color jersey does the overall leader of the Tour de France wear?",
+  "choices": [
+   "Pink",
+   "White",
+   "Yellow",
+   "Green"
+  ],
+  "answer": "Yellow",
+  "category": "Sports"
+ },
+ {
+  "text": "What color jersey does the overall leader of the Giro d'Italia wear?",
+  "choices": [
+   "Pink",
+   "Red",
+   "Blue",
+   "Yellow"
+  ],
+  "answer": "Pink",
+  "category": "Sports"
+ },
+ {
+  "text": "In which year was the first Tour de France held?",
+  "choices": [
+   "1923",
+   "1896",
+   "1910",
+   "1903"
+  ],
+  "answer": "1903",
+  "category": "Sports"
+ },
+ {
+  "text": "Formula One legend Ayrton Senna was from which country?",
+  "choices": [
+   "Portugal",
+   "Brazil",
+   "Italy",
+   "Argentina"
+  ],
+  "answer": "Brazil",
+  "category": "Sports"
+ },
+ {
+  "text": "Juan Manuel Fangio, five-time Formula One champion in the 1950s, was from which country?",
+  "choices": [
+   "Argentina",
+   "Spain",
+   "Italy",
+   "Brazil"
+  ],
+  "answer": "Argentina",
+  "category": "Sports"
+ },
+ {
+  "text": "What drink is traditionally given to the winner of the Indianapolis 500?",
+  "choices": [
+   "Iced tea",
+   "Orange juice",
+   "Milk",
+   "Lemonade"
+  ],
+  "answer": "Milk",
+  "category": "Sports"
+ },
+ {
+  "text": "In which country is the 24 Hours of Le Mans endurance race held?",
+  "choices": [
+   "Italy",
+   "Belgium",
+   "Germany",
+   "France"
+  ],
+  "answer": "France",
+  "category": "Sports"
+ },
+ {
+  "text": "In 1954, who ran the first recorded mile in under four minutes?",
+  "choices": [
+   "John Landy",
+   "Roger Bannister",
+   "Jim Ryun",
+   "Sebastian Coe"
+  ],
+  "answer": "Roger Bannister",
+  "category": "Sports"
+ },
+ {
+  "text": "How long is one lap of a standard outdoor running track?",
+  "choices": [
+   "200 meters",
+   "500 meters",
+   "440 meters",
+   "400 meters"
+  ],
+  "answer": "400 meters",
+  "category": "Sports"
+ },
+ {
+  "text": "What is the standard distance of the Olympic steeplechase race?",
+  "choices": [
+   "1,500 meters",
+   "3,000 meters",
+   "2,000 meters",
+   "5,000 meters"
+  ],
+  "answer": "3,000 meters",
+  "category": "Sports"
+ },
+ {
+  "text": "Which athletics event uses a metal ball attached to a wire with a handle?",
+  "choices": [
+   "Discus",
+   "Shot put",
+   "Javelin",
+   "Hammer throw"
+  ],
+  "answer": "Hammer throw",
+  "category": "Sports"
+ },
+ {
+  "text": "In an individual medley swimming race, which stroke is swum first?",
+  "choices": [
+   "Butterfly",
+   "Freestyle",
+   "Backstroke",
+   "Breaststroke"
+  ],
+  "answer": "Butterfly",
+  "category": "Sports"
+ },
+ {
+  "text": "How long is an Olympic-size swimming pool?",
+  "choices": [
+   "100 meters",
+   "25 meters",
+   "50 meters",
+   "40 meters"
+  ],
+  "answer": "50 meters",
+  "category": "Sports"
+ },
+ {
+  "text": "Olympic swimming champion Johnny Weissmuller later became famous for playing which film role?",
+  "choices": [
+   "Zorro",
+   "Flash Gordon",
+   "Tarzan",
+   "Superman"
+  ],
+  "answer": "Tarzan",
+  "category": "Sports"
+ },
+ {
+  "text": "In competitive swimming, races in which stroke start with swimmers already in the water?",
+  "choices": [
+   "Freestyle",
+   "Breaststroke",
+   "Butterfly",
+   "Backstroke"
+  ],
+  "answer": "Backstroke",
+  "category": "Sports"
+ },
+ {
+  "text": "The annual 'Boat Race' on the River Thames is contested by Oxford and which university?",
+  "choices": [
+   "Cambridge",
+   "Edinburgh",
+   "London",
+   "Durham"
+  ],
+  "answer": "Cambridge",
+  "category": "Sports"
+ },
+ {
+  "text": "The America's Cup is a famous trophy in which sport?",
+  "choices": [
+   "Sailing",
+   "Rowing",
+   "Golf",
+   "Polo"
+  ],
+  "answer": "Sailing",
+  "category": "Sports"
+ },
+ {
+  "text": "Volleyball's inventor, William G. Morgan, originally called the game what?",
+  "choices": [
+   "Bounceball",
+   "Paddleball",
+   "Mintonette",
+   "Netball"
+  ],
+  "answer": "Mintonette",
+  "category": "Sports"
+ },
+ {
+  "text": "How many players per side are on the court in indoor volleyball?",
+  "choices": [
+   "7",
+   "5",
+   "6",
+   "4"
+  ],
+  "answer": "6",
+  "category": "Sports"
+ },
+ {
+  "text": "What is the object hit back and forth in badminton called?",
+  "choices": [
+   "Puck",
+   "Pellet",
+   "Birdcage",
+   "Shuttlecock"
+  ],
+  "answer": "Shuttlecock",
+  "category": "Sports"
+ },
+ {
+  "text": "Under modern rules, a game of table tennis is played to how many points?",
+  "choices": [
+   "11",
+   "10",
+   "15",
+   "21"
+  ],
+  "answer": "11",
+  "category": "Sports"
+ },
+ {
+  "text": "In ten-pin bowling, what is three strikes in a row called?",
+  "choices": [
+   "Triple crown",
+   "Hat trick",
+   "Turkey",
+   "Clover"
+  ],
+  "answer": "Turkey",
+  "category": "Sports"
+ },
+ {
+  "text": "What is a perfect score in ten-pin bowling?",
+  "choices": [
+   "250",
+   "200",
+   "360",
+   "300"
+  ],
+  "answer": "300",
+  "category": "Sports"
+ },
+ {
+  "text": "Lacrosse was originally developed by which people?",
+  "choices": [
+   "Ancient Romans",
+   "Indigenous peoples of North America",
+   "Scottish highlanders",
+   "French colonists"
+  ],
+  "answer": "Indigenous peoples of North America",
+  "category": "Sports"
+ },
+ {
+  "text": "What are the timed periods of play in a polo match called?",
+  "choices": [
+   "Chukkas",
+   "Frames",
+   "Innings",
+   "Bouts"
+  ],
+  "answer": "Chukkas",
+  "category": "Sports"
+ },
+ {
+  "text": "In snooker, what is the standard maximum break?",
+  "choices": [
+   "100",
+   "147",
+   "167",
+   "180"
+  ],
+  "answer": "147",
+  "category": "Sports"
+ },
+ {
+  "text": "In darts, what is the highest score possible with three darts?",
+  "choices": [
+   "180",
+   "150",
+   "171",
+   "200"
+  ],
+  "answer": "180",
+  "category": "Sports"
+ },
+ {
+  "text": "Olympic weightlifting consists of the snatch and which other lift?",
+  "choices": [
+   "Clean and jerk",
+   "Bench press",
+   "Squat",
+   "Deadlift"
+  ],
+  "answer": "Clean and jerk",
+  "category": "Sports"
+ },
+ {
+  "text": "How many players per team are on the court in team handball, including the goalkeeper?",
+  "choices": [
+   "8",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": "7",
+  "category": "Sports"
+ },
+ {
+  "text": "Hurling is a traditional field sport from which country?",
+  "choices": [
+   "Wales",
+   "Ireland",
+   "Scotland",
+   "Iceland"
+  ],
+  "answer": "Ireland",
+  "category": "Sports"
+ },
+ {
+  "text": "In Australian rules football, how many points is a goal worth?",
+  "choices": [
+   "6",
+   "7",
+   "5",
+   "3"
+  ],
+  "answer": "6",
+  "category": "Sports"
+ },
+ {
+  "text": "The contact team sport kabaddi originated in which country?",
+  "choices": [
+   "Brazil",
+   "Japan",
+   "Egypt",
+   "India"
+  ],
+  "answer": "India",
+  "category": "Sports"
+ },
+ {
+  "text": "Sepak takraw, a net sport played mainly with the feet, is most associated with which region?",
+  "choices": [
+   "Southeast Asia",
+   "Scandinavia",
+   "South America",
+   "West Africa"
+  ],
+  "answer": "Southeast Asia",
+  "category": "Sports"
+ }
+]

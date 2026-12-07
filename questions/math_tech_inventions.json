@@ -1,0 +1,1861 @@
+[
+ {
+  "text": "What is 15% of 200?",
+  "choices": [
+   "15",
+   "35",
+   "20",
+   "30"
+  ],
+  "answer": "30",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is the square root of 225?",
+  "choices": [
+   "15",
+   "13",
+   "14",
+   "25"
+  ],
+  "answer": "15",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What do the interior angles of any triangle add up to?",
+  "choices": [
+   "180 degrees",
+   "270 degrees",
+   "90 degrees",
+   "360 degrees"
+  ],
+  "answer": "180 degrees",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "How many edges does a cube have?",
+  "choices": [
+   "8",
+   "6",
+   "12",
+   "10"
+  ],
+  "answer": "12",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "How many faces does a regular dodecahedron have?",
+  "choices": [
+   "10",
+   "8",
+   "12",
+   "20"
+  ],
+  "answer": "12",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is the smallest prime number?",
+  "choices": [
+   "1",
+   "0",
+   "3",
+   "2"
+  ],
+  "answer": "2",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What year does the Roman numeral MCMXC represent?",
+  "choices": [
+   "1990",
+   "2090",
+   "1940",
+   "1890"
+  ],
+  "answer": "1990",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is pi rounded to two decimal places?",
+  "choices": [
+   "3.41",
+   "3.16",
+   "3.12",
+   "3.14"
+  ],
+  "answer": "3.14",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "How many feet are in a mile?",
+  "choices": [
+   "1,760",
+   "5,820",
+   "5,280",
+   "3,280"
+  ],
+  "answer": "5,280",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Exactly how many centimeters are in one inch?",
+  "choices": [
+   "2.20",
+   "2.54",
+   "3.28",
+   "1.61"
+  ],
+  "answer": "2.54",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "At sea level, water boils at what temperature in degrees Fahrenheit?",
+  "choices": [
+   "100",
+   "212",
+   "180",
+   "232"
+  ],
+  "answer": "212",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "At what temperature do the Celsius and Fahrenheit scales show the same number?",
+  "choices": [
+   "100",
+   "0",
+   "-40",
+   "-32"
+  ],
+  "answer": "-40",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "A googol is 10 raised to what power?",
+  "choices": [
+   "1 million",
+   "1,000",
+   "10",
+   "100"
+  ],
+  "answer": "100",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is the value of 0! (zero factorial)?",
+  "choices": [
+   "Undefined",
+   "1",
+   "0",
+   "Infinity"
+  ],
+  "answer": "1",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What number comes next in the sequence 1, 1, 2, 3, 5, 8, 13, ...?",
+  "choices": [
+   "20",
+   "21",
+   "26",
+   "18"
+  ],
+  "answer": "21",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "A right triangle has legs of length 3 and 4. How long is the hypotenuse?",
+  "choices": [
+   "4.5",
+   "6",
+   "5",
+   "7"
+  ],
+  "answer": "5",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which formula gives the area of a circle with radius r?",
+  "choices": [
+   "2 x pi x r",
+   "pi x r squared",
+   "r squared / pi",
+   "pi x diameter"
+  ],
+  "answer": "pi x r squared",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is a nine-sided polygon called?",
+  "choices": [
+   "Decagon",
+   "Nonagon",
+   "Heptagon",
+   "Octagon"
+  ],
+  "answer": "Nonagon",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "How many minutes are in one day?",
+  "choices": [
+   "2,400",
+   "1,440",
+   "1,200",
+   "3,600"
+  ],
+  "answer": "1,440",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which ancient Greek mathematician wrote the geometry text 'Elements'?",
+  "choices": [
+   "Pythagoras",
+   "Archimedes",
+   "Aristotle",
+   "Euclid"
+  ],
+  "answer": "Euclid",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which ancient Greek reportedly shouted 'Eureka!' after a discovery about buoyancy?",
+  "choices": [
+   "Euclid",
+   "Archimedes",
+   "Plato",
+   "Hippocrates"
+  ],
+  "answer": "Archimedes",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which mathematician published the proof of Fermat's Last Theorem in 1995?",
+  "choices": [
+   "Andrew Wiles",
+   "John Nash",
+   "Grigori Perelman",
+   "Paul Erdos"
+  ],
+  "answer": "Andrew Wiles",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who developed calculus independently of Isaac Newton in the late 1600s?",
+  "choices": [
+   "Blaise Pascal",
+   "Leonhard Euler",
+   "Rene Descartes",
+   "Gottfried Leibniz"
+  ],
+  "answer": "Gottfried Leibniz",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The golden ratio is approximately equal to what?",
+  "choices": [
+   "1.414",
+   "1.732",
+   "2.718",
+   "1.618"
+  ],
+  "answer": "1.618",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "How many prime numbers are there between 1 and 20?",
+  "choices": [
+   "7",
+   "8",
+   "9",
+   "6"
+  ],
+  "answer": "8",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The word 'algorithm' comes from the name of which Persian mathematician?",
+  "choices": [
+   "Omar Khayyam",
+   "Avicenna",
+   "Al-Biruni",
+   "Al-Khwarizmi"
+  ],
+  "answer": "Al-Khwarizmi",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is the median of 3, 9, 4, 7, and 1?",
+  "choices": [
+   "4.8",
+   "7",
+   "3",
+   "4"
+  ],
+  "answer": "4",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What does the metric prefix 'micro' mean?",
+  "choices": [
+   "One billionth",
+   "One hundredth",
+   "One thousandth",
+   "One millionth"
+  ],
+  "answer": "One millionth",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "When rolling two standard six-sided dice, which total is most likely?",
+  "choices": [
+   "6",
+   "7",
+   "8",
+   "12"
+  ],
+  "answer": "7",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is the probability of flipping a fair coin and getting heads twice in a row?",
+  "choices": [
+   "1/3",
+   "1/8",
+   "1/2",
+   "1/4"
+  ],
+  "answer": "1/4",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is 1/3 + 1/6?",
+  "choices": [
+   "2/9",
+   "1/9",
+   "1/2",
+   "2/3"
+  ],
+  "answer": "1/2",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "If you drive at 60 mph for 2.5 hours, how far do you travel?",
+  "choices": [
+   "120 miles",
+   "150 miles",
+   "160 miles",
+   "140 miles"
+  ],
+  "answer": "150 miles",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is each interior angle of a regular hexagon?",
+  "choices": [
+   "108 degrees",
+   "144 degrees",
+   "120 degrees",
+   "135 degrees"
+  ],
+  "answer": "120 degrees",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "How many items are in a baker's dozen?",
+  "choices": [
+   "13",
+   "12",
+   "16",
+   "14"
+  ],
+  "answer": "13",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "A perfect number equals the sum of its proper divisors. Which of these is perfect?",
+  "choices": [
+   "6",
+   "8",
+   "10",
+   "12"
+  ],
+  "answer": "6",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is the sum of all whole numbers from 1 to 100?",
+  "choices": [
+   "5,100",
+   "5,050",
+   "5,000",
+   "10,100"
+  ],
+  "answer": "5,050",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "How many vertices (corners) does a square-based pyramid have?",
+  "choices": [
+   "8",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": "5",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is a triangle with three sides of different lengths called?",
+  "choices": [
+   "Obtuse",
+   "Scalene",
+   "Isosceles",
+   "Equilateral"
+  ],
+  "answer": "Scalene",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which mathematician's life inspired the film 'A Beautiful Mind'?",
+  "choices": [
+   "Alan Turing",
+   "Kurt Godel",
+   "John von Neumann",
+   "John Nash"
+  ],
+  "answer": "John Nash",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which English mathematician introduced the infinity symbol in 1655?",
+  "choices": [
+   "Edmond Halley",
+   "John Wallis",
+   "John Napier",
+   "Isaac Newton"
+  ],
+  "answer": "John Wallis",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "How many square feet are in one acre?",
+  "choices": [
+   "43,560",
+   "10,000",
+   "27,878",
+   "52,800"
+  ],
+  "answer": "43,560",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "How many pints are in a US liquid gallon?",
+  "choices": [
+   "8",
+   "6",
+   "4",
+   "16"
+  ],
+  "answer": "8",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Using standard order of operations, what is 2 + 2 x 2?",
+  "choices": [
+   "8",
+   "6",
+   "10",
+   "4"
+  ],
+  "answer": "6",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "In Pascal's triangle, which row comes right after 1 4 6 4 1?",
+  "choices": [
+   "1 5 10 10 5 1",
+   "1 4 10 10 4 1",
+   "1 5 9 9 5 1",
+   "1 5 8 8 5 1"
+  ],
+  "answer": "1 5 10 10 5 1",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which of these numbers is prime?",
+  "choices": [
+   "57",
+   "87",
+   "51",
+   "61"
+  ],
+  "answer": "61",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "1729, the smallest number that is a sum of two cubes in two ways, is linked to which mathematician?",
+  "choices": [
+   "Leonhard Euler",
+   "Carl Friedrich Gauss",
+   "Srinivasa Ramanujan",
+   "Pierre de Fermat"
+  ],
+  "answer": "Srinivasa Ramanujan",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "In Euler's identity, e^(i x pi) + 1 equals what?",
+  "choices": [
+   "2",
+   "1",
+   "0",
+   "pi"
+  ],
+  "answer": "0",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which of these numbers is divisible by 9?",
+  "choices": [
+   "3,456",
+   "2,345",
+   "4,567",
+   "1,234"
+  ],
+  "answer": "3,456",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "How many sides (surfaces) does a Mobius strip have?",
+  "choices": [
+   "Two",
+   "One",
+   "Zero",
+   "Three"
+  ],
+  "answer": "One",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which mathematician wrote 'Liber Abaci' (1202), spreading Hindu-Arabic numerals in Europe?",
+  "choices": [
+   "Al-Khwarizmi",
+   "Copernicus",
+   "Fibonacci",
+   "Euclid"
+  ],
+  "answer": "Fibonacci",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Achilles and the tortoise is a famous paradox attributed to whom?",
+  "choices": [
+   "Pythagoras",
+   "Socrates",
+   "Zeno of Elea",
+   "Aesop"
+  ],
+  "answer": "Zeno of Elea",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which mathematician coined the term 'fractal'?",
+  "choices": [
+   "Benoit Mandelbrot",
+   "Georg Cantor",
+   "Gaston Julia",
+   "Henri Poincare"
+  ],
+  "answer": "Benoit Mandelbrot",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which NASA mathematician, featured in 'Hidden Figures', checked John Glenn's orbit math?",
+  "choices": [
+   "Ada Lovelace",
+   "Margaret Hamilton",
+   "Grace Hopper",
+   "Katherine Johnson"
+  ],
+  "answer": "Katherine Johnson",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who introduced logarithms in a 1614 publication?",
+  "choices": [
+   "John Napier",
+   "Johannes Kepler",
+   "Galileo Galilei",
+   "Isaac Newton"
+  ],
+  "answer": "John Napier",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is the SI unit of electrical resistance?",
+  "choices": [
+   "Ohm",
+   "Ampere",
+   "Volt",
+   "Watt"
+  ],
+  "answer": "Ohm",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is the SI unit of force?",
+  "choices": [
+   "Pascal",
+   "Watt",
+   "Joule",
+   "Newton"
+  ],
+  "answer": "Newton",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What does a light-year measure?",
+  "choices": [
+   "Distance",
+   "Speed",
+   "Time",
+   "Brightness"
+  ],
+  "answer": "Distance",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What does CPU stand for?",
+  "choices": [
+   "Core Processing Underlay",
+   "Computer Personal Unit",
+   "Central Program Utility",
+   "Central Processing Unit"
+  ],
+  "answer": "Central Processing Unit",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What does RAM stand for?",
+  "choices": [
+   "Remote Access Module",
+   "Read And Modify",
+   "Random Access Memory",
+   "Rapid Action Memory"
+  ],
+  "answer": "Random Access Memory",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What does HTML stand for?",
+  "choices": [
+   "HyperText Markup Language",
+   "High Transfer Machine Language",
+   "Hyperlink Text Mode Language",
+   "Home Tool Markup Language"
+  ],
+  "answer": "HyperText Markup Language",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What does URL stand for?",
+  "choices": [
+   "User Resource Link",
+   "Unified Remote Locator",
+   "Uniform Resource Locator",
+   "Universal Routing Link"
+  ],
+  "answer": "Uniform Resource Locator",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "How many bits are in a byte?",
+  "choices": [
+   "4",
+   "8",
+   "10",
+   "16"
+  ],
+  "answer": "8",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "How many bytes are in a kibibyte (KiB)?",
+  "choices": [
+   "1,024",
+   "1,000",
+   "512",
+   "1,048"
+  ],
+  "answer": "1,024",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who wrote notes on Charles Babbage's Analytical Engine and is often called the first programmer?",
+  "choices": [
+   "Grace Hopper",
+   "Ada Lovelace",
+   "Hedy Lamarr",
+   "Mary Somerville"
+  ],
+  "answer": "Ada Lovelace",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Grace Hopper was a key figure in the development of which programming language?",
+  "choices": [
+   "BASIC",
+   "Pascal",
+   "COBOL",
+   "FORTRAN"
+  ],
+  "answer": "COBOL",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who proposed the 'imitation game' test of machine intelligence in a 1950 paper?",
+  "choices": [
+   "Marvin Minsky",
+   "Alan Turing",
+   "Claude Shannon",
+   "John von Neumann"
+  ],
+  "answer": "Alan Turing",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "At which English country estate did Alan Turing work as a WWII codebreaker?",
+  "choices": [
+   "Chatsworth House",
+   "Bletchley Park",
+   "Blenheim Palace",
+   "Highclere Castle"
+  ],
+  "answer": "Bletchley Park",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The ENIAC computer was completed in which decade?",
+  "choices": [
+   "1940s",
+   "1920s",
+   "1930s",
+   "1960s"
+  ],
+  "answer": "1940s",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who invented the World Wide Web?",
+  "choices": [
+   "Vint Cerf",
+   "Bob Kahn",
+   "Tim Berners-Lee",
+   "Marc Andreessen"
+  ],
+  "answer": "Tim Berners-Lee",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Tim Berners-Lee was working at which research center when he proposed the Web?",
+  "choices": [
+   "CERN",
+   "Bell Labs",
+   "Stanford University",
+   "MIT"
+  ],
+  "answer": "CERN",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What was the name of the US government-funded network that preceded the internet?",
+  "choices": [
+   "USENET",
+   "ARPANET",
+   "NSFLINK",
+   "ETHERNET"
+  ],
+  "answer": "ARPANET",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The first ARPANET message in 1969 crashed after which letters were sent?",
+  "choices": [
+   "LO",
+   "OK",
+   "AB",
+   "HI"
+  ],
+  "answer": "LO",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which engineer sent the first networked email in 1971 and chose the @ sign?",
+  "choices": [
+   "Larry Roberts",
+   "Ted Nelson",
+   "Paul Baran",
+   "Ray Tomlinson"
+  ],
+  "answer": "Ray Tomlinson",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Vint Cerf and Bob Kahn are best known for designing what?",
+  "choices": [
+   "Ethernet",
+   "TCP/IP",
+   "The computer mouse",
+   "The first web browser"
+  ],
+  "answer": "TCP/IP",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "How many bits long is an IPv4 address?",
+  "choices": [
+   "32",
+   "64",
+   "128",
+   "16"
+  ],
+  "answer": "32",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Moore's Law, as revised in 1975, says chip transistor counts double about every?",
+  "choices": [
+   "Five years",
+   "Six months",
+   "Two years",
+   "Ten years"
+  ],
+  "answer": "Two years",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who created the Linux kernel in 1991?",
+  "choices": [
+   "Linus Torvalds",
+   "Ken Thompson",
+   "Richard Stallman",
+   "Dennis Ritchie"
+  ],
+  "answer": "Linus Torvalds",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The Python programming language is named after what?",
+  "choices": [
+   "A Greek myth",
+   "A video game",
+   "Monty Python",
+   "The snake"
+  ],
+  "answer": "Monty Python",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which computer scientist created the C programming language at Bell Labs?",
+  "choices": [
+   "James Gosling",
+   "Niklaus Wirth",
+   "Dennis Ritchie",
+   "Bjarne Stroustrup"
+  ],
+  "answer": "Dennis Ritchie",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What was the Java programming language originally named?",
+  "choices": [
+   "Pine",
+   "Oak",
+   "Maple",
+   "Coffee"
+  ],
+  "answer": "Oak",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who created the JavaScript programming language?",
+  "choices": [
+   "James Gosling",
+   "Guido van Rossum",
+   "Brendan Eich",
+   "Larry Wall"
+  ],
+  "answer": "Brendan Eich",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What does SQL stand for?",
+  "choices": [
+   "Simple Question Logic",
+   "Standard Quality Language",
+   "Sequential Query Lookup",
+   "Structured Query Language"
+  ],
+  "answer": "Structured Query Language",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What does USB stand for?",
+  "choices": [
+   "Universal Storage Block",
+   "United System Bridge",
+   "Universal Serial Bus",
+   "User Signal Board"
+  ],
+  "answer": "Universal Serial Bus",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which data structure follows 'last in, first out' (LIFO) order?",
+  "choices": [
+   "Stack",
+   "Hash table",
+   "Queue",
+   "Linked list"
+  ],
+  "answer": "Stack",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The Boolean data type is named after which mathematician?",
+  "choices": [
+   "George Peacock",
+   "Charles Babbage",
+   "Augustus De Morgan",
+   "George Boole"
+  ],
+  "answer": "George Boole",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which logic gate outputs true only when both inputs are true?",
+  "choices": [
+   "XOR",
+   "OR",
+   "AND",
+   "NOR"
+  ],
+  "answer": "AND",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "By default, unencrypted HTTP web traffic uses which TCP port?",
+  "choices": [
+   "443",
+   "21",
+   "80",
+   "25"
+  ],
+  "answer": "80",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who invented the computer mouse in the 1960s?",
+  "choices": [
+   "Ivan Sutherland",
+   "Alan Kay",
+   "Steve Wozniak",
+   "Douglas Engelbart"
+  ],
+  "answer": "Douglas Engelbart",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Dan Bricklin and Bob Frankston created VisiCalc, the first what for personal computers?",
+  "choices": [
+   "Spreadsheet program",
+   "Word processor",
+   "Web browser",
+   "Video game"
+  ],
+  "answer": "Spreadsheet program",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The word 'pixel' is short for what?",
+  "choices": [
+   "Print excel",
+   "Point index",
+   "Pixelated cell",
+   "Picture element"
+  ],
+  "answer": "Picture element",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The term 'bit' is a contraction of which two words?",
+  "choices": [
+   "Binary integer",
+   "Byte unit",
+   "Binary digit",
+   "Basic item"
+  ],
+  "answer": "Binary digit",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What does ASCII stand for?",
+  "choices": [
+   "American Software Code for Internal Instructions",
+   "American Standard Code for Information Interchange",
+   "Automated System for Computer Input and Indexing",
+   "Advanced Standard Character Input Interface"
+  ],
+  "answer": "American Standard Code for Information Interchange",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The Y2K problem was caused by storing years with how many digits?",
+  "choices": [
+   "Four",
+   "Two",
+   "Three",
+   "One"
+  ],
+  "answer": "Two",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is the time complexity of binary search on a sorted list?",
+  "choices": [
+   "O(1)",
+   "O(n)",
+   "O(n log n)",
+   "O(log n)"
+  ],
+  "answer": "O(log n)",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which sorting algorithm repeatedly swaps adjacent elements that are out of order?",
+  "choices": [
+   "Bubble sort",
+   "Quicksort",
+   "Merge sort",
+   "Heap sort"
+  ],
+  "answer": "Bubble sort",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which computer scientist proposed using :-) as a smiley in a 1982 message board post?",
+  "choices": [
+   "Scott Fahlman",
+   "Ray Tomlinson",
+   "Ward Christensen",
+   "Seymour Papert"
+  ],
+  "answer": "Scott Fahlman",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who described the hypothetical 'memex' device in the 1945 essay 'As We May Think'?",
+  "choices": [
+   "Vannevar Bush",
+   "Alan Turing",
+   "Claude Shannon",
+   "Norbert Wiener"
+  ],
+  "answer": "Vannevar Bush",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who coined the term 'hypertext' in the 1960s?",
+  "choices": [
+   "Ted Nelson",
+   "Tim Berners-Lee",
+   "Vannevar Bush",
+   "Douglas Engelbart"
+  ],
+  "answer": "Ted Nelson",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What was the name of the first web browser, created by Tim Berners-Lee?",
+  "choices": [
+   "Lynx",
+   "WorldWideWeb",
+   "Mosaic",
+   "Netscape Navigator"
+  ],
+  "answer": "WorldWideWeb",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "In 1997, the computer Deep Blue defeated a reigning world champion at which game?",
+  "choices": [
+   "Checkers",
+   "Go",
+   "Jeopardy!",
+   "Chess"
+  ],
+  "answer": "Chess",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The term 'artificial intelligence' was coined for a 1956 workshop at which college?",
+  "choices": [
+   "Princeton University",
+   "Harvard University",
+   "Dartmouth College",
+   "Caltech"
+  ],
+  "answer": "Dartmouth College",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is malware that encrypts files and demands payment to unlock them called?",
+  "choices": [
+   "Adware",
+   "Spyware",
+   "Firmware",
+   "Ransomware"
+  ],
+  "answer": "Ransomware",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which country uses the internet country code top-level domain .de?",
+  "choices": [
+   "Spain",
+   "Dominica",
+   "Germany",
+   "Denmark"
+  ],
+  "answer": "Germany",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which Dutch computer scientist is famous for a shortest-path algorithm?",
+  "choices": [
+   "Donald Knuth",
+   "Edsger Dijkstra",
+   "Tony Hoare",
+   "Niklaus Wirth"
+  ],
+  "answer": "Edsger Dijkstra",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Herman Hollerith's punched-card tabulating machine was first used for which 1890 census?",
+  "choices": [
+   "United Kingdom",
+   "France",
+   "Canada",
+   "United States"
+  ],
+  "answer": "United States",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The name 'GNU' is a recursive acronym for what?",
+  "choices": [
+   "General Network Utility",
+   "Global Nonprofit Unix",
+   "GNU's Not Unix",
+   "GNU Network Unit"
+  ],
+  "answer": "GNU's Not Unix",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What does VPN stand for?",
+  "choices": [
+   "Virtual Protocol Number",
+   "Virtual Private Network",
+   "Visual Private Network",
+   "Verified Public Node"
+  ],
+  "answer": "Virtual Private Network",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What was the standard capacity of a high-density 3.5-inch floppy disk?",
+  "choices": [
+   "720 KB",
+   "10 MB",
+   "100 MB",
+   "1.44 MB"
+  ],
+  "answer": "1.44 MB",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "In web design, which color is the hex code #FFFFFF?",
+  "choices": [
+   "Red",
+   "Black",
+   "White",
+   "Gray"
+  ],
+  "answer": "White",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What is the sum 1 + 1 written in binary?",
+  "choices": [
+   "100",
+   "10",
+   "01",
+   "11"
+  ],
+  "answer": "10",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What decimal value does the hexadecimal digit F represent?",
+  "choices": [
+   "15",
+   "6",
+   "16",
+   "14"
+  ],
+  "answer": "15",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who designed the original Tetris game in 1984?",
+  "choices": [
+   "Alexey Pajitnov",
+   "Shigeru Miyamoto",
+   "Nolan Bushnell",
+   "Ralph Baer"
+  ],
+  "answer": "Alexey Pajitnov",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who invented the Pascaline, a mechanical calculator, in the 1640s?",
+  "choices": [
+   "Gottfried Leibniz",
+   "Charles Babbage",
+   "Blaise Pascal",
+   "Wilhelm Schickard"
+  ],
+  "answer": "Blaise Pascal",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What does SSD stand for?",
+  "choices": [
+   "Super Speed Disk",
+   "Secure Static Drive",
+   "Solid-State Drive",
+   "System Storage Device"
+  ],
+  "answer": "Solid-State Drive",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who received a US patent for the telephone in 1876?",
+  "choices": [
+   "Samuel Morse",
+   "Thomas Edison",
+   "Alexander Graham Bell",
+   "Guglielmo Marconi"
+  ],
+  "answer": "Alexander Graham Bell",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which sound recording and playback device did Thomas Edison introduce in 1877?",
+  "choices": [
+   "Radio",
+   "Gramophone",
+   "Phonograph",
+   "Telegraph"
+  ],
+  "answer": "Phonograph",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Near which town did the Wright brothers make their famous December 1903 flights?",
+  "choices": [
+   "Detroit, Michigan",
+   "Huntsville, Alabama",
+   "Kitty Hawk, North Carolina",
+   "Dayton, Ohio"
+  ],
+  "answer": "Kitty Hawk, North Carolina",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who is credited with introducing movable-type printing to Europe around 1440?",
+  "choices": [
+   "William Caxton",
+   "Galileo Galilei",
+   "Leonardo da Vinci",
+   "Johannes Gutenberg"
+  ],
+  "answer": "Johannes Gutenberg",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which scientist discovered penicillin in 1928?",
+  "choices": [
+   "Louis Pasteur",
+   "Joseph Lister",
+   "Alexander Fleming",
+   "Robert Koch"
+  ],
+  "answer": "Alexander Fleming",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which inventor of dynamite later funded a set of famous international prizes?",
+  "choices": [
+   "Joseph Pulitzer",
+   "Alfred Nobel",
+   "Thomas Edison",
+   "Andrew Carnegie"
+  ],
+  "answer": "Alfred Nobel",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "James Watt is famous for greatly improving which machine?",
+  "choices": [
+   "Printing press",
+   "Steam engine",
+   "Cotton gin",
+   "Telegraph"
+  ],
+  "answer": "Steam engine",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Eli Whitney patented which machine in 1794?",
+  "choices": [
+   "Steel plow",
+   "Mechanical reaper",
+   "Cotton gin",
+   "Spinning jenny"
+  ],
+  "answer": "Cotton gin",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Morse code is named after which inventor?",
+  "choices": [
+   "Joseph Henry",
+   "Samuel Morse",
+   "Cyrus Field",
+   "Charles Wheatstone"
+  ],
+  "answer": "Samuel Morse",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Nikola Tesla is famous for his work on which kind of electric motor?",
+  "choices": [
+   "Stepper motor",
+   "Linear motor",
+   "AC induction motor",
+   "DC brushed motor"
+  ],
+  "answer": "AC induction motor",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Velcro was invented by George de Mestral after studying what?",
+  "choices": [
+   "Burrs from burdock plants",
+   "Spider webs",
+   "Fish scales",
+   "Gecko feet"
+  ],
+  "answer": "Burrs from burdock plants",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which Founding Father invented the lightning rod?",
+  "choices": [
+   "John Adams",
+   "Thomas Jefferson",
+   "George Washington",
+   "Benjamin Franklin"
+  ],
+  "answer": "Benjamin Franklin",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Elisha Otis is known for inventing a safety brake for which device?",
+  "choices": [
+   "Elevator",
+   "Railway car",
+   "Bicycle",
+   "Escalator"
+  ],
+  "answer": "Elevator",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Josephine Cochrane patented which household appliance in 1886?",
+  "choices": [
+   "Washing machine",
+   "Refrigerator",
+   "Vacuum cleaner",
+   "Dishwasher"
+  ],
+  "answer": "Dishwasher",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Mary Anderson received a 1903 patent for which car-related invention?",
+  "choices": [
+   "Turn signal",
+   "Windshield wiper",
+   "Rearview mirror",
+   "Seat belt"
+  ],
+  "answer": "Windshield wiper",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Galileo used which instrument to discover four moons of Jupiter in 1610?",
+  "choices": [
+   "Telescope",
+   "Microscope",
+   "Sextant",
+   "Barometer"
+  ],
+  "answer": "Telescope",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Evangelista Torricelli invented which instrument in 1643?",
+  "choices": [
+   "Barometer",
+   "Hygrometer",
+   "Thermometer",
+   "Anemometer"
+  ],
+  "answer": "Barometer",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which scientist invented the mercury thermometer in 1714?",
+  "choices": [
+   "Galileo Galilei",
+   "Anders Celsius",
+   "Lord Kelvin",
+   "Daniel Gabriel Fahrenheit"
+  ],
+  "answer": "Daniel Gabriel Fahrenheit",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "What nationality was Anders Celsius, creator of the Celsius temperature scale?",
+  "choices": [
+   "Swedish",
+   "German",
+   "Dutch",
+   "French"
+  ],
+  "answer": "Swedish",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Edward Jenner developed the first vaccine against which disease?",
+  "choices": [
+   "Smallpox",
+   "Rabies",
+   "Measles",
+   "Polio"
+  ],
+  "answer": "Smallpox",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Rene Laennec invented which medical instrument in 1816?",
+  "choices": [
+   "Stethoscope",
+   "Syringe",
+   "Scalpel",
+   "Thermometer"
+  ],
+  "answer": "Stethoscope",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Wilhelm Rontgen discovered which type of radiation in 1895?",
+  "choices": [
+   "Ultraviolet rays",
+   "Gamma rays",
+   "Microwaves",
+   "X-rays"
+  ],
+  "answer": "X-rays",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who invented the voltaic pile, an early electric battery, in 1800?",
+  "choices": [
+   "Luigi Galvani",
+   "Michael Faraday",
+   "Andre-Marie Ampere",
+   "Alessandro Volta"
+  ],
+  "answer": "Alessandro Volta",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The Montgolfier brothers were pioneers of which kind of flight?",
+  "choices": [
+   "Glider",
+   "Helicopter",
+   "Airship",
+   "Hot-air balloon"
+  ],
+  "answer": "Hot-air balloon",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which inventor gave his name to a compression-ignition engine?",
+  "choices": [
+   "Karl Benz",
+   "Rudolf Diesel",
+   "Nikolaus Otto",
+   "Gottlieb Daimler"
+  ],
+  "answer": "Rudolf Diesel",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Who developed the QWERTY keyboard layout for early typewriters?",
+  "choices": [
+   "Christopher Latham Sholes",
+   "August Dvorak",
+   "Samuel Morse",
+   "Alexander Graham Bell"
+  ],
+  "answer": "Christopher Latham Sholes",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Louis Braille invented a reading system for which group of people?",
+  "choices": [
+   "Sailors at sea",
+   "People who are deaf",
+   "Telegraph operators",
+   "People who are blind"
+  ],
+  "answer": "People who are blind",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Charles Goodyear received an 1844 US patent for what process?",
+  "choices": [
+   "Vulcanizing rubber",
+   "Refining oil",
+   "Making steel",
+   "Canning food"
+  ],
+  "answer": "Vulcanizing rubber",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Jack Kilby shared the 2000 Nobel Prize in Physics for helping invent what?",
+  "choices": [
+   "Fiber optics",
+   "Laser",
+   "Integrated circuit",
+   "Transistor radio"
+  ],
+  "answer": "Integrated circuit",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Bardeen, Brattain, and Shockley won a Nobel Prize for inventing which device?",
+  "choices": [
+   "Laser",
+   "Microchip",
+   "Transistor",
+   "Vacuum tube"
+  ],
+  "answer": "Transistor",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The daguerreotype, announced in 1839, was an early form of what?",
+  "choices": [
+   "Printing",
+   "Photography",
+   "Telegraphy",
+   "Sound recording"
+  ],
+  "answer": "Photography",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Percy Spencer invented which appliance after radar work melted a candy bar?",
+  "choices": [
+   "Microwave oven",
+   "Toaster",
+   "Induction stove",
+   "Electric kettle"
+  ],
+  "answer": "Microwave oven",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Willis Carrier is credited with inventing modern what?",
+  "choices": [
+   "Elevators",
+   "Refrigerators",
+   "Central heating",
+   "Air conditioning"
+  ],
+  "answer": "Air conditioning",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Karl Benz received an 1886 patent for what?",
+  "choices": [
+   "A gasoline-powered automobile",
+   "A diesel truck",
+   "A steam locomotive",
+   "A motorcycle"
+  ],
+  "answer": "A gasoline-powered automobile",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Henry Ford's moving assembly line, introduced in 1913, built which car?",
+  "choices": [
+   "Model T",
+   "Model A",
+   "Thunderbird",
+   "Mustang"
+  ],
+  "answer": "Model T",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Chemist Stephanie Kwolek invented which strong fiber used in protective vests?",
+  "choices": [
+   "Nylon",
+   "Teflon",
+   "Kevlar",
+   "Spandex"
+  ],
+  "answer": "Kevlar",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Wallace Carothers led the team that invented which synthetic material in 1935?",
+  "choices": [
+   "Rayon",
+   "Polyester",
+   "Nylon",
+   "Kevlar"
+  ],
+  "answer": "Nylon",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Jonas Salk developed the first widely used vaccine for which disease?",
+  "choices": [
+   "Smallpox",
+   "Tetanus",
+   "Measles",
+   "Polio"
+  ],
+  "answer": "Polio",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Christiaan Huygens invented which timekeeping device in 1656?",
+  "choices": [
+   "Sundial",
+   "Hourglass",
+   "Quartz watch",
+   "Pendulum clock"
+  ],
+  "answer": "Pendulum clock",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "James Hargreaves invented which textile machine in the 1760s?",
+  "choices": [
+   "Power loom",
+   "Flying shuttle",
+   "Cotton gin",
+   "Spinning jenny"
+  ],
+  "answer": "Spinning jenny",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Erno Rubik, inventor of the Rubik's Cube, is from which country?",
+  "choices": [
+   "Poland",
+   "Hungary",
+   "Austria",
+   "Russia"
+  ],
+  "answer": "Hungary",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Norman Woodland and Bernard Silver patented an early version of what in 1952?",
+  "choices": [
+   "QR code",
+   "Barcode",
+   "ATM",
+   "Credit card"
+  ],
+  "answer": "Barcode",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Robert Fulton is known for building the first commercially successful what?",
+  "choices": [
+   "Railroad",
+   "Steamboat",
+   "Submarine",
+   "Canal lock"
+  ],
+  "answer": "Steamboat",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which locomotive built by the Stephensons won the 1829 Rainhill Trials?",
+  "choices": [
+   "Puffing Billy",
+   "Rocket",
+   "Mallard",
+   "Flying Scotsman"
+  ],
+  "answer": "Rocket",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The magnetic compass was first developed in which ancient civilization?",
+  "choices": [
+   "Rome",
+   "Egypt",
+   "Greece",
+   "China"
+  ],
+  "answer": "China",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Gideon Sundback is credited with developing the modern version of what?",
+  "choices": [
+   "Velcro",
+   "Zipper",
+   "Button",
+   "Safety pin"
+  ],
+  "answer": "Zipper",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Laszlo Biro is known for inventing which writing instrument?",
+  "choices": [
+   "Fountain pen",
+   "Felt-tip marker",
+   "Mechanical pencil",
+   "Ballpoint pen"
+  ],
+  "answer": "Ballpoint pen",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Christopher Cockerell invented which vehicle that rides on a cushion of air?",
+  "choices": [
+   "Monorail",
+   "Hydrofoil",
+   "Airship",
+   "Hovercraft"
+  ],
+  "answer": "Hovercraft",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Engineer Nils Bohlin is credited with inventing which car safety feature?",
+  "choices": [
+   "Anti-lock brakes",
+   "Three-point seat belt",
+   "Crumple zone",
+   "Airbag"
+  ],
+  "answer": "Three-point seat belt",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Otto Rohwedder invented the first commercial machine for doing what?",
+  "choices": [
+   "Slicing bread",
+   "Kneading dough",
+   "Canning soup",
+   "Toasting bread"
+  ],
+  "answer": "Slicing bread",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "In Morse code, what is the signal SOS?",
+  "choices": [
+   "3 dots, 3 dashes, 3 dots",
+   "1 dot, 1 dash, 1 dot",
+   "2 dots, 2 dashes, 2 dots",
+   "3 dashes, 3 dots, 3 dashes"
+  ],
+  "answer": "3 dots, 3 dashes, 3 dots",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Bell's first words over the telephone were addressed to an assistant with which last name?",
+  "choices": [
+   "Edison",
+   "Watson",
+   "Morse",
+   "Holmes"
+  ],
+  "answer": "Watson",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "Which English inventor created the cat's eye road reflector in the 1930s?",
+  "choices": [
+   "John Harrison",
+   "Garrett Morgan",
+   "Percy Shaw",
+   "Percy Spencer"
+  ],
+  "answer": "Percy Shaw",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "John Harrison solved the longitude problem at sea by inventing an accurate what?",
+  "choices": [
+   "Magnetic compass",
+   "Sextant",
+   "Marine chronometer",
+   "Ship's log"
+  ],
+  "answer": "Marine chronometer",
+  "category": "Math, Tech & Inventions"
+ },
+ {
+  "text": "The Jacquard loom of the early 1800s used what to control its woven patterns?",
+  "choices": [
+   "Vacuum tubes",
+   "Punched cards",
+   "Electric relays",
+   "Magnetic tape"
+  ],
+  "answer": "Punched cards",
+  "category": "Math, Tech & Inventions"
+ }
+]

@@ -1,0 +1,1850 @@
+[
+ {
+  "text": "In 'The Wizard of Oz' (1939), what is the name of Dorothy's dog?",
+  "choices": [
+   "Rex",
+   "Toto",
+   "Spot",
+   "Buster"
+  ],
+  "answer": "Toto",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who played Dorothy in 'The Wizard of Oz' (1939)?",
+  "choices": [
+   "Shirley Temple",
+   "Deanna Durbin",
+   "Vivien Leigh",
+   "Judy Garland"
+  ],
+  "answer": "Judy Garland",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In which fictional town does 'The Simpsons' take place?",
+  "choices": [
+   "Quahog",
+   "Springfield",
+   "Hill Valley",
+   "Riverdale"
+  ],
+  "answer": "Springfield",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Finding Nemo' (2003), what kind of fish is Nemo?",
+  "choices": [
+   "Blue tang",
+   "Clownfish",
+   "Angelfish",
+   "Pufferfish"
+  ],
+  "answer": "Clownfish",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "What type of animal is the title character of Disney's 'Dumbo' (1941)?",
+  "choices": [
+   "Elephant",
+   "Mouse",
+   "Hippopotamus",
+   "Rhinoceros"
+  ],
+  "answer": "Elephant",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who directed the 1975 film 'Jaws'?",
+  "choices": [
+   "Steven Spielberg",
+   "George Lucas",
+   "Francis Ford Coppola",
+   "Martin Scorsese"
+  ],
+  "answer": "Steven Spielberg",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "How many strings does a standard guitar have?",
+  "choices": [
+   "Four",
+   "Five",
+   "Six",
+   "Eight"
+  ],
+  "answer": "Six",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "How many keys does a standard modern piano have?",
+  "choices": [
+   "76",
+   "88",
+   "92",
+   "100"
+  ],
+  "answer": "88",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Star Wars' (1977), which character is a Wookiee?",
+  "choices": [
+   "Yoda",
+   "Lando Calrissian",
+   "Chewbacca",
+   "Greedo"
+  ],
+  "answer": "Chewbacca",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "On which ice planet does 'The Empire Strikes Back' (1980) open?",
+  "choices": [
+   "Endor",
+   "Hoth",
+   "Bespin",
+   "Jakku"
+  ],
+  "answer": "Hoth",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Toy Story' (1995), what is the name of the space ranger action figure?",
+  "choices": [
+   "Zurg",
+   "Captain Comet",
+   "Buzz Lightyear",
+   "Flash Gordon"
+  ],
+  "answer": "Buzz Lightyear",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who composed the orchestral score for Disney's 'The Lion King' (1994)?",
+  "choices": [
+   "Alan Menken",
+   "James Horner",
+   "Danny Elfman",
+   "Hans Zimmer"
+  ],
+  "answer": "Hans Zimmer",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who wrote the songs for Disney's 'The Lion King' (1994) with lyricist Tim Rice?",
+  "choices": [
+   "Phil Collins",
+   "Elton John",
+   "Billy Joel",
+   "Paul McCartney"
+  ],
+  "answer": "Elton John",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which TV sitcom's friends often gather at the Central Perk coffee house?",
+  "choices": [
+   "Friends",
+   "Seinfeld",
+   "Frasier",
+   "How I Met Your Mother"
+  ],
+  "answer": "Friends",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Friends', what is the name of Ross's pet monkey?",
+  "choices": [
+   "Bubbles",
+   "Abu",
+   "Marcel",
+   "George"
+  ],
+  "answer": "Marcel",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In the US version of 'The Office', what paper company do the characters work for?",
+  "choices": [
+   "Initech",
+   "Vandelay Industries",
+   "Sterling Cooper",
+   "Dunder Mifflin"
+  ],
+  "answer": "Dunder Mifflin",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which composer wrote the 'Moonlight' Sonata?",
+  "choices": [
+   "Franz Schubert",
+   "Ludwig van Beethoven",
+   "Frédéric Chopin",
+   "Johann Sebastian Bach"
+  ],
+  "answer": "Ludwig van Beethoven",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "How many lines does a standard musical staff have?",
+  "choices": [
+   "Five",
+   "Four",
+   "Six",
+   "Seven"
+  ],
+  "answer": "Five",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which instrument is jazz legend Louis Armstrong best known for playing?",
+  "choices": [
+   "Saxophone",
+   "Trumpet",
+   "Clarinet",
+   "Piano"
+  ],
+  "answer": "Trumpet",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which superhero's secret identity is Bruce Wayne?",
+  "choices": [
+   "Superman",
+   "Batman",
+   "Spider-Man",
+   "Green Lantern"
+  ],
+  "answer": "Batman",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In Disney's 'Frozen' (2013), what is the name of the talking snowman?",
+  "choices": [
+   "Olaf",
+   "Sven",
+   "Kristoff",
+   "Hans"
+  ],
+  "answer": "Olaf",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who played Indiana Jones in 'Raiders of the Lost Ark' (1981)?",
+  "choices": [
+   "Tom Selleck",
+   "Kurt Russell",
+   "Harrison Ford",
+   "Mark Hamill"
+  ],
+  "answer": "Harrison Ford",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Raiders of the Lost Ark', what creatures is Indiana Jones famously afraid of?",
+  "choices": [
+   "Spiders",
+   "Rats",
+   "Snakes",
+   "Bats"
+  ],
+  "answer": "Snakes",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Back to the Future' (1985), what speed must the time machine reach to time travel?",
+  "choices": [
+   "55 miles per hour",
+   "88 miles per hour",
+   "100 miles per hour",
+   "121 miles per hour"
+  ],
+  "answer": "88 miles per hour",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who directed 'The Lord of the Rings' film trilogy (2001-2003)?",
+  "choices": [
+   "Guillermo del Toro",
+   "Sam Raimi",
+   "Ridley Scott",
+   "Peter Jackson"
+  ],
+  "answer": "Peter Jackson",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which singer is widely known as the 'King of Rock and Roll'?",
+  "choices": [
+   "Elvis Presley",
+   "Chuck Berry",
+   "Buddy Holly",
+   "Jerry Lee Lewis"
+  ],
+  "answer": "Elvis Presley",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which Pixar film features a rat who dreams of becoming a chef in Paris?",
+  "choices": [
+   "Flushed Away",
+   "The Great Mouse Detective",
+   "Stuart Little",
+   "Ratatouille"
+  ],
+  "answer": "Ratatouille",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which 'Sesame Street' Muppet lives in a trash can?",
+  "choices": [
+   "Grover",
+   "Oscar the Grouch",
+   "Cookie Monster",
+   "Elmo"
+  ],
+  "answer": "Oscar the Grouch",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In music, what does the dynamic marking 'forte' mean?",
+  "choices": [
+   "Soft",
+   "Fast",
+   "Slow",
+   "Loud"
+  ],
+  "answer": "Loud",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which Italian tempo marking means 'very fast'?",
+  "choices": [
+   "Largo",
+   "Adagio",
+   "Presto",
+   "Andante"
+  ],
+  "answer": "Presto",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who provided the voice of Donkey in 'Shrek' (2001)?",
+  "choices": [
+   "Chris Rock",
+   "Mike Myers",
+   "Martin Lawrence",
+   "Eddie Murphy"
+  ],
+  "answer": "Eddie Murphy",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In the original 'Star Trek' series, Mr. Spock is half human and half what?",
+  "choices": [
+   "Klingon",
+   "Romulan",
+   "Vulcan",
+   "Betazoid"
+  ],
+  "answer": "Vulcan",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who composed the score for the original 'Star Wars' (1977)?",
+  "choices": [
+   "John Williams",
+   "Jerry Goldsmith",
+   "Howard Shore",
+   "John Barry"
+  ],
+  "answer": "John Williams",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Monsters, Inc.' (2001), what is the name of the big blue furry monster?",
+  "choices": [
+   "Mike",
+   "Randall",
+   "Sulley",
+   "Waternoose"
+  ],
+  "answer": "Sulley",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Beauty and the Beast' (1991), what is the name of Belle's father?",
+  "choices": [
+   "Maurice",
+   "Philippe",
+   "LeFou",
+   "Gaston"
+  ],
+  "answer": "Maurice",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which instrument family does the clarinet belong to?",
+  "choices": [
+   "Woodwind",
+   "Brass",
+   "Percussion",
+   "Strings"
+  ],
+  "answer": "Woodwind",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Jurassic Park' (1993), on which fictional island is the dinosaur park located?",
+  "choices": [
+   "Skull Island",
+   "Amity Island",
+   "Isla Nublar",
+   "Monster Island"
+  ],
+  "answer": "Isla Nublar",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who played the title role in Disney's 'Mary Poppins' (1964)?",
+  "choices": [
+   "Shirley Jones",
+   "Debbie Reynolds",
+   "Doris Day",
+   "Julie Andrews"
+  ],
+  "answer": "Julie Andrews",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who directed the 1997 film 'Titanic'?",
+  "choices": [
+   "James Cameron",
+   "Ridley Scott",
+   "Ron Howard",
+   "Robert Zemeckis"
+  ],
+  "answer": "James Cameron",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Freddie Mercury was the lead singer of which band?",
+  "choices": [
+   "Queen",
+   "Genesis",
+   "The Who",
+   "Def Leppard"
+  ],
+  "answer": "Queen",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Scooby-Doo', what breed of dog is Scooby?",
+  "choices": [
+   "Bloodhound",
+   "Great Dane",
+   "Saint Bernard",
+   "Basset Hound"
+  ],
+  "answer": "Great Dane",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'SpongeBob SquarePants', at which restaurant does SpongeBob work?",
+  "choices": [
+   "The Krusty Krab",
+   "The Chum Bucket",
+   "The Salty Spitoon",
+   "The Rusty Anchor"
+  ],
+  "answer": "The Krusty Krab",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In which city is the sitcom 'Frasier' set?",
+  "choices": [
+   "Boston",
+   "Seattle",
+   "Chicago",
+   "Portland"
+  ],
+  "answer": "Seattle",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which sitcom features the characters Sheldon, Leonard, and Penny?",
+  "choices": [
+   "Two and a Half Men",
+   "Silicon Valley",
+   "New Girl",
+   "The Big Bang Theory"
+  ],
+  "answer": "The Big Bang Theory",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "What is the usual name for the highest female singing voice type?",
+  "choices": [
+   "Alto",
+   "Contralto",
+   "Mezzo-soprano",
+   "Soprano"
+  ],
+  "answer": "Soprano",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who voiced the Genie in Disney's 'Aladdin' (1992)?",
+  "choices": [
+   "Robin Williams",
+   "Billy Crystal",
+   "Steve Martin",
+   "Jim Carrey"
+  ],
+  "answer": "Robin Williams",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "What is fictional spy James Bond's code number?",
+  "choices": [
+   "001",
+   "007",
+   "009",
+   "070"
+  ],
+  "answer": "007",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which Pixar film features a lonely trash-compacting robot on an abandoned Earth?",
+  "choices": [
+   "Robots",
+   "WALL-E",
+   "The Iron Giant",
+   "Big Hero 6"
+  ],
+  "answer": "WALL-E",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'E.T. the Extra-Terrestrial' (1982), which candy does Elliott use to lure E.T.?",
+  "choices": [
+   "Reese's Pieces",
+   "M&M's",
+   "Skittles",
+   "Jelly beans"
+  ],
+  "answer": "Reese's Pieces",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which band recorded the 1973 album 'The Dark Side of the Moon'?",
+  "choices": [
+   "Pink Floyd",
+   "Led Zeppelin",
+   "Yes",
+   "Genesis"
+  ],
+  "answer": "Pink Floyd",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Ghostbusters' (1984), what giant creature stomps through New York in the finale?",
+  "choices": [
+   "A giant gorilla",
+   "Stay Puft Marshmallow Man",
+   "A sea serpent",
+   "A giant robot"
+  ],
+  "answer": "Stay Puft Marshmallow Man",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which TV comedy is set in the fictional town of Pawnee, Indiana?",
+  "choices": [
+   "Parks and Recreation",
+   "The Office",
+   "Community",
+   "Arrested Development"
+  ],
+  "answer": "Parks and Recreation",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In Disney's 'Cinderella' (1950), what does the Fairy Godmother turn into a coach?",
+  "choices": [
+   "A melon",
+   "A pumpkin",
+   "A teacup",
+   "A shoe"
+  ],
+  "answer": "A pumpkin",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 4/4 time, how many beats does a whole note usually receive?",
+  "choices": [
+   "One",
+   "Two",
+   "Eight",
+   "Four"
+  ],
+  "answer": "Four",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which Baroque composer wrote the violin concertos known as 'The Four Seasons'?",
+  "choices": [
+   "George Frideric Handel",
+   "Johann Sebastian Bach",
+   "Antonio Vivaldi",
+   "Arcangelo Corelli"
+  ],
+  "answer": "Antonio Vivaldi",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who composed the music for the ballet 'The Nutcracker'?",
+  "choices": [
+   "Sergei Rachmaninoff",
+   "Alexander Borodin",
+   "Pyotr Ilyich Tchaikovsky",
+   "Nikolai Rimsky-Korsakov"
+  ],
+  "answer": "Pyotr Ilyich Tchaikovsky",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who composed the music for the musical 'The Phantom of the Opera'?",
+  "choices": [
+   "Stephen Sondheim",
+   "Andrew Lloyd Webber",
+   "Claude-Michel Schönberg",
+   "Cameron Mackintosh"
+  ],
+  "answer": "Andrew Lloyd Webber",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In Pixar's 'Up' (2009), what does Carl use to lift his house into the sky?",
+  "choices": [
+   "A giant kite",
+   "Rockets",
+   "A blimp",
+   "Balloons"
+  ],
+  "answer": "Balloons",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who was the drummer of The Beatles?",
+  "choices": [
+   "George Harrison",
+   "Pete Townshend",
+   "Charlie Watts",
+   "Ringo Starr"
+  ],
+  "answer": "Ringo Starr",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who composed the famous string-heavy score for Hitchcock's 'Psycho' (1960)?",
+  "choices": [
+   "Max Steiner",
+   "Bernard Herrmann",
+   "Elmer Bernstein",
+   "Miklós Rózsa"
+  ],
+  "answer": "Bernard Herrmann",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who played Rick Blaine in 'Casablanca' (1942)?",
+  "choices": [
+   "Cary Grant",
+   "Clark Gable",
+   "James Cagney",
+   "Humphrey Bogart"
+  ],
+  "answer": "Humphrey Bogart",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who played lawyer Atticus Finch in 'To Kill a Mockingbird' (1962)?",
+  "choices": [
+   "Henry Fonda",
+   "Jimmy Stewart",
+   "Spencer Tracy",
+   "Gregory Peck"
+  ],
+  "answer": "Gregory Peck",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who directed and starred in 'Citizen Kane' (1941)?",
+  "choices": [
+   "Charlie Chaplin",
+   "Orson Welles",
+   "John Huston",
+   "Buster Keaton"
+  ],
+  "answer": "Orson Welles",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who played Don Lockwood in 'Singin' in the Rain' (1952)?",
+  "choices": [
+   "Gene Kelly",
+   "Fred Astaire",
+   "Howard Keel",
+   "Donald O'Connor"
+  ],
+  "answer": "Gene Kelly",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which actress played Holly Golightly in 'Breakfast at Tiffany's' (1961)?",
+  "choices": [
+   "Grace Kelly",
+   "Marilyn Monroe",
+   "Audrey Hepburn",
+   "Natalie Wood"
+  ],
+  "answer": "Audrey Hepburn",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which composer wrote the opera 'The Magic Flute'?",
+  "choices": [
+   "Christoph Willibald Gluck",
+   "Wolfgang Amadeus Mozart",
+   "Richard Wagner",
+   "Gioachino Rossini"
+  ],
+  "answer": "Wolfgang Amadeus Mozart",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "How many semitones (half steps) are in one octave?",
+  "choices": [
+   "7",
+   "8",
+   "10",
+   "12"
+  ],
+  "answer": "12",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "What is a group of three notes played in the time normally taken by two called?",
+  "choices": [
+   "Trill",
+   "Triplet",
+   "Tremolo",
+   "Triad"
+  ],
+  "answer": "Triplet",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which clef is also known as the G clef?",
+  "choices": [
+   "Bass clef",
+   "Treble clef",
+   "Alto clef",
+   "Tenor clef"
+  ],
+  "answer": "Treble clef",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which three notes make up a C major chord?",
+  "choices": [
+   "C, D, E",
+   "C, E, G",
+   "C, F, A",
+   "C, E-flat, G"
+  ],
+  "answer": "C, E, G",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which major key has exactly one sharp (F-sharp) in its key signature?",
+  "choices": [
+   "G major",
+   "D major",
+   "F major",
+   "A major"
+  ],
+  "answer": "G major",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "What is the relative minor key of C major?",
+  "choices": [
+   "E minor",
+   "A minor",
+   "D minor",
+   "C minor"
+  ],
+  "answer": "A minor",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In music, what is the interval from C up to the G above it?",
+  "choices": [
+   "Perfect fourth",
+   "Major third",
+   "Perfect fifth",
+   "Major sixth"
+  ],
+  "answer": "Perfect fifth",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which brass instrument uses a sliding tube to change pitch?",
+  "choices": [
+   "Tuba",
+   "French horn",
+   "Trombone",
+   "Trumpet"
+  ],
+  "answer": "Trombone",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "What is a piece for a solo instrument accompanied by an orchestra usually called?",
+  "choices": [
+   "Sonata",
+   "Étude",
+   "Nocturne",
+   "Concerto"
+  ],
+  "answer": "Concerto",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which band recorded the song 'Hotel California'?",
+  "choices": [
+   "America",
+   "Lynyrd Skynyrd",
+   "The Doobie Brothers",
+   "Eagles"
+  ],
+  "answer": "Eagles",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which band released the 1977 album 'Rumours'?",
+  "choices": [
+   "Heart",
+   "Fleetwood Mac",
+   "Steely Dan",
+   "Chicago"
+  ],
+  "answer": "Fleetwood Mac",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Mick Jagger is the lead singer of which band?",
+  "choices": [
+   "The Rolling Stones",
+   "The Kinks",
+   "The Who",
+   "The Animals"
+  ],
+  "answer": "The Rolling Stones",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which guitarist famously performed 'The Star-Spangled Banner' at Woodstock in 1969?",
+  "choices": [
+   "Eric Clapton",
+   "Carlos Santana",
+   "Jimmy Page",
+   "Jimi Hendrix"
+  ],
+  "answer": "Jimi Hendrix",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which singer was known as the 'Queen of Soul'?",
+  "choices": [
+   "Diana Ross",
+   "Gladys Knight",
+   "Aretha Franklin",
+   "Etta James"
+  ],
+  "answer": "Aretha Franklin",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which jazz trumpeter recorded the classic 1959 album 'Kind of Blue'?",
+  "choices": [
+   "Dizzy Gillespie",
+   "Chet Baker",
+   "Miles Davis",
+   "Wynton Marsalis"
+  ],
+  "answer": "Miles Davis",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which country music star was known as 'The Man in Black'?",
+  "choices": [
+   "Johnny Cash",
+   "Willie Nelson",
+   "Merle Haggard",
+   "Hank Williams"
+  ],
+  "answer": "Johnny Cash",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who composed 'Rhapsody in Blue' (1924)?",
+  "choices": [
+   "Aaron Copland",
+   "Cole Porter",
+   "George Gershwin",
+   "Irving Berlin"
+  ],
+  "answer": "George Gershwin",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who composed the music for 'West Side Story'?",
+  "choices": [
+   "Leonard Bernstein",
+   "Richard Rodgers",
+   "Stephen Schwartz",
+   "Jerry Herman"
+  ],
+  "answer": "Leonard Bernstein",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "The musical 'West Side Story' is a modern retelling of which Shakespeare play?",
+  "choices": [
+   "Hamlet",
+   "Romeo and Juliet",
+   "Othello",
+   "A Midsummer Night's Dream"
+  ],
+  "answer": "Romeo and Juliet",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who wrote the music and lyrics for the Broadway musical 'Hamilton' (2015)?",
+  "choices": [
+   "Jason Robert Brown",
+   "Jonathan Larson",
+   "Lin-Manuel Miranda",
+   "Pasek and Paul"
+  ],
+  "answer": "Lin-Manuel Miranda",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which musical features the witches Elphaba and Glinda?",
+  "choices": [
+   "Wicked",
+   "Into the Woods",
+   "Matilda",
+   "Pippin"
+  ],
+  "answer": "Wicked",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which Rodgers and Hammerstein musical is set in the kingdom of Siam?",
+  "choices": [
+   "South Pacific",
+   "Carousel",
+   "Flower Drum Song",
+   "The King and I"
+  ],
+  "answer": "The King and I",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which musical tells the story of Cockney flower seller Eliza Doolittle?",
+  "choices": [
+   "Oliver!",
+   "Mary Poppins",
+   "Me and My Girl",
+   "My Fair Lady"
+  ],
+  "answer": "My Fair Lady",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In which Austrian city is 'The Sound of Music' (1965) mainly set?",
+  "choices": [
+   "Vienna",
+   "Innsbruck",
+   "Salzburg",
+   "Graz"
+  ],
+  "answer": "Salzburg",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who played the title role in 'Forrest Gump' (1994)?",
+  "choices": [
+   "Kevin Costner",
+   "Tom Hanks",
+   "John Travolta",
+   "Jim Carrey"
+  ],
+  "answer": "Tom Hanks",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who directed 'Inception' (2010)?",
+  "choices": [
+   "David Fincher",
+   "Denis Villeneuve",
+   "Christopher Nolan",
+   "Darren Aronofsky"
+  ],
+  "answer": "Christopher Nolan",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which Studio Ghibli film follows a girl named Chihiro in a spirit world?",
+  "choices": [
+   "Kiki's Delivery Service",
+   "Princess Mononoke",
+   "Spirited Away",
+   "Howl's Moving Castle"
+  ],
+  "answer": "Spirited Away",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who directed the animated film 'My Neighbor Totoro' (1988)?",
+  "choices": [
+   "Isao Takahata",
+   "Mamoru Hosoda",
+   "Hayao Miyazaki",
+   "Satoshi Kon"
+  ],
+  "answer": "Hayao Miyazaki",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "What was Pixar's first feature-length film?",
+  "choices": [
+   "A Bug's Life",
+   "Monsters, Inc.",
+   "Finding Nemo",
+   "Toy Story"
+  ],
+  "answer": "Toy Story",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "What was Walt Disney's first full-length animated feature film (1937)?",
+  "choices": [
+   "Snow White and the Seven Dwarfs",
+   "Pinocchio",
+   "Fantasia",
+   "Cinderella"
+  ],
+  "answer": "Snow White and the Seven Dwarfs",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'The Little Mermaid' (1989), what kind of animal is Sebastian?",
+  "choices": [
+   "Lobster",
+   "Fish",
+   "Seagull",
+   "Crab"
+  ],
+  "answer": "Crab",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'The Incredibles' (2004), what is Mr. Incredible's civilian name?",
+  "choices": [
+   "Lucius Best",
+   "Buddy Pine",
+   "Bob Parr",
+   "Rick Dicker"
+  ],
+  "answer": "Bob Parr",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In Disney's 'Mulan' (1998), what is the name of the small dragon who helps Mulan?",
+  "choices": [
+   "Cri-Kee",
+   "Khan",
+   "Shan Yu",
+   "Mushu"
+  ],
+  "answer": "Mushu",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Seinfeld', what is Kramer's first name?",
+  "choices": [
+   "Kenny",
+   "Cosmo",
+   "Newman",
+   "Jerome"
+  ],
+  "answer": "Cosmo",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which TV series is set in the fictional town of Hawkins, Indiana?",
+  "choices": [
+   "Stranger Things",
+   "Twin Peaks",
+   "Riverdale",
+   "Gravity Falls"
+  ],
+  "answer": "Stranger Things",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Doctor Who', what is the name of the Doctor's time-traveling ship?",
+  "choices": [
+   "DeLorean",
+   "Serenity",
+   "Red Dwarf",
+   "TARDIS"
+  ],
+  "answer": "TARDIS",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "The TV series 'M*A*S*H' is set during which war?",
+  "choices": [
+   "World War II",
+   "Vietnam War",
+   "Korean War",
+   "World War I"
+  ],
+  "answer": "Korean War",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Peanuts', what is the name of Charlie Brown's beagle?",
+  "choices": [
+   "Odie",
+   "Snoopy",
+   "Woodstock",
+   "Pluto"
+  ],
+  "answer": "Snoopy",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which Hitchcock film features a famous crop-duster plane chase scene?",
+  "choices": [
+   "Vertigo",
+   "The Birds",
+   "Rear Window",
+   "North by Northwest"
+  ],
+  "answer": "North by Northwest",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In which city is Hitchcock's 'Vertigo' (1958) set?",
+  "choices": [
+   "Los Angeles",
+   "New York City",
+   "Chicago",
+   "San Francisco"
+  ],
+  "answer": "San Francisco",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Rear Window' (1954), why is James Stewart's character confined to his apartment?",
+  "choices": [
+   "He has a broken leg",
+   "He is under house arrest",
+   "He has the flu",
+   "He lost his sight"
+  ],
+  "answer": "He has a broken leg",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who directed '2001: A Space Odyssey' (1968)?",
+  "choices": [
+   "Ridley Scott",
+   "George Lucas",
+   "Stanley Kubrick",
+   "Franklin J. Schaffner"
+  ],
+  "answer": "Stanley Kubrick",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which composer wrote 'Also sprach Zarathustra', famously used in '2001: A Space Odyssey'?",
+  "choices": [
+   "Johann Strauss II",
+   "Gustav Mahler",
+   "Anton Bruckner",
+   "Richard Strauss"
+  ],
+  "answer": "Richard Strauss",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who composed the ballet 'The Rite of Spring' (1913)?",
+  "choices": [
+   "Sergei Prokofiev",
+   "Igor Stravinsky",
+   "Arnold Schoenberg",
+   "Béla Bartók"
+  ],
+  "answer": "Igor Stravinsky",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which composer wrote the orchestral piece 'Boléro'?",
+  "choices": [
+   "Maurice Ravel",
+   "Erik Satie",
+   "Camille Saint-Saëns",
+   "Gabriel Fauré"
+  ],
+  "answer": "Maurice Ravel",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who composed the orchestral suite 'The Planets'?",
+  "choices": [
+   "Edward Elgar",
+   "Ralph Vaughan Williams",
+   "Benjamin Britten",
+   "Gustav Holst"
+  ],
+  "answer": "Gustav Holst",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who composed the opera 'Carmen'?",
+  "choices": [
+   "Giacomo Puccini",
+   "Jules Massenet",
+   "Georges Bizet",
+   "Charles Gounod"
+  ],
+  "answer": "Georges Bizet",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which Italian composer wrote the operas 'La Traviata' and 'Aida'?",
+  "choices": [
+   "Giuseppe Verdi",
+   "Giacomo Puccini",
+   "Gaetano Donizetti",
+   "Vincenzo Bellini"
+  ],
+  "answer": "Giuseppe Verdi",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which composer wrote the piano piece 'Clair de Lune'?",
+  "choices": [
+   "Erik Satie",
+   "Frédéric Chopin",
+   "Franz Liszt",
+   "Claude Debussy"
+  ],
+  "answer": "Claude Debussy",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In Prokofiev's 'Peter and the Wolf', which instrument represents the duck?",
+  "choices": [
+   "Flute",
+   "Clarinet",
+   "Oboe",
+   "Bassoon"
+  ],
+  "answer": "Oboe",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which Italian musical term tells a performer to play smoothly and connected?",
+  "choices": [
+   "Staccato",
+   "Legato",
+   "Marcato",
+   "Sforzando"
+  ],
+  "answer": "Legato",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "What does 'pizzicato' instruct a string player to do?",
+  "choices": [
+   "Play with the bow",
+   "Play very softly",
+   "Pluck the strings",
+   "Repeat the passage"
+  ],
+  "answer": "Pluck the strings",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which instrument traditionally plays the tuning note for an orchestra?",
+  "choices": [
+   "First violin",
+   "Piano",
+   "Flute",
+   "Oboe"
+  ],
+  "answer": "Oboe",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "What are the four strings of a violin in standard tuning, from lowest to highest?",
+  "choices": [
+   "C, G, D, A",
+   "E, A, D, G",
+   "D, G, B, E",
+   "G, D, A, E"
+  ],
+  "answer": "G, D, A, E",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who composed the music for the western 'The Good, the Bad and the Ugly' (1966)?",
+  "choices": [
+   "Nino Rota",
+   "Ennio Morricone",
+   "Elmer Bernstein",
+   "Dimitri Tiomkin"
+  ],
+  "answer": "Ennio Morricone",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who composed the famous theme for 'The Pink Panther' (1963)?",
+  "choices": [
+   "Burt Bacharach",
+   "John Barry",
+   "Lalo Schifrin",
+   "Henry Mancini"
+  ],
+  "answer": "Henry Mancini",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who composed the score for 'Back to the Future' (1985)?",
+  "choices": [
+   "Alan Silvestri",
+   "James Horner",
+   "Danny Elfman",
+   "Jerry Goldsmith"
+  ],
+  "answer": "Alan Silvestri",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Akira Kurosawa's 'Seven Samurai' was remade as which Hollywood western?",
+  "choices": [
+   "The Magnificent Seven",
+   "The Wild Bunch",
+   "Rio Bravo",
+   "High Noon"
+  ],
+  "answer": "The Magnificent Seven",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who directed 'Lawrence of Arabia' (1962)?",
+  "choices": [
+   "John Ford",
+   "William Wyler",
+   "Michael Curtiz",
+   "David Lean"
+  ],
+  "answer": "David Lean",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Faded silent-film star Norma Desmond is a central character in which 1950 film?",
+  "choices": [
+   "All About Eve",
+   "Sunset Boulevard",
+   "A Star Is Born",
+   "The Bad and the Beautiful"
+  ],
+  "answer": "Sunset Boulevard",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'It's a Wonderful Life' (1946), in which town does George Bailey live?",
+  "choices": [
+   "Pleasantville",
+   "Mayberry",
+   "Bedford Falls",
+   "Grover's Corners"
+  ],
+  "answer": "Bedford Falls",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Miracle on 34th Street' (1947), at which store does Kris Kringle work as Santa?",
+  "choices": [
+   "Gimbels",
+   "Bloomingdale's",
+   "Saks Fifth Avenue",
+   "Macy's"
+  ],
+  "answer": "Macy's",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'The Princess Bride' (1987), what is the name of the gentle giant?",
+  "choices": [
+   "Inigo",
+   "Vizzini",
+   "Fezzik",
+   "Humperdinck"
+  ],
+  "answer": "Fezzik",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who played Willy Wonka in 'Willy Wonka & the Chocolate Factory' (1971)?",
+  "choices": [
+   "Dick Van Dyke",
+   "Gene Wilder",
+   "Danny Kaye",
+   "Peter Sellers"
+  ],
+  "answer": "Gene Wilder",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who played the title role in 'Ferris Bueller's Day Off' (1986)?",
+  "choices": [
+   "Matthew Broderick",
+   "John Cusack",
+   "Michael J. Fox",
+   "Rob Lowe"
+  ],
+  "answer": "Matthew Broderick",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'The Jungle Book' (1967), what kind of animal is Baloo?",
+  "choices": [
+   "Panther",
+   "Tiger",
+   "Orangutan",
+   "Bear"
+  ],
+  "answer": "Bear",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Lady and the Tramp' (1955), what dish do the two dogs famously share?",
+  "choices": [
+   "Spaghetti",
+   "Pizza",
+   "Meatloaf",
+   "Hot dogs"
+  ],
+  "answer": "Spaghetti",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who is the villain in Disney's 'One Hundred and One Dalmatians' (1961)?",
+  "choices": [
+   "Madame Medusa",
+   "Yzma",
+   "Mother Gothel",
+   "Cruella de Vil"
+  ],
+  "answer": "Cruella de Vil",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In Pixar's 'Cars' (2006), what is Lightning McQueen's racing number?",
+  "choices": [
+   "95",
+   "43",
+   "86",
+   "3"
+  ],
+  "answer": "95",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In Pixar's 'Inside Out' (2015), which emotion is colored blue?",
+  "choices": [
+   "Sadness",
+   "Fear",
+   "Disgust",
+   "Anger"
+  ],
+  "answer": "Sadness",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In Disney's 'Moana' (2016), what is the name of the demigod?",
+  "choices": [
+   "Maui",
+   "Tamatoa",
+   "Te Kā",
+   "Heihei"
+  ],
+  "answer": "Maui",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In Disney's 'Tangled' (2010), what is the name of Rapunzel's chameleon?",
+  "choices": [
+   "Maximus",
+   "Flynn",
+   "Pua",
+   "Pascal"
+  ],
+  "answer": "Pascal",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'How to Train Your Dragon' (2010), what is the name of Hiccup's dragon?",
+  "choices": [
+   "Toothless",
+   "Smaug",
+   "Stormfly",
+   "Drogon"
+  ],
+  "answer": "Toothless",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Home Alone' (1990), to which city is Kevin's family flying when he is left behind?",
+  "choices": [
+   "Paris",
+   "London",
+   "Rome",
+   "Miami"
+  ],
+  "answer": "Paris",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Groundhog Day' (1993), in which town does Phil relive the same day?",
+  "choices": [
+   "Hershey",
+   "Lancaster",
+   "Scranton",
+   "Punxsutawney"
+  ],
+  "answer": "Punxsutawney",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'The Karate Kid' (1984), what is the name of Daniel's martial arts mentor?",
+  "choices": [
+   "Master Splinter",
+   "Mr. Miyagi",
+   "Mr. Han",
+   "Master Oogway"
+  ],
+  "answer": "Mr. Miyagi",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "'Oklahoma!' (1943) was the first musical by which songwriting partnership?",
+  "choices": [
+   "Lerner and Loewe",
+   "Kander and Ebb",
+   "Rodgers and Hammerstein",
+   "Gilbert and Sullivan"
+  ],
+  "answer": "Rodgers and Hammerstein",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In which year did Disney's stage musical 'The Lion King' open on Broadway?",
+  "choices": [
+   "1991",
+   "2002",
+   "1997",
+   "2005"
+  ],
+  "answer": "1997",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "The jukebox musical 'Mamma Mia!' is built around the songs of which group?",
+  "choices": [
+   "Bee Gees",
+   "Spice Girls",
+   "ABBA",
+   "The Carpenters"
+  ],
+  "answer": "ABBA",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "What is the name of Superman's home planet?",
+  "choices": [
+   "Thanagar",
+   "Krypton",
+   "Apokolips",
+   "Oa"
+  ],
+  "answer": "Krypton",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which British band released the 1997 album 'OK Computer'?",
+  "choices": [
+   "Oasis",
+   "Radiohead",
+   "Blur",
+   "Coldplay"
+  ],
+  "answer": "Radiohead",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which band recorded the 1966 hit 'Good Vibrations'?",
+  "choices": [
+   "The Byrds",
+   "The Beach Boys",
+   "The Monkees",
+   "The Turtles"
+  ],
+  "answer": "The Beach Boys",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Jazz musician Charlie 'Bird' Parker was best known for playing which instrument?",
+  "choices": [
+   "Clarinet",
+   "Piano",
+   "Alto saxophone",
+   "Double bass"
+  ],
+  "answer": "Alto saxophone",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Dave Brubeck's jazz classic 'Take Five' is written in which time signature?",
+  "choices": [
+   "4/4",
+   "3/4",
+   "5/4",
+   "7/8"
+  ],
+  "answer": "5/4",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "What does a timpanist play in an orchestra?",
+  "choices": [
+   "Kettledrums",
+   "Cymbals",
+   "Xylophone",
+   "Triangle"
+  ],
+  "answer": "Kettledrums",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "The sitar is a stringed instrument traditionally from which country?",
+  "choices": [
+   "Japan",
+   "Turkey",
+   "India",
+   "Egypt"
+  ],
+  "answer": "India",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "What is the stick a conductor uses to lead an orchestra called?",
+  "choices": [
+   "Baton",
+   "Bow",
+   "Mallet",
+   "Plectrum"
+  ],
+  "answer": "Baton",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "The didgeridoo is a wind instrument from which country?",
+  "choices": [
+   "New Zealand",
+   "South Africa",
+   "Australia",
+   "Peru"
+  ],
+  "answer": "Australia",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which orchestral instrument uses seven foot pedals to change the pitch of its strings?",
+  "choices": [
+   "Piano",
+   "Cello",
+   "Harpsichord",
+   "Harp"
+  ],
+  "answer": "Harp",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which rock star is nicknamed 'The Boss'?",
+  "choices": [
+   "Bob Seger",
+   "Tom Petty",
+   "Jon Bon Jovi",
+   "Bruce Springsteen"
+  ],
+  "answer": "Bruce Springsteen",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which singer was nicknamed 'Ol' Blue Eyes'?",
+  "choices": [
+   "Frank Sinatra",
+   "Dean Martin",
+   "Bing Crosby",
+   "Tony Bennett"
+  ],
+  "answer": "Frank Sinatra",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which country singer wrote and recorded 'Jolene' (1973)?",
+  "choices": [
+   "Dolly Parton",
+   "Loretta Lynn",
+   "Tammy Wynette",
+   "Patsy Cline"
+  ],
+  "answer": "Dolly Parton",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which singer-songwriter released 'Like a Rolling Stone' in 1965?",
+  "choices": [
+   "Paul Simon",
+   "Bob Dylan",
+   "Neil Young",
+   "Leonard Cohen"
+  ],
+  "answer": "Bob Dylan",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which children's TV host welcomed viewers to his 'Neighborhood' for over 30 years?",
+  "choices": [
+   "Bob Keeshan",
+   "Fred Rogers",
+   "Jim Henson",
+   "Bill Nye"
+  ],
+  "answer": "Fred Rogers",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which TV game show has contestants respond in the form of a question?",
+  "choices": [
+   "Jeopardy!",
+   "Wheel of Fortune",
+   "Family Feud",
+   "The Price Is Right"
+  ],
+  "answer": "Jeopardy!",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'The X-Files', who is Fox Mulder's FBI partner?",
+  "choices": [
+   "Kate Beckett",
+   "Clarice Starling",
+   "Olivia Dunham",
+   "Dana Scully"
+  ],
+  "answer": "Dana Scully",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Gilmore Girls', in which fictional town do Lorelai and Rory live?",
+  "choices": [
+   "Cabot Cove",
+   "Sunnydale",
+   "Stars Hollow",
+   "Mystic Falls"
+  ],
+  "answer": "Stars Hollow",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'Avatar: The Last Airbender', Aang is the last surviving member of which group?",
+  "choices": [
+   "Water Tribe",
+   "Fire Nation",
+   "Air Nomads",
+   "Earth Kingdom"
+  ],
+  "answer": "Air Nomads",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Which Pokémon is Ash Ketchum's partner in the 'Pokémon' animated series?",
+  "choices": [
+   "Charmander",
+   "Pikachu",
+   "Bulbasaur",
+   "Squirtle"
+  ],
+  "answer": "Pikachu",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In the 1987 'Teenage Mutant Ninja Turtles' cartoon, which turtle wears a blue mask?",
+  "choices": [
+   "Leonardo",
+   "Raphael",
+   "Donatello",
+   "Michelangelo"
+  ],
+  "answer": "Leonardo",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "Who created and hosted the original 'The Twilight Zone' (1959)?",
+  "choices": [
+   "Alfred Hitchcock",
+   "Rod Serling",
+   "Gene Roddenberry",
+   "Boris Karloff"
+  ],
+  "answer": "Rod Serling",
+  "category": "Movies, TV & Music"
+ },
+ {
+  "text": "In 'The Addams Family', what is the name of the disembodied hand?",
+  "choices": [
+   "Lurch",
+   "Itt",
+   "Thing",
+   "Pugsley"
+  ],
+  "answer": "Thing",
+  "category": "Movies, TV & Music"
+ }
+]

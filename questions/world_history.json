@@ -1,0 +1,1850 @@
+[
+ {
+  "text": "Who became the first emperor of Rome in 27 BC?",
+  "choices": [
+   "Julius Caesar",
+   "Nero",
+   "Augustus",
+   "Caligula"
+  ],
+  "answer": "Augustus",
+  "category": "World History"
+ },
+ {
+  "text": "Which Roman city was buried by the eruption of Mount Vesuvius in AD 79?",
+  "choices": [
+   "Pompeii",
+   "Ostia",
+   "Carthage",
+   "Syracuse"
+  ],
+  "answer": "Pompeii",
+  "category": "World History"
+ },
+ {
+  "text": "Whose 1519-1522 expedition was the first to sail around the world, though he died during the voyage?",
+  "choices": [
+   "Ferdinand Magellan",
+   "Vasco da Gama",
+   "Christopher Columbus",
+   "James Cook"
+  ],
+  "answer": "Ferdinand Magellan",
+  "category": "World History"
+ },
+ {
+  "text": "Which Roman general and dictator was assassinated in 44 BC?",
+  "choices": [
+   "Pompey",
+   "Julius Caesar",
+   "Mark Antony",
+   "Scipio Africanus"
+  ],
+  "answer": "Julius Caesar",
+  "category": "World History"
+ },
+ {
+  "text": "The Great Wall was built over centuries mainly to protect which country's northern frontier?",
+  "choices": [
+   "Japan",
+   "Korea",
+   "India",
+   "China"
+  ],
+  "answer": "China",
+  "category": "World History"
+ },
+ {
+  "text": "In what year did the Berlin Wall fall?",
+  "choices": [
+   "1985",
+   "1989",
+   "1991",
+   "1979"
+  ],
+  "answer": "1989",
+  "category": "World History"
+ },
+ {
+  "text": "Which ancient Chinese philosopher's teachings are collected in the 'Analects'?",
+  "choices": [
+   "Laozi",
+   "Confucius",
+   "Sun Tzu",
+   "Mencius"
+  ],
+  "answer": "Confucius",
+  "category": "World History"
+ },
+ {
+  "text": "Which ship sank on its maiden voyage in April 1912 after striking an iceberg?",
+  "choices": [
+   "Lusitania",
+   "Britannic",
+   "Titanic",
+   "Queen Mary"
+  ],
+  "answer": "Titanic",
+  "category": "World History"
+ },
+ {
+  "text": "At which 1815 battle was Napoleon finally defeated?",
+  "choices": [
+   "Austerlitz",
+   "Waterloo",
+   "Trafalgar",
+   "Leipzig"
+  ],
+  "answer": "Waterloo",
+  "category": "World History"
+ },
+ {
+  "text": "Which queen ruled England from 1558 to 1603?",
+  "choices": [
+   "Mary I",
+   "Elizabeth I",
+   "Victoria",
+   "Anne"
+  ],
+  "answer": "Elizabeth I",
+  "category": "World History"
+ },
+ {
+  "text": "Who won the Battle of Hastings in 1066 and became King of England?",
+  "choices": [
+   "Harold Godwinson",
+   "Alfred the Great",
+   "Richard the Lionheart",
+   "William the Conqueror"
+  ],
+  "answer": "William the Conqueror",
+  "category": "World History"
+ },
+ {
+  "text": "The Renaissance began in the 14th century in which modern-day country?",
+  "choices": [
+   "France",
+   "England",
+   "Italy",
+   "Spain"
+  ],
+  "answer": "Italy",
+  "category": "World History"
+ },
+ {
+  "text": "The Vikings originally came from which region of Europe?",
+  "choices": [
+   "Iberia",
+   "The Balkans",
+   "Scandinavia",
+   "The Low Countries"
+  ],
+  "answer": "Scandinavia",
+  "category": "World History"
+ },
+ {
+  "text": "The Industrial Revolution began in the 18th century in which country?",
+  "choices": [
+   "Germany",
+   "Great Britain",
+   "France",
+   "Belgium"
+  ],
+  "answer": "Great Britain",
+  "category": "World History"
+ },
+ {
+  "text": "What was the capital city of the Byzantine Empire?",
+  "choices": [
+   "Rome",
+   "Athens",
+   "Antioch",
+   "Constantinople"
+  ],
+  "answer": "Constantinople",
+  "category": "World History"
+ },
+ {
+  "text": "Who founded the Mongol Empire in the early 13th century?",
+  "choices": [
+   "Genghis Khan",
+   "Kublai Khan",
+   "Attila",
+   "Tamerlane"
+  ],
+  "answer": "Genghis Khan",
+  "category": "World History"
+ },
+ {
+  "text": "Which Venetian merchant described his travels to the court of Kublai Khan?",
+  "choices": [
+   "Marco Polo",
+   "Ibn Battuta",
+   "Zheng He",
+   "Amerigo Vespucci"
+  ],
+  "answer": "Marco Polo",
+  "category": "World History"
+ },
+ {
+  "text": "Which civilization built the mountaintop city of Machu Picchu?",
+  "choices": [
+   "Aztec",
+   "Inca",
+   "Maya",
+   "Olmec"
+  ],
+  "answer": "Inca",
+  "category": "World History"
+ },
+ {
+  "text": "Christopher Columbus's 1492 voyage was sponsored by the monarchs of which country?",
+  "choices": [
+   "Spain",
+   "Portugal",
+   "England",
+   "France"
+  ],
+  "answer": "Spain",
+  "category": "World History"
+ },
+ {
+  "text": "Who led the first expedition to reach the South Pole, in 1911?",
+  "choices": [
+   "Roald Amundsen",
+   "Robert Falcon Scott",
+   "Ernest Shackleton",
+   "Fridtjof Nansen"
+  ],
+  "answer": "Roald Amundsen",
+  "category": "World History"
+ },
+ {
+  "text": "What is the only one of the Seven Wonders of the Ancient World still largely standing?",
+  "choices": [
+   "Colossus of Rhodes",
+   "Hanging Gardens of Babylon",
+   "Great Pyramid of Giza",
+   "Temple of Artemis"
+  ],
+  "answer": "Great Pyramid of Giza",
+  "category": "World History"
+ },
+ {
+  "text": "In 1922, Howard Carter discovered the nearly intact tomb of which pharaoh?",
+  "choices": [
+   "Ramesses II",
+   "Khufu",
+   "Tutankhamun",
+   "Akhenaten"
+  ],
+  "answer": "Tutankhamun",
+  "category": "World History"
+ },
+ {
+  "text": "Which Egyptian queen formed alliances with Julius Caesar and Mark Antony?",
+  "choices": [
+   "Cleopatra",
+   "Nefertiti",
+   "Hatshepsut",
+   "Nefertari"
+  ],
+  "answer": "Cleopatra",
+  "category": "World History"
+ },
+ {
+  "text": "Alexander the Great was king of which ancient kingdom?",
+  "choices": [
+   "Macedon",
+   "Sparta",
+   "Athens",
+   "Persia"
+  ],
+  "answer": "Macedon",
+  "category": "World History"
+ },
+ {
+  "text": "The Parthenon in Athens was built as a temple to which goddess?",
+  "choices": [
+   "Hera",
+   "Aphrodite",
+   "Artemis",
+   "Athena"
+  ],
+  "answer": "Athena",
+  "category": "World History"
+ },
+ {
+  "text": "The general Hannibal, who crossed the Alps with elephants, came from which city?",
+  "choices": [
+   "Sparta",
+   "Troy",
+   "Babylon",
+   "Carthage"
+  ],
+  "answer": "Carthage",
+  "category": "World History"
+ },
+ {
+  "text": "According to legend, Rome was founded by Romulus and his twin brother. What was the twin's name?",
+  "choices": [
+   "Remus",
+   "Remulus",
+   "Romanus",
+   "Rufus"
+  ],
+  "answer": "Remus",
+  "category": "World History"
+ },
+ {
+  "text": "The Black Death that swept Europe in the 1340s is generally attributed to which disease?",
+  "choices": [
+   "Smallpox",
+   "Cholera",
+   "Bubonic plague",
+   "Typhoid"
+  ],
+  "answer": "Bubonic plague",
+  "category": "World History"
+ },
+ {
+  "text": "The Hundred Years' War was fought mainly between England and which country?",
+  "choices": [
+   "Spain",
+   "Scotland",
+   "Netherlands",
+   "France"
+  ],
+  "answer": "France",
+  "category": "World History"
+ },
+ {
+  "text": "How many times did King Henry VIII marry?",
+  "choices": [
+   "Four",
+   "Five",
+   "Six",
+   "Eight"
+  ],
+  "answer": "Six",
+  "category": "World History"
+ },
+ {
+  "text": "In 1588, England defeated a great naval armada sent by which country?",
+  "choices": [
+   "France",
+   "Netherlands",
+   "Spain",
+   "Portugal"
+  ],
+  "answer": "Spain",
+  "category": "World History"
+ },
+ {
+  "text": "Which conspirator is most associated with the failed 1605 Gunpowder Plot in London?",
+  "choices": [
+   "Thomas More",
+   "Guy Fawkes",
+   "Walter Raleigh",
+   "Oliver Cromwell"
+  ],
+  "answer": "Guy Fawkes",
+  "category": "World History"
+ },
+ {
+  "text": "The storming of which Paris fortress-prison in 1789 is seen as the start of the French Revolution?",
+  "choices": [
+   "The Louvre",
+   "The Bastille",
+   "The Conciergerie",
+   "The Tuileries"
+  ],
+  "answer": "The Bastille",
+  "category": "World History"
+ },
+ {
+  "text": "Who was the queen of France married to King Louis XVI?",
+  "choices": [
+   "Marie Antoinette",
+   "Catherine de' Medici",
+   "Eleanor of Aquitaine",
+   "Josephine"
+  ],
+  "answer": "Marie Antoinette",
+  "category": "World History"
+ },
+ {
+  "text": "'Pharaoh' was the title of the rulers of which ancient civilization?",
+  "choices": [
+   "Persia",
+   "Egypt",
+   "Babylon",
+   "Assyria"
+  ],
+  "answer": "Egypt",
+  "category": "World History"
+ },
+ {
+  "text": "Who was the last tsar of Russia?",
+  "choices": [
+   "Alexander III",
+   "Nicholas II",
+   "Peter the Great",
+   "Ivan IV"
+  ],
+  "answer": "Nicholas II",
+  "category": "World History"
+ },
+ {
+  "text": "Which Russian tsar founded the city of St. Petersburg in 1703?",
+  "choices": [
+   "Peter the Great",
+   "Ivan the Terrible",
+   "Catherine the Great",
+   "Nicholas I"
+  ],
+  "answer": "Peter the Great",
+  "category": "World History"
+ },
+ {
+  "text": "The armistice that ended the fighting of World War I took effect on November 11 of which year?",
+  "choices": [
+   "1918",
+   "1917",
+   "1919",
+   "1916"
+  ],
+  "answer": "1918",
+  "category": "World History"
+ },
+ {
+  "text": "Which 1919 treaty formally ended World War I between Germany and the Allies?",
+  "choices": [
+   "Treaty of Paris",
+   "Treaty of Ghent",
+   "Treaty of Versailles",
+   "Treaty of Utrecht"
+  ],
+  "answer": "Treaty of Versailles",
+  "category": "World History"
+ },
+ {
+  "text": "Germany's invasion of which country on September 1, 1939 led Britain and France to declare war?",
+  "choices": [
+   "Czechoslovakia",
+   "Poland",
+   "France",
+   "Belgium"
+  ],
+  "answer": "Poland",
+  "category": "World History"
+ },
+ {
+  "text": "Who became Prime Minister of the United Kingdom in May 1940?",
+  "choices": [
+   "Neville Chamberlain",
+   "Winston Churchill",
+   "Clement Attlee",
+   "Anthony Eden"
+  ],
+  "answer": "Winston Churchill",
+  "category": "World History"
+ },
+ {
+  "text": "What name is given to the ancient network of trade routes linking China with the Mediterranean?",
+  "choices": [
+   "Silk Road",
+   "Amber Road",
+   "Royal Road",
+   "Incense Route"
+  ],
+  "answer": "Silk Road",
+  "category": "World History"
+ },
+ {
+  "text": "Gandhi's 1930 march to the sea protested a British tax on which product?",
+  "choices": [
+   "Tea",
+   "Cotton",
+   "Sugar",
+   "Salt"
+  ],
+  "answer": "Salt",
+  "category": "World History"
+ },
+ {
+  "text": "What title was held by the military rulers of feudal Japan?",
+  "choices": [
+   "Shogun",
+   "Ronin",
+   "Sensei",
+   "Ninja"
+  ],
+  "answer": "Shogun",
+  "category": "World History"
+ },
+ {
+  "text": "Ancient Mesopotamia lay between the Tigris and which other river?",
+  "choices": [
+   "Nile",
+   "Indus",
+   "Euphrates",
+   "Jordan"
+  ],
+  "answer": "Euphrates",
+  "category": "World History"
+ },
+ {
+  "text": "Ancient Egyptian civilization developed along which river?",
+  "choices": [
+   "Euphrates",
+   "Nile",
+   "Congo",
+   "Niger"
+  ],
+  "answer": "Nile",
+  "category": "World History"
+ },
+ {
+  "text": "The Globe Theatre, home to many of Shakespeare's plays, was in which city?",
+  "choices": [
+   "Stratford-upon-Avon",
+   "Oxford",
+   "London",
+   "Bristol"
+  ],
+  "answer": "London",
+  "category": "World History"
+ },
+ {
+  "text": "Florence Nightingale became famous for nursing soldiers during which war?",
+  "choices": [
+   "Boer War",
+   "Napoleonic Wars",
+   "World War I",
+   "Crimean War"
+  ],
+  "answer": "Crimean War",
+  "category": "World History"
+ },
+ {
+  "text": "Spartacus led a famous slave uprising against which power?",
+  "choices": [
+   "Roman Republic",
+   "Persian Empire",
+   "Carthage",
+   "Athens"
+  ],
+  "answer": "Roman Republic",
+  "category": "World History"
+ },
+ {
+  "text": "The Aztec civilization flourished in which present-day country?",
+  "choices": [
+   "Peru",
+   "Mexico",
+   "Guatemala",
+   "Colombia"
+  ],
+  "answer": "Mexico",
+  "category": "World History"
+ },
+ {
+  "text": "Which Greek philosopher was the teacher of Plato?",
+  "choices": [
+   "Aristotle",
+   "Pythagoras",
+   "Socrates",
+   "Diogenes"
+  ],
+  "answer": "Socrates",
+  "category": "World History"
+ },
+ {
+  "text": "The Americas are named after which Italian explorer?",
+  "choices": [
+   "Amerigo Vespucci",
+   "Christopher Columbus",
+   "John Cabot",
+   "Giovanni da Verrazzano"
+  ],
+  "answer": "Amerigo Vespucci",
+  "category": "World History"
+ },
+ {
+  "text": "Who led the Free French forces during World War II?",
+  "choices": [
+   "Philippe Petain",
+   "Charles de Gaulle",
+   "Georges Clemenceau",
+   "Francois Mitterrand"
+  ],
+  "answer": "Charles de Gaulle",
+  "category": "World History"
+ },
+ {
+  "text": "The ancient city of Chichen Itza in Mexico was built by which civilization?",
+  "choices": [
+   "Aztec",
+   "Inca",
+   "Olmec",
+   "Maya"
+  ],
+  "answer": "Maya",
+  "category": "World History"
+ },
+ {
+  "text": "Which ancient Greek city-state is widely credited as the birthplace of democracy?",
+  "choices": [
+   "Sparta",
+   "Corinth",
+   "Thebes",
+   "Athens"
+  ],
+  "answer": "Athens",
+  "category": "World History"
+ },
+ {
+  "text": "Who crowned himself Emperor of the French in 1804?",
+  "choices": [
+   "Napoleon Bonaparte",
+   "Louis XVIII",
+   "Charles X",
+   "Louis-Philippe"
+  ],
+  "answer": "Napoleon Bonaparte",
+  "category": "World History"
+ },
+ {
+  "text": "Samurai were the hereditary warrior class of which country?",
+  "choices": [
+   "China",
+   "Korea",
+   "Japan",
+   "Mongolia"
+  ],
+  "answer": "Japan",
+  "category": "World History"
+ },
+ {
+  "text": "Which Soviet leader introduced the policies of glasnost and perestroika?",
+  "choices": [
+   "Leonid Brezhnev",
+   "Nikita Khrushchev",
+   "Boris Yeltsin",
+   "Mikhail Gorbachev"
+  ],
+  "answer": "Mikhail Gorbachev",
+  "category": "World History"
+ },
+ {
+  "text": "Attila was the 5th-century ruler of which people?",
+  "choices": [
+   "Goths",
+   "Vandals",
+   "Franks",
+   "Huns"
+  ],
+  "answer": "Huns",
+  "category": "World History"
+ },
+ {
+  "text": "Who was the husband of Britain's Queen Victoria?",
+  "choices": [
+   "Prince Edward",
+   "Prince George",
+   "Prince Albert",
+   "Prince William"
+  ],
+  "answer": "Prince Albert",
+  "category": "World History"
+ },
+ {
+  "text": "Which astronomer's 1543 book proposed a Sun-centered model of the solar system?",
+  "choices": [
+   "Galileo Galilei",
+   "Nicolaus Copernicus",
+   "Johannes Kepler",
+   "Ptolemy"
+  ],
+  "answer": "Nicolaus Copernicus",
+  "category": "World History"
+ },
+ {
+  "text": "Which South American country is named after the independence leader Simon Bolivar?",
+  "choices": [
+   "Bolivia",
+   "Venezuela",
+   "Colombia",
+   "Ecuador"
+  ],
+  "answer": "Bolivia",
+  "category": "World History"
+ },
+ {
+  "text": "Which British admiral commanded the fleet that won the Battle of Trafalgar in 1805?",
+  "choices": [
+   "Francis Drake",
+   "John Jervis",
+   "Walter Raleigh",
+   "Horatio Nelson"
+  ],
+  "answer": "Horatio Nelson",
+  "category": "World History"
+ },
+ {
+  "text": "The writing material made from reeds by ancient Egyptians is known by what name?",
+  "choices": [
+   "Parchment",
+   "Vellum",
+   "Papyrus",
+   "Bamboo"
+  ],
+  "answer": "Papyrus",
+  "category": "World History"
+ },
+ {
+  "text": "David Livingstone named a great African waterfall after which British monarch?",
+  "choices": [
+   "King George III",
+   "Queen Elizabeth I",
+   "Queen Victoria",
+   "King William IV"
+  ],
+  "answer": "Queen Victoria",
+  "category": "World History"
+ },
+ {
+  "text": "Napoleon spent his final years in exile and died on which island?",
+  "choices": [
+   "Elba",
+   "Saint Helena",
+   "Corsica",
+   "Malta"
+  ],
+  "answer": "Saint Helena",
+  "category": "World History"
+ },
+ {
+  "text": "Who became the first Tudor king of England in 1485?",
+  "choices": [
+   "Henry VII",
+   "Henry VIII",
+   "Richard III",
+   "Edward IV"
+  ],
+  "answer": "Henry VII",
+  "category": "World History"
+ },
+ {
+  "text": "Who was the first Chancellor of the unified German Empire, from 1871?",
+  "choices": [
+   "Kaiser Wilhelm II",
+   "Otto von Bismarck",
+   "Frederick the Great",
+   "Klemens von Metternich"
+  ],
+  "answer": "Otto von Bismarck",
+  "category": "World History"
+ },
+ {
+  "text": "In 1453, Constantinople was captured by the forces of which empire?",
+  "choices": [
+   "Mongol Empire",
+   "Ottoman Empire",
+   "Persian Empire",
+   "Holy Roman Empire"
+  ],
+  "answer": "Ottoman Empire",
+  "category": "World History"
+ },
+ {
+  "text": "Kublai Khan founded which Chinese dynasty?",
+  "choices": [
+   "Ming",
+   "Tang",
+   "Song",
+   "Yuan"
+  ],
+  "answer": "Yuan",
+  "category": "World History"
+ },
+ {
+  "text": "Which Mughal emperor commissioned the Taj Mahal in memory of his wife?",
+  "choices": [
+   "Shah Jahan",
+   "Akbar",
+   "Babur",
+   "Aurangzeb"
+  ],
+  "answer": "Shah Jahan",
+  "category": "World History"
+ },
+ {
+  "text": "What was the capital city of the Aztec Empire?",
+  "choices": [
+   "Cusco",
+   "Teotihuacan",
+   "Tenochtitlan",
+   "Tikal"
+  ],
+  "answer": "Tenochtitlan",
+  "category": "World History"
+ },
+ {
+  "text": "Which Spanish conquistador led the conquest of the Aztec Empire?",
+  "choices": [
+   "Francisco Pizarro",
+   "Vasco Nunez de Balboa",
+   "Hernan Cortes",
+   "Hernando de Soto"
+  ],
+  "answer": "Hernan Cortes",
+  "category": "World History"
+ },
+ {
+  "text": "Which Spanish conquistador led the conquest of the Inca Empire?",
+  "choices": [
+   "Hernan Cortes",
+   "Francisco de Coronado",
+   "Francisco Pizarro",
+   "Pedro de Alvarado"
+  ],
+  "answer": "Francisco Pizarro",
+  "category": "World History"
+ },
+ {
+  "text": "Which Portuguese explorer was the first European to reach India by sea, in 1498?",
+  "choices": [
+   "Vasco da Gama",
+   "Bartolomeu Dias",
+   "Pedro Alvares Cabral",
+   "Ferdinand Magellan"
+  ],
+  "answer": "Vasco da Gama",
+  "category": "World History"
+ },
+ {
+  "text": "In 1770, James Cook landed at Botany Bay in which present-day country?",
+  "choices": [
+   "New Zealand",
+   "Canada",
+   "Australia",
+   "South Africa"
+  ],
+  "answer": "Australia",
+  "category": "World History"
+ },
+ {
+  "text": "Who reached the summit of Mount Everest with Edmund Hillary in 1953?",
+  "choices": [
+   "Tenzing Norgay",
+   "Ang Rita Sherpa",
+   "Apa Sherpa",
+   "Pemba Dorje"
+  ],
+  "answer": "Tenzing Norgay",
+  "category": "World History"
+ },
+ {
+  "text": "The Code of Hammurabi was issued by a ruler of which ancient city-state?",
+  "choices": [
+   "Assyria",
+   "Thebes",
+   "Persepolis",
+   "Babylon"
+  ],
+  "answer": "Babylon",
+  "category": "World History"
+ },
+ {
+  "text": "The cuneiform writing system was first developed by which ancient people?",
+  "choices": [
+   "Egyptians",
+   "Sumerians",
+   "Phoenicians",
+   "Hittites"
+  ],
+  "answer": "Sumerians",
+  "category": "World History"
+ },
+ {
+  "text": "Heinrich Schliemann is famous for excavating the site believed to be which legendary city?",
+  "choices": [
+   "Troy",
+   "Knossos",
+   "Carthage",
+   "Atlantis"
+  ],
+  "answer": "Troy",
+  "category": "World History"
+ },
+ {
+  "text": "The Bronze Age Minoan civilization was centered on which Mediterranean island?",
+  "choices": [
+   "Crete",
+   "Cyprus",
+   "Sicily",
+   "Rhodes"
+  ],
+  "answer": "Crete",
+  "category": "World History"
+ },
+ {
+  "text": "Which philosopher served as the tutor of the young Alexander the Great?",
+  "choices": [
+   "Plato",
+   "Aristotle",
+   "Socrates",
+   "Pythagoras"
+  ],
+  "answer": "Aristotle",
+  "category": "World History"
+ },
+ {
+  "text": "At the Battle of Marathon in 490 BC, the Athenians defeated an invading army from which empire?",
+  "choices": [
+   "Roman Republic",
+   "Carthaginian Empire",
+   "Persian Empire",
+   "Macedonian Empire"
+  ],
+  "answer": "Persian Empire",
+  "category": "World History"
+ },
+ {
+  "text": "Which Spartan king led the Greek forces at the Battle of Thermopylae in 480 BC?",
+  "choices": [
+   "Lycurgus",
+   "Agamemnon",
+   "Menelaus",
+   "Leonidas"
+  ],
+  "answer": "Leonidas",
+  "category": "World History"
+ },
+ {
+  "text": "In 49 BC, Julius Caesar defied the Roman Senate by crossing which river with his army?",
+  "choices": [
+   "Tiber",
+   "Rhine",
+   "Danube",
+   "Rubicon"
+  ],
+  "answer": "Rubicon",
+  "category": "World History"
+ },
+ {
+  "text": "Which Roman emperor ordered a defensive wall built across northern Britain in AD 122?",
+  "choices": [
+   "Trajan",
+   "Augustus",
+   "Constantine",
+   "Hadrian"
+  ],
+  "answer": "Hadrian",
+  "category": "World History"
+ },
+ {
+  "text": "Which Roman emperor and Stoic philosopher wrote the 'Meditations'?",
+  "choices": [
+   "Seneca",
+   "Hadrian",
+   "Marcus Aurelius",
+   "Cicero"
+  ],
+  "answer": "Marcus Aurelius",
+  "category": "World History"
+ },
+ {
+  "text": "In what year was Charlemagne crowned Emperor in Rome?",
+  "choices": [
+   "476",
+   "1066",
+   "800",
+   "962"
+  ],
+  "answer": "800",
+  "category": "World History"
+ },
+ {
+  "text": "The Norse explorer Leif Erikson was the son of which other explorer?",
+  "choices": [
+   "Harald Hardrada",
+   "Erik the Red",
+   "Ragnar Lothbrok",
+   "Olaf Tryggvason"
+  ],
+  "answer": "Erik the Red",
+  "category": "World History"
+ },
+ {
+  "text": "Which English king won the Battle of Agincourt in 1415?",
+  "choices": [
+   "Henry V",
+   "Henry VIII",
+   "Richard III",
+   "Edward I"
+  ],
+  "answer": "Henry V",
+  "category": "World History"
+ },
+ {
+  "text": "The Wars of the Roses were fought between the House of Lancaster and which other royal house?",
+  "choices": [
+   "Tudor",
+   "York",
+   "Stuart",
+   "Windsor"
+  ],
+  "answer": "York",
+  "category": "World History"
+ },
+ {
+  "text": "The Great Fire of London took place in which year?",
+  "choices": [
+   "1666",
+   "1588",
+   "1605",
+   "1715"
+  ],
+  "answer": "1666",
+  "category": "World History"
+ },
+ {
+  "text": "What title did Oliver Cromwell hold as head of state of England, Scotland and Ireland?",
+  "choices": [
+   "King",
+   "Lord Protector",
+   "Prime Minister",
+   "Lord Chancellor"
+  ],
+  "answer": "Lord Protector",
+  "category": "World History"
+ },
+ {
+  "text": "Which French king was known as the 'Sun King'?",
+  "choices": [
+   "Louis XIV",
+   "Louis XVI",
+   "Henry IV",
+   "Francis I"
+  ],
+  "answer": "Louis XIV",
+  "category": "World History"
+ },
+ {
+  "text": "What was the last imperial dynasty to rule China, ending in 1912?",
+  "choices": [
+   "Ming",
+   "Song",
+   "Qing",
+   "Yuan"
+  ],
+  "answer": "Qing",
+  "category": "World History"
+ },
+ {
+  "text": "London's Great Exhibition of 1851 was held in which purpose-built glass and iron building?",
+  "choices": [
+   "The Royal Albert Hall",
+   "The Palace of Westminster",
+   "The Crystal Palace",
+   "The Tower of London"
+  ],
+  "answer": "The Crystal Palace",
+  "category": "World History"
+ },
+ {
+  "text": "The 1914 assassination that triggered World War I took place in which city?",
+  "choices": [
+   "Sarajevo",
+   "Vienna",
+   "Belgrade",
+   "Budapest"
+  ],
+  "answer": "Sarajevo",
+  "category": "World History"
+ },
+ {
+  "text": "In 1940, over 300,000 Allied troops were evacuated by sea from which French port?",
+  "choices": [
+   "Calais",
+   "Le Havre",
+   "Dunkirk",
+   "Cherbourg"
+  ],
+  "answer": "Dunkirk",
+  "category": "World History"
+ },
+ {
+  "text": "The great ancient Library founded under the Ptolemies stood in which city?",
+  "choices": [
+   "Athens",
+   "Rome",
+   "Alexandria",
+   "Pergamon"
+  ],
+  "answer": "Alexandria",
+  "category": "World History"
+ },
+ {
+  "text": "India gained independence from Britain in which year?",
+  "choices": [
+   "1945",
+   "1950",
+   "1957",
+   "1947"
+  ],
+  "answer": "1947",
+  "category": "World History"
+ },
+ {
+  "text": "Who became the first Prime Minister of independent India?",
+  "choices": [
+   "Jawaharlal Nehru",
+   "Mahatma Gandhi",
+   "Sardar Patel",
+   "Indira Gandhi"
+  ],
+  "answer": "Jawaharlal Nehru",
+  "category": "World History"
+ },
+ {
+  "text": "The Terracotta Army was made for the tomb of which Chinese emperor?",
+  "choices": [
+   "Kublai Khan",
+   "Emperor Wu of Han",
+   "The Yongle Emperor",
+   "Qin Shi Huang"
+  ],
+  "answer": "Qin Shi Huang",
+  "category": "World History"
+ },
+ {
+  "text": "Which Ottoman sultan was known in Europe as 'the Magnificent'?",
+  "choices": [
+   "Mehmed II",
+   "Selim I",
+   "Suleiman I",
+   "Osman I"
+  ],
+  "answer": "Suleiman I",
+  "category": "World History"
+ },
+ {
+  "text": "The Thirty Years' War ended in 1648 with which peace settlement?",
+  "choices": [
+   "Peace of Westphalia",
+   "Treaty of Utrecht",
+   "Treaty of Versailles",
+   "Congress of Vienna"
+  ],
+  "answer": "Peace of Westphalia",
+  "category": "World History"
+ },
+ {
+  "text": "Mansa Musa, famed for his great wealth, ruled which West African empire?",
+  "choices": [
+   "Songhai Empire",
+   "Mali Empire",
+   "Kingdom of Aksum",
+   "Benin Empire"
+  ],
+  "answer": "Mali Empire",
+  "category": "World History"
+ },
+ {
+  "text": "Which wealthy banking family were leading patrons of the arts in Renaissance Florence?",
+  "choices": [
+   "Borgia",
+   "Medici",
+   "Sforza",
+   "Habsburg"
+  ],
+  "answer": "Medici",
+  "category": "World History"
+ },
+ {
+  "text": "The Congress of Vienna of 1814-1815 reorganized Europe after which conflict?",
+  "choices": [
+   "Napoleonic Wars",
+   "Thirty Years' War",
+   "Crimean War",
+   "Seven Years' War"
+  ],
+  "answer": "Napoleonic Wars",
+  "category": "World History"
+ },
+ {
+  "text": "Who wrote the political treatise 'The Prince'?",
+  "choices": [
+   "Thomas More",
+   "Dante Alighieri",
+   "Erasmus",
+   "Niccolo Machiavelli"
+  ],
+  "answer": "Niccolo Machiavelli",
+  "category": "World History"
+ },
+ {
+  "text": "The Treaty of Waitangi was signed in 1840 between the British Crown and Maori chiefs in which country?",
+  "choices": [
+   "Australia",
+   "Fiji",
+   "Samoa",
+   "New Zealand"
+  ],
+  "answer": "New Zealand",
+  "category": "World History"
+ },
+ {
+  "text": "Who painted 'The Night Watch' in 1642?",
+  "choices": [
+   "Johannes Vermeer",
+   "Rembrandt",
+   "Peter Paul Rubens",
+   "Frans Hals"
+  ],
+  "answer": "Rembrandt",
+  "category": "World History"
+ },
+ {
+  "text": "Wolfgang Amadeus Mozart was born in which city?",
+  "choices": [
+   "Vienna",
+   "Prague",
+   "Salzburg",
+   "Munich"
+  ],
+  "answer": "Salzburg",
+  "category": "World History"
+ },
+ {
+  "text": "Canada became a self-governing dominion through Confederation in which year?",
+  "choices": [
+   "1867",
+   "1812",
+   "1901",
+   "1931"
+  ],
+  "answer": "1867",
+  "category": "World History"
+ },
+ {
+  "text": "Which engineer designed the Clifton Suspension Bridge and the steamship SS Great Britain?",
+  "choices": [
+   "Isambard Kingdom Brunel",
+   "Thomas Telford",
+   "George Stephenson",
+   "James Watt"
+  ],
+  "answer": "Isambard Kingdom Brunel",
+  "category": "World History"
+ },
+ {
+  "text": "The Luddites were 19th-century English workers who protested by smashing what?",
+  "choices": [
+   "Railway lines",
+   "Telegraph lines",
+   "Coal mine pumps",
+   "Textile machinery"
+  ],
+  "answer": "Textile machinery",
+  "category": "World History"
+ },
+ {
+  "text": "The Penny Black, the world's first adhesive postage stamp, was issued in 1840 in which country?",
+  "choices": [
+   "France",
+   "Switzerland",
+   "United Kingdom",
+   "Germany"
+  ],
+  "answer": "United Kingdom",
+  "category": "World History"
+ },
+ {
+  "text": "In 1909, who became the first person to fly an airplane across the English Channel?",
+  "choices": [
+   "Alberto Santos-Dumont",
+   "Louis Bleriot",
+   "Charles Lindbergh",
+   "Hubert Latham"
+  ],
+  "answer": "Louis Bleriot",
+  "category": "World History"
+ },
+ {
+  "text": "Who founded the Republic of Turkey in 1923 and served as its first president?",
+  "choices": [
+   "Enver Pasha",
+   "Mustafa Kemal Ataturk",
+   "Ismet Inonu",
+   "Suleiman I"
+  ],
+  "answer": "Mustafa Kemal Ataturk",
+  "category": "World History"
+ },
+ {
+  "text": "The famous prehistoric Lascaux cave paintings are in which country?",
+  "choices": [
+   "Spain",
+   "France",
+   "Italy",
+   "Portugal"
+  ],
+  "answer": "France",
+  "category": "World History"
+ },
+ {
+  "text": "What was the title of the elected leader of the Republic of Venice?",
+  "choices": [
+   "Doge",
+   "Consul",
+   "Tribune",
+   "Prefect"
+  ],
+  "answer": "Doge",
+  "category": "World History"
+ },
+ {
+  "text": "The medieval Hanseatic League was a trading alliance of cities mainly around which sea?",
+  "choices": [
+   "Baltic Sea",
+   "Mediterranean Sea",
+   "Black Sea",
+   "Caspian Sea"
+  ],
+  "answer": "Baltic Sea",
+  "category": "World History"
+ },
+ {
+  "text": "Which king of Scotland defeated the English at the Battle of Bannockburn in 1314?",
+  "choices": [
+   "William Wallace",
+   "Macbeth",
+   "Robert the Bruce",
+   "James I"
+  ],
+  "answer": "Robert the Bruce",
+  "category": "World History"
+ },
+ {
+  "text": "The House of Wisdom, a great center of learning in the Abbasid era, was in which city?",
+  "choices": [
+   "Cairo",
+   "Damascus",
+   "Cordoba",
+   "Baghdad"
+  ],
+  "answer": "Baghdad",
+  "category": "World History"
+ },
+ {
+  "text": "The Alhambra palace complex is in which Spanish city?",
+  "choices": [
+   "Seville",
+   "Toledo",
+   "Madrid",
+   "Granada"
+  ],
+  "answer": "Granada",
+  "category": "World History"
+ },
+ {
+  "text": "What was the Roman name for the province that covered most of present-day England and Wales?",
+  "choices": [
+   "Gallia",
+   "Germania",
+   "Hispania",
+   "Britannia"
+  ],
+  "answer": "Britannia",
+  "category": "World History"
+ },
+ {
+  "text": "Marie Curie, the first woman to win a Nobel Prize, was born in which present-day country?",
+  "choices": [
+   "France",
+   "Germany",
+   "Poland",
+   "Sweden"
+  ],
+  "answer": "Poland",
+  "category": "World History"
+ },
+ {
+  "text": "Charles Darwin made his famous voyage around the world aboard which ship?",
+  "choices": [
+   "HMS Beagle",
+   "HMS Endeavour",
+   "HMS Bounty",
+   "HMS Victory"
+  ],
+  "answer": "HMS Beagle",
+  "category": "World History"
+ },
+ {
+  "text": "Who founded the Mughal Empire in India in 1526?",
+  "choices": [
+   "Akbar",
+   "Shah Jahan",
+   "Aurangzeb",
+   "Babur"
+  ],
+  "answer": "Babur",
+  "category": "World History"
+ },
+ {
+  "text": "The Channel Tunnel between England and France opened in which year?",
+  "choices": [
+   "1984",
+   "1994",
+   "1999",
+   "1977"
+  ],
+  "answer": "1994",
+  "category": "World History"
+ },
+ {
+  "text": "The Soviet Union formally dissolved in which year?",
+  "choices": [
+   "1989",
+   "1991",
+   "1985",
+   "1993"
+  ],
+  "answer": "1991",
+  "category": "World History"
+ },
+ {
+  "text": "Which architect designed the Sagrada Familia basilica in Barcelona?",
+  "choices": [
+   "Le Corbusier",
+   "Antoni Gaudi",
+   "Frank Gehry",
+   "Santiago Calatrava"
+  ],
+  "answer": "Antoni Gaudi",
+  "category": "World History"
+ },
+ {
+  "text": "Which of these was a major city of the ancient Indus Valley Civilization?",
+  "choices": [
+   "Ur",
+   "Nineveh",
+   "Memphis",
+   "Mohenjo-daro"
+  ],
+  "answer": "Mohenjo-daro",
+  "category": "World History"
+ },
+ {
+  "text": "Which king founded the Persian Achaemenid Empire in the 6th century BC?",
+  "choices": [
+   "Darius I",
+   "Xerxes I",
+   "Cambyses II",
+   "Cyrus the Great"
+  ],
+  "answer": "Cyrus the Great",
+  "category": "World History"
+ },
+ {
+  "text": "The Great Pyramid of Giza was built for which pharaoh?",
+  "choices": [
+   "Khafre",
+   "Menkaure",
+   "Tutankhamun",
+   "Khufu"
+  ],
+  "answer": "Khufu",
+  "category": "World History"
+ },
+ {
+  "text": "Under which emperor did the Roman Empire reach its greatest territorial extent?",
+  "choices": [
+   "Trajan",
+   "Augustus",
+   "Diocletian",
+   "Nero"
+  ],
+  "answer": "Trajan",
+  "category": "World History"
+ },
+ {
+  "text": "At which 1571 naval battle did a Holy League fleet defeat the Ottoman navy?",
+  "choices": [
+   "Actium",
+   "Salamis",
+   "Lepanto",
+   "Navarino"
+  ],
+  "answer": "Lepanto",
+  "category": "World History"
+ },
+ {
+  "text": "Which Babylonian king built the famous Ishtar Gate?",
+  "choices": [
+   "Nebuchadnezzar II",
+   "Hammurabi",
+   "Sargon of Akkad",
+   "Ashurbanipal"
+  ],
+  "answer": "Nebuchadnezzar II",
+  "category": "World History"
+ },
+ {
+  "text": "In 1513, who became the first European to see the Pacific Ocean from the Americas?",
+  "choices": [
+   "Juan Ponce de Leon",
+   "Francisco de Orellana",
+   "Hernando de Soto",
+   "Vasco Nunez de Balboa"
+  ],
+  "answer": "Vasco Nunez de Balboa",
+  "category": "World History"
+ },
+ {
+  "text": "Which Portuguese explorer was the first European to sail around the Cape of Good Hope, in 1488?",
+  "choices": [
+   "Vasco da Gama",
+   "Pedro Alvares Cabral",
+   "Bartolomeu Dias",
+   "Diogo Cao"
+  ],
+  "answer": "Bartolomeu Dias",
+  "category": "World History"
+ },
+ {
+  "text": "What was the name of Ernest Shackleton's ship that was crushed by Antarctic ice in 1915?",
+  "choices": [
+   "Discovery",
+   "Terra Nova",
+   "Fram",
+   "Endurance"
+  ],
+  "answer": "Endurance",
+  "category": "World History"
+ },
+ {
+  "text": "The Colossus of Rhodes was a giant statue of which Greek god?",
+  "choices": [
+   "Zeus",
+   "Helios",
+   "Poseidon",
+   "Apollo"
+  ],
+  "answer": "Helios",
+  "category": "World History"
+ },
+ {
+  "text": "The ancient Phoenician cities of Tyre and Sidon are in which modern country?",
+  "choices": [
+   "Egypt",
+   "Greece",
+   "Tunisia",
+   "Lebanon"
+  ],
+  "answer": "Lebanon",
+  "category": "World History"
+ },
+ {
+  "text": "Which French scholar announced the decipherment of Egyptian hieroglyphs in 1822?",
+  "choices": [
+   "Howard Carter",
+   "Jean-Francois Champollion",
+   "Auguste Mariette",
+   "Arthur Evans"
+  ],
+  "answer": "Jean-Francois Champollion",
+  "category": "World History"
+ },
+ {
+  "text": "What was the name of Alexander the Great's famous horse?",
+  "choices": [
+   "Pegasus",
+   "Incitatus",
+   "Marengo",
+   "Bucephalus"
+  ],
+  "answer": "Bucephalus",
+  "category": "World History"
+ },
+ {
+  "text": "The Colosseum in Rome was originally known as the Amphitheatre of which dynasty?",
+  "choices": [
+   "Flavian",
+   "Julio-Claudian",
+   "Severan",
+   "Antonine"
+  ],
+  "answer": "Flavian",
+  "category": "World History"
+ },
+ {
+  "text": "Which statesman led Athens during its 5th-century BC Golden Age and the building of the Parthenon?",
+  "choices": [
+   "Solon",
+   "Draco",
+   "Themistocles",
+   "Pericles"
+  ],
+  "answer": "Pericles",
+  "category": "World History"
+ },
+ {
+  "text": "Who designed the great dome of Florence Cathedral, completed in 1436?",
+  "choices": [
+   "Donato Bramante",
+   "Gian Lorenzo Bernini",
+   "Andrea Palladio",
+   "Filippo Brunelleschi"
+  ],
+  "answer": "Filippo Brunelleschi",
+  "category": "World History"
+ },
+ {
+  "text": "Which Renaissance artist painted the fresco 'The School of Athens' in the Vatican?",
+  "choices": [
+   "Raphael",
+   "Michelangelo",
+   "Leonardo da Vinci",
+   "Titian"
+  ],
+  "answer": "Raphael",
+  "category": "World History"
+ },
+ {
+  "text": "Beijing's Forbidden City was built during which Chinese dynasty?",
+  "choices": [
+   "Qing",
+   "Tang",
+   "Ming",
+   "Han"
+  ],
+  "answer": "Ming",
+  "category": "World History"
+ },
+ {
+  "text": "In what year did Japan's Meiji Restoration return power to the emperor?",
+  "choices": [
+   "1603",
+   "1868",
+   "1912",
+   "1945"
+  ],
+  "answer": "1868",
+  "category": "World History"
+ },
+ {
+  "text": "Who founded the shogunate that ruled Japan from 1603 until 1868?",
+  "choices": [
+   "Oda Nobunaga",
+   "Toyotomi Hideyoshi",
+   "Tokugawa Ieyasu",
+   "Minamoto no Yoritomo"
+  ],
+  "answer": "Tokugawa Ieyasu",
+  "category": "World History"
+ },
+ {
+  "text": "Hagia Sophia in its present form was built under which Byzantine emperor?",
+  "choices": [
+   "Constantine I",
+   "Justinian I",
+   "Basil II",
+   "Heraclius"
+  ],
+  "answer": "Justinian I",
+  "category": "World History"
+ },
+ {
+  "text": "Which ancient Athenian wrote a history of the Peloponnesian War, in which he served?",
+  "choices": [
+   "Herodotus",
+   "Xenophon",
+   "Plutarch",
+   "Thucydides"
+  ],
+  "answer": "Thucydides",
+  "category": "World History"
+ },
+ {
+  "text": "Which French diplomat led the development of the Suez Canal?",
+  "choices": [
+   "Ferdinand de Lesseps",
+   "Gustave Eiffel",
+   "Georges-Eugene Haussmann",
+   "Charles de Gaulle"
+  ],
+  "answer": "Ferdinand de Lesseps",
+  "category": "World History"
+ },
+ {
+  "text": "Toussaint Louverture led a revolution in which French colony?",
+  "choices": [
+   "Martinique",
+   "Saint-Domingue",
+   "Guadeloupe",
+   "French Guiana"
+  ],
+  "answer": "Saint-Domingue",
+  "category": "World History"
+ },
+ {
+  "text": "In what year did the six British colonies in Australia federate into a single nation?",
+  "choices": [
+   "1788",
+   "1855",
+   "1901",
+   "1919"
+  ],
+  "answer": "1901",
+  "category": "World History"
+ },
+ {
+  "text": "Who commanded HMS Bounty at the time of the famous 1789 mutiny?",
+  "choices": [
+   "William Bligh",
+   "Fletcher Christian",
+   "James Cook",
+   "George Vancouver"
+  ],
+  "answer": "William Bligh",
+  "category": "World History"
+ },
+ {
+  "text": "Alfred the Great was king of which Anglo-Saxon kingdom?",
+  "choices": [
+   "Mercia",
+   "Northumbria",
+   "Wessex",
+   "East Anglia"
+  ],
+  "answer": "Wessex",
+  "category": "World History"
+ },
+ {
+  "text": "The 14th-century traveler Ibn Battuta was born in which modern country?",
+  "choices": [
+   "Egypt",
+   "Morocco",
+   "Turkey",
+   "Iran"
+  ],
+  "answer": "Morocco",
+  "category": "World History"
+ },
+ {
+  "text": "Admiral Zheng He led great treasure fleet voyages in the early 1400s for which Chinese dynasty?",
+  "choices": [
+   "Qing",
+   "Ming",
+   "Han",
+   "Yuan"
+  ],
+  "answer": "Ming",
+  "category": "World History"
+ },
+ {
+  "text": "Opened in 1825, which was the world's first public railway to use steam locomotives?",
+  "choices": [
+   "Liverpool and Manchester Railway",
+   "Great Western Railway",
+   "London and Birmingham Railway",
+   "Stockton and Darlington Railway"
+  ],
+  "answer": "Stockton and Darlington Railway",
+  "category": "World History"
+ },
+ {
+  "text": "The word 'mausoleum' comes from the tomb of which ancient ruler?",
+  "choices": [
+   "Darius",
+   "Croesus",
+   "Midas",
+   "Mausolus"
+  ],
+  "answer": "Mausolus",
+  "category": "World History"
+ },
+ {
+  "text": "King Croesus, whose name became a byword for wealth, ruled which ancient kingdom?",
+  "choices": [
+   "Lydia",
+   "Phrygia",
+   "Assyria",
+   "Macedon"
+  ],
+  "answer": "Lydia",
+  "category": "World History"
+ },
+ {
+  "text": "Who founded Quebec City in 1608?",
+  "choices": [
+   "Jacques Cartier",
+   "Robert de La Salle",
+   "Samuel de Champlain",
+   "Louis de Frontenac"
+  ],
+  "answer": "Samuel de Champlain",
+  "category": "World History"
+ },
+ {
+  "text": "The rock-cut temples of Abu Simbel were built by which pharaoh?",
+  "choices": [
+   "Khufu",
+   "Tutankhamun",
+   "Ramesses II",
+   "Hatshepsut"
+  ],
+  "answer": "Ramesses II",
+  "category": "World History"
+ },
+ {
+  "text": "The Valley of the Kings lies near which modern Egyptian city?",
+  "choices": [
+   "Cairo",
+   "Luxor",
+   "Aswan",
+   "Alexandria"
+  ],
+  "answer": "Luxor",
+  "category": "World History"
+ },
+ {
+  "text": "Which English city earned the nickname 'Cottonopolis' for its textile mills?",
+  "choices": [
+   "Liverpool",
+   "Leeds",
+   "Birmingham",
+   "Manchester"
+  ],
+  "answer": "Manchester",
+  "category": "World History"
+ },
+ {
+  "text": "Which Bavarian king built Neuschwanstein Castle?",
+  "choices": [
+   "Maximilian II",
+   "Otto I",
+   "Ludwig I",
+   "Ludwig II"
+  ],
+  "answer": "Ludwig II",
+  "category": "World History"
+ },
+ {
+  "text": "In 1429, Joan of Arc helped lift the English siege of which French city?",
+  "choices": [
+   "Paris",
+   "Rouen",
+   "Bordeaux",
+   "Orleans"
+  ],
+  "answer": "Orleans",
+  "category": "World History"
+ }
+]

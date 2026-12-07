@@ -1,0 +1,1872 @@
+[
+  {
+    "text": "What is the capital of Australia?",
+    "choices": [
+      "Sydney",
+      "Melbourne",
+      "Perth",
+      "Canberra"
+    ],
+    "answer": "Canberra",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Canada?",
+    "choices": [
+      "Ottawa",
+      "Toronto",
+      "Montreal",
+      "Vancouver"
+    ],
+    "answer": "Ottawa",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Japan?",
+    "choices": [
+      "Tokyo",
+      "Kyoto",
+      "Osaka",
+      "Hiroshima"
+    ],
+    "answer": "Tokyo",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Brazil?",
+    "choices": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Brasília",
+      "Salvador"
+    ],
+    "answer": "Brasília",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Turkey?",
+    "choices": [
+      "Istanbul",
+      "Izmir",
+      "Ankara",
+      "Antalya"
+    ],
+    "answer": "Ankara",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of New Zealand?",
+    "choices": [
+      "Auckland",
+      "Christchurch",
+      "Hamilton",
+      "Wellington"
+    ],
+    "answer": "Wellington",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Kenya?",
+    "choices": [
+      "Nairobi",
+      "Mombasa",
+      "Kisumu",
+      "Nakuru"
+    ],
+    "answer": "Nairobi",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Morocco?",
+    "choices": [
+      "Casablanca",
+      "Marrakesh",
+      "Fez",
+      "Rabat"
+    ],
+    "answer": "Rabat",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Vietnam?",
+    "choices": [
+      "Ho Chi Minh City",
+      "Da Nang",
+      "Hanoi",
+      "Hue"
+    ],
+    "answer": "Hanoi",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Peru?",
+    "choices": [
+      "Cusco",
+      "Lima",
+      "Arequipa",
+      "Trujillo"
+    ],
+    "answer": "Lima",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Argentina?",
+    "choices": [
+      "Córdoba",
+      "Buenos Aires",
+      "Rosario",
+      "Mendoza"
+    ],
+    "answer": "Buenos Aires",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Norway?",
+    "choices": [
+      "Bergen",
+      "Stavanger",
+      "Oslo",
+      "Trondheim"
+    ],
+    "answer": "Oslo",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Mongolia?",
+    "choices": [
+      "Erdenet",
+      "Darkhan",
+      "Choibalsan",
+      "Ulaanbaatar"
+    ],
+    "answer": "Ulaanbaatar",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Nigeria?",
+    "choices": [
+      "Lagos",
+      "Abuja",
+      "Kano",
+      "Ibadan"
+    ],
+    "answer": "Abuja",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Colombia?",
+    "choices": [
+      "Medellín",
+      "Bogotá",
+      "Cali",
+      "Cartagena"
+    ],
+    "answer": "Bogotá",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Ethiopia?",
+    "choices": [
+      "Gondar",
+      "Dire Dawa",
+      "Addis Ababa",
+      "Bahir Dar"
+    ],
+    "answer": "Addis Ababa",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Iceland?",
+    "choices": [
+      "Akureyri",
+      "Reykjavík",
+      "Kópavogur",
+      "Húsavík"
+    ],
+    "answer": "Reykjavík",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Pakistan?",
+    "choices": [
+      "Karachi",
+      "Islamabad",
+      "Lahore",
+      "Peshawar"
+    ],
+    "answer": "Islamabad",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Scotland?",
+    "choices": [
+      "Glasgow",
+      "Edinburgh",
+      "Aberdeen",
+      "Dundee"
+    ],
+    "answer": "Edinburgh",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Madagascar?",
+    "choices": [
+      "Toamasina",
+      "Mahajanga",
+      "Toliara",
+      "Antananarivo"
+    ],
+    "answer": "Antananarivo",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Bhutan?",
+    "choices": [
+      "Paro",
+      "Thimphu",
+      "Punakha",
+      "Phuentsholing"
+    ],
+    "answer": "Thimphu",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Romania?",
+    "choices": [
+      "Bucharest",
+      "Cluj-Napoca",
+      "Timișoara",
+      "Iași"
+    ],
+    "answer": "Bucharest",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Slovenia?",
+    "choices": [
+      "Maribor",
+      "Koper",
+      "Celje",
+      "Ljubljana"
+    ],
+    "answer": "Ljubljana",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Uruguay?",
+    "choices": [
+      "Punta del Este",
+      "Salto",
+      "Colonia del Sacramento",
+      "Montevideo"
+    ],
+    "answer": "Montevideo",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Latvia?",
+    "choices": [
+      "Daugavpils",
+      "Riga",
+      "Liepāja",
+      "Jūrmala"
+    ],
+    "answer": "Riga",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Austria?",
+    "choices": [
+      "Salzburg",
+      "Graz",
+      "Innsbruck",
+      "Vienna"
+    ],
+    "answer": "Vienna",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Croatia?",
+    "choices": [
+      "Split",
+      "Dubrovnik",
+      "Zadar",
+      "Zagreb"
+    ],
+    "answer": "Zagreb",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Senegal?",
+    "choices": [
+      "Saint-Louis",
+      "Thiès",
+      "Touba",
+      "Dakar"
+    ],
+    "answer": "Dakar",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Zimbabwe?",
+    "choices": [
+      "Bulawayo",
+      "Harare",
+      "Mutare",
+      "Gweru"
+    ],
+    "answer": "Harare",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Paraguay?",
+    "choices": [
+      "Ciudad del Este",
+      "Encarnación",
+      "Concepción",
+      "Asunción"
+    ],
+    "answer": "Asunción",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Honduras?",
+    "choices": [
+      "San Pedro Sula",
+      "La Ceiba",
+      "Tegucigalpa",
+      "Choluteca"
+    ],
+    "answer": "Tegucigalpa",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Costa Rica?",
+    "choices": [
+      "Limón",
+      "San José",
+      "Alajuela",
+      "Liberia"
+    ],
+    "answer": "San José",
+    "category": "Geography"
+  },
+  {
+    "text": "Copenhagen is the capital of which country?",
+    "choices": [
+      "Sweden",
+      "Norway",
+      "Denmark",
+      "Finland"
+    ],
+    "answer": "Denmark",
+    "category": "Geography"
+  },
+  {
+    "text": "Kathmandu is the capital of which country?",
+    "choices": [
+      "Nepal",
+      "Bangladesh",
+      "Sri Lanka",
+      "Myanmar"
+    ],
+    "answer": "Nepal",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of California?",
+    "choices": [
+      "Sacramento",
+      "Los Angeles",
+      "San Francisco",
+      "San Diego"
+    ],
+    "answer": "Sacramento",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of New York State?",
+    "choices": [
+      "New York City",
+      "Albany",
+      "Buffalo",
+      "Rochester"
+    ],
+    "answer": "Albany",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Texas?",
+    "choices": [
+      "Houston",
+      "Dallas",
+      "Austin",
+      "San Antonio"
+    ],
+    "answer": "Austin",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Florida?",
+    "choices": [
+      "Miami",
+      "Tallahassee",
+      "Orlando",
+      "Tampa"
+    ],
+    "answer": "Tallahassee",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Illinois?",
+    "choices": [
+      "Chicago",
+      "Peoria",
+      "Rockford",
+      "Springfield"
+    ],
+    "answer": "Springfield",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Pennsylvania?",
+    "choices": [
+      "Philadelphia",
+      "Harrisburg",
+      "Pittsburgh",
+      "Allentown"
+    ],
+    "answer": "Harrisburg",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Nevada?",
+    "choices": [
+      "Carson City",
+      "Las Vegas",
+      "Reno",
+      "Henderson"
+    ],
+    "answer": "Carson City",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Vermont?",
+    "choices": [
+      "Montpelier",
+      "Burlington",
+      "Rutland",
+      "Barre"
+    ],
+    "answer": "Montpelier",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of South Dakota?",
+    "choices": [
+      "Sioux Falls",
+      "Pierre",
+      "Rapid City",
+      "Aberdeen"
+    ],
+    "answer": "Pierre",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Alaska?",
+    "choices": [
+      "Juneau",
+      "Anchorage",
+      "Fairbanks",
+      "Sitka"
+    ],
+    "answer": "Juneau",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Louisiana?",
+    "choices": [
+      "New Orleans",
+      "Shreveport",
+      "Lafayette",
+      "Baton Rouge"
+    ],
+    "answer": "Baton Rouge",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Wisconsin?",
+    "choices": [
+      "Milwaukee",
+      "Green Bay",
+      "Madison",
+      "Kenosha"
+    ],
+    "answer": "Madison",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of Montana?",
+    "choices": [
+      "Billings",
+      "Missoula",
+      "Helena",
+      "Bozeman"
+    ],
+    "answer": "Helena",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of New Mexico?",
+    "choices": [
+      "Santa Fe",
+      "Albuquerque",
+      "Las Cruces",
+      "Roswell"
+    ],
+    "answer": "Santa Fe",
+    "category": "Geography"
+  },
+  {
+    "text": "What is the capital of the Canadian province of British Columbia?",
+    "choices": [
+      "Vancouver",
+      "Victoria",
+      "Kelowna",
+      "Surrey"
+    ],
+    "answer": "Victoria",
+    "category": "Geography"
+  },
+  {
+    "text": "In which U.S. state is the Grand Canyon located?",
+    "choices": [
+      "Utah",
+      "Nevada",
+      "Arizona",
+      "Colorado"
+    ],
+    "answer": "Arizona",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the largest U.S. state by area?",
+    "choices": [
+      "Texas",
+      "California",
+      "Alaska",
+      "Montana"
+    ],
+    "answer": "Alaska",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the smallest U.S. state by area?",
+    "choices": [
+      "Rhode Island",
+      "Delaware",
+      "Connecticut",
+      "New Jersey"
+    ],
+    "answer": "Rhode Island",
+    "category": "Geography"
+  },
+  {
+    "text": "Which U.S. state is nicknamed \"The Sunshine State\"?",
+    "choices": [
+      "California",
+      "Arizona",
+      "Hawaii",
+      "Florida"
+    ],
+    "answer": "Florida",
+    "category": "Geography"
+  },
+  {
+    "text": "Mount Rushmore is located in which U.S. state?",
+    "choices": [
+      "South Dakota",
+      "North Dakota",
+      "Wyoming",
+      "Montana"
+    ],
+    "answer": "South Dakota",
+    "category": "Geography"
+  },
+  {
+    "text": "Which U.S. state is made up entirely of islands?",
+    "choices": [
+      "Hawaii",
+      "Alaska",
+      "Rhode Island",
+      "Florida"
+    ],
+    "answer": "Hawaii",
+    "category": "Geography"
+  },
+  {
+    "text": "The Four Corners Monument marks where Arizona, New Mexico, Utah, and which other state meet?",
+    "choices": [
+      "Nevada",
+      "Wyoming",
+      "Oklahoma",
+      "Colorado"
+    ],
+    "answer": "Colorado",
+    "category": "Geography"
+  },
+  {
+    "text": "Which U.S. state borders exactly one other U.S. state?",
+    "choices": [
+      "Maine",
+      "Vermont",
+      "Rhode Island",
+      "Florida"
+    ],
+    "answer": "Maine",
+    "category": "Geography"
+  },
+  {
+    "text": "Which U.S. state has the only state flag that is not rectangular?",
+    "choices": [
+      "Texas",
+      "Alaska",
+      "Nebraska",
+      "Ohio"
+    ],
+    "answer": "Ohio",
+    "category": "Geography"
+  },
+  {
+    "text": "Which U.S. state is nicknamed \"The Peach State\"?",
+    "choices": [
+      "South Carolina",
+      "Alabama",
+      "Georgia",
+      "North Carolina"
+    ],
+    "answer": "Georgia",
+    "category": "Geography"
+  },
+  {
+    "text": "Most of Yellowstone National Park lies in which U.S. state?",
+    "choices": [
+      "Wyoming",
+      "Montana",
+      "Idaho",
+      "Colorado"
+    ],
+    "answer": "Wyoming",
+    "category": "Geography"
+  },
+  {
+    "text": "Which U.S. state is nicknamed \"The Bluegrass State\"?",
+    "choices": [
+      "Tennessee",
+      "Virginia",
+      "Kentucky",
+      "West Virginia"
+    ],
+    "answer": "Kentucky",
+    "category": "Geography"
+  },
+  {
+    "text": "Lake Tahoe straddles the border between California and which state?",
+    "choices": [
+      "Oregon",
+      "Nevada",
+      "Arizona",
+      "Utah"
+    ],
+    "answer": "Nevada",
+    "category": "Geography"
+  },
+  {
+    "text": "The Great Salt Lake is located in which U.S. state?",
+    "choices": [
+      "Utah",
+      "Nevada",
+      "Idaho",
+      "Wyoming"
+    ],
+    "answer": "Utah",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the only U.S. state whose name has just one syllable?",
+    "choices": [
+      "Utah",
+      "Maine",
+      "Iowa",
+      "Texas"
+    ],
+    "answer": "Maine",
+    "category": "Geography"
+  },
+  {
+    "text": "Which U.S. state is nicknamed \"The Last Frontier\"?",
+    "choices": [
+      "Montana",
+      "Wyoming",
+      "Alaska",
+      "Idaho"
+    ],
+    "answer": "Alaska",
+    "category": "Geography"
+  },
+  {
+    "text": "The Gateway Arch is a landmark in which U.S. city?",
+    "choices": [
+      "Kansas City",
+      "St. Louis",
+      "Chicago",
+      "Omaha"
+    ],
+    "answer": "St. Louis",
+    "category": "Geography"
+  },
+  {
+    "text": "The Space Needle is a landmark in which U.S. city?",
+    "choices": [
+      "Portland",
+      "Seattle",
+      "San Francisco",
+      "Denver"
+    ],
+    "answer": "Seattle",
+    "category": "Geography"
+  },
+  {
+    "text": "The Golden Gate Bridge connects San Francisco to which county?",
+    "choices": [
+      "Marin County",
+      "Alameda County",
+      "Sonoma County",
+      "San Mateo County"
+    ],
+    "answer": "Marin County",
+    "category": "Geography"
+  },
+  {
+    "text": "The Mississippi River begins at which lake in Minnesota?",
+    "choices": [
+      "Lake Superior",
+      "Lake of the Woods",
+      "Lake Itasca",
+      "Mille Lacs Lake"
+    ],
+    "answer": "Lake Itasca",
+    "category": "Geography"
+  },
+  {
+    "text": "Which river forms much of the border between Texas and Mexico?",
+    "choices": [
+      "Rio Grande",
+      "Colorado River",
+      "Pecos River",
+      "Red River"
+    ],
+    "answer": "Rio Grande",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the only Great Lake located entirely within the United States?",
+    "choices": [
+      "Lake Superior",
+      "Lake Michigan",
+      "Lake Huron",
+      "Lake Erie"
+    ],
+    "answer": "Lake Michigan",
+    "category": "Geography"
+  },
+  {
+    "text": "Which of the Great Lakes has the largest surface area?",
+    "choices": [
+      "Lake Superior",
+      "Lake Michigan",
+      "Lake Huron",
+      "Lake Ontario"
+    ],
+    "answer": "Lake Superior",
+    "category": "Geography"
+  },
+  {
+    "text": "Niagara Falls lies on the border between New York State and which Canadian province?",
+    "choices": [
+      "Quebec",
+      "Manitoba",
+      "New Brunswick",
+      "Ontario"
+    ],
+    "answer": "Ontario",
+    "category": "Geography"
+  },
+  {
+    "text": "Mount Whitney, the highest peak in the contiguous U.S., is in which state?",
+    "choices": [
+      "Colorado",
+      "California",
+      "Washington",
+      "Nevada"
+    ],
+    "answer": "California",
+    "category": "Geography"
+  },
+  {
+    "text": "The southern end of the Appalachian Trail is in which U.S. state?",
+    "choices": [
+      "Georgia",
+      "Tennessee",
+      "North Carolina",
+      "Alabama"
+    ],
+    "answer": "Georgia",
+    "category": "Geography"
+  },
+  {
+    "text": "Which U.S. state is known as the \"Land of 10,000 Lakes\"?",
+    "choices": [
+      "Wisconsin",
+      "Michigan",
+      "Minnesota",
+      "Maine"
+    ],
+    "answer": "Minnesota",
+    "category": "Geography"
+  },
+  {
+    "text": "Glacier National Park is located in which U.S. state?",
+    "choices": [
+      "Montana",
+      "Wyoming",
+      "Colorado",
+      "Idaho"
+    ],
+    "answer": "Montana",
+    "category": "Geography"
+  },
+  {
+    "text": "Mount St. Helens is a volcano in which U.S. state?",
+    "choices": [
+      "Oregon",
+      "California",
+      "Washington",
+      "Idaho"
+    ],
+    "answer": "Washington",
+    "category": "Geography"
+  },
+  {
+    "text": "Most of Death Valley National Park lies in which U.S. state?",
+    "choices": [
+      "Nevada",
+      "Arizona",
+      "California",
+      "Utah"
+    ],
+    "answer": "California",
+    "category": "Geography"
+  },
+  {
+    "text": "The Chesapeake Bay is bordered by Maryland and which other state?",
+    "choices": [
+      "New Jersey",
+      "Virginia",
+      "North Carolina",
+      "Pennsylvania"
+    ],
+    "answer": "Virginia",
+    "category": "Geography"
+  },
+  {
+    "text": "Which river carved the Grand Canyon?",
+    "choices": [
+      "Rio Grande",
+      "Snake River",
+      "Colorado River",
+      "Arkansas River"
+    ],
+    "answer": "Colorado River",
+    "category": "Geography"
+  },
+  {
+    "text": "Which river flows past Washington, D.C.?",
+    "choices": [
+      "Hudson River",
+      "Delaware River",
+      "James River",
+      "Potomac River"
+    ],
+    "answer": "Potomac River",
+    "category": "Geography"
+  },
+  {
+    "text": "How many stripes are on the flag of the United States?",
+    "choices": [
+      "10",
+      "12",
+      "13",
+      "15"
+    ],
+    "answer": "13",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the largest Canadian province by area?",
+    "choices": [
+      "Quebec",
+      "Ontario",
+      "British Columbia",
+      "Alberta"
+    ],
+    "answer": "Quebec",
+    "category": "Geography"
+  },
+  {
+    "text": "Which two countries share the longest international border in the world?",
+    "choices": [
+      "Russia and Kazakhstan",
+      "Chile and Argentina",
+      "China and Mongolia",
+      "Canada and the United States"
+    ],
+    "answer": "Canada and the United States",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the largest ocean on Earth?",
+    "choices": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean"
+    ],
+    "answer": "Pacific Ocean",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the smallest of the world's oceans?",
+    "choices": [
+      "Indian Ocean",
+      "Southern Ocean",
+      "Arctic Ocean",
+      "Atlantic Ocean"
+    ],
+    "answer": "Arctic Ocean",
+    "category": "Geography"
+  },
+  {
+    "text": "Which ocean lies between Africa and Australia?",
+    "choices": [
+      "Atlantic Ocean",
+      "Pacific Ocean",
+      "Southern Ocean",
+      "Indian Ocean"
+    ],
+    "answer": "Indian Ocean",
+    "category": "Geography"
+  },
+  {
+    "text": "The Strait of Gibraltar connects the Atlantic Ocean to which sea?",
+    "choices": [
+      "Mediterranean Sea",
+      "Red Sea",
+      "North Sea",
+      "Black Sea"
+    ],
+    "answer": "Mediterranean Sea",
+    "category": "Geography"
+  },
+  {
+    "text": "The Panama Canal connects the Atlantic Ocean with which ocean?",
+    "choices": [
+      "Indian Ocean",
+      "Arctic Ocean",
+      "Southern Ocean",
+      "Pacific Ocean"
+    ],
+    "answer": "Pacific Ocean",
+    "category": "Geography"
+  },
+  {
+    "text": "The Suez Canal connects the Mediterranean Sea with which body of water?",
+    "choices": [
+      "Black Sea",
+      "Caspian Sea",
+      "Red Sea",
+      "Persian Gulf"
+    ],
+    "answer": "Red Sea",
+    "category": "Geography"
+  },
+  {
+    "text": "Which city straddles the Bosporus Strait?",
+    "choices": [
+      "Athens",
+      "Istanbul",
+      "Ankara",
+      "Sofia"
+    ],
+    "answer": "Istanbul",
+    "category": "Geography"
+  },
+  {
+    "text": "Which strait separates Asia from North America?",
+    "choices": [
+      "Strait of Magellan",
+      "Bering Strait",
+      "Bass Strait",
+      "Strait of Hormuz"
+    ],
+    "answer": "Bering Strait",
+    "category": "Geography"
+  },
+  {
+    "text": "Which strait separates mainland Australia from Tasmania?",
+    "choices": [
+      "Torres Strait",
+      "Cook Strait",
+      "Strait of Malacca",
+      "Bass Strait"
+    ],
+    "answer": "Bass Strait",
+    "category": "Geography"
+  },
+  {
+    "text": "The English Channel separates England from which country?",
+    "choices": [
+      "France",
+      "Belgium",
+      "Netherlands",
+      "Ireland"
+    ],
+    "answer": "France",
+    "category": "Geography"
+  },
+  {
+    "text": "Venice sits on the shore of which sea?",
+    "choices": [
+      "Adriatic Sea",
+      "Tyrrhenian Sea",
+      "Ionian Sea",
+      "Ligurian Sea"
+    ],
+    "answer": "Adriatic Sea",
+    "category": "Geography"
+  },
+  {
+    "text": "The deepest known point in Earth's oceans is in which trench?",
+    "choices": [
+      "Mariana Trench",
+      "Puerto Rico Trench",
+      "Java Trench",
+      "Tonga Trench"
+    ],
+    "answer": "Mariana Trench",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the longest river in Europe?",
+    "choices": [
+      "Volga",
+      "Danube",
+      "Rhine",
+      "Dnieper"
+    ],
+    "answer": "Volga",
+    "category": "Geography"
+  },
+  {
+    "text": "Which river flows through Paris?",
+    "choices": [
+      "Loire",
+      "Seine",
+      "Rhône",
+      "Garonne"
+    ],
+    "answer": "Seine",
+    "category": "Geography"
+  },
+  {
+    "text": "Which river flows through London?",
+    "choices": [
+      "Severn",
+      "Mersey",
+      "Avon",
+      "Thames"
+    ],
+    "answer": "Thames",
+    "category": "Geography"
+  },
+  {
+    "text": "Which river flows through Baghdad?",
+    "choices": [
+      "Euphrates",
+      "Jordan",
+      "Tigris",
+      "Nile"
+    ],
+    "answer": "Tigris",
+    "category": "Geography"
+  },
+  {
+    "text": "Which river carries the largest volume of water in the world?",
+    "choices": [
+      "Nile",
+      "Mississippi",
+      "Congo",
+      "Amazon"
+    ],
+    "answer": "Amazon",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the longest river in Asia?",
+    "choices": [
+      "Yellow River",
+      "Mekong",
+      "Yangtze",
+      "Ganges"
+    ],
+    "answer": "Yangtze",
+    "category": "Geography"
+  },
+  {
+    "text": "Which river flows through Rome?",
+    "choices": [
+      "Arno",
+      "Tiber",
+      "Po",
+      "Adige"
+    ],
+    "answer": "Tiber",
+    "category": "Geography"
+  },
+  {
+    "text": "Vienna, Budapest, and Belgrade all lie on which river?",
+    "choices": [
+      "Rhine",
+      "Elbe",
+      "Vistula",
+      "Danube"
+    ],
+    "answer": "Danube",
+    "category": "Geography"
+  },
+  {
+    "text": "Victoria Falls lies on which river?",
+    "choices": [
+      "Congo",
+      "Limpopo",
+      "Zambezi",
+      "Niger"
+    ],
+    "answer": "Zambezi",
+    "category": "Geography"
+  },
+  {
+    "text": "Iguazu Falls lies on the border between Argentina and which country?",
+    "choices": [
+      "Paraguay",
+      "Brazil",
+      "Uruguay",
+      "Chile"
+    ],
+    "answer": "Brazil",
+    "category": "Geography"
+  },
+  {
+    "text": "Angel Falls, the world's tallest uninterrupted waterfall, is in which country?",
+    "choices": [
+      "Brazil",
+      "Colombia",
+      "Guyana",
+      "Venezuela"
+    ],
+    "answer": "Venezuela",
+    "category": "Geography"
+  },
+  {
+    "text": "The Rhine River empties into which sea?",
+    "choices": [
+      "Baltic Sea",
+      "Black Sea",
+      "North Sea",
+      "Mediterranean Sea"
+    ],
+    "answer": "North Sea",
+    "category": "Geography"
+  },
+  {
+    "text": "The Ganges River flows into which body of water?",
+    "choices": [
+      "Arabian Sea",
+      "Bay of Bengal",
+      "Gulf of Thailand",
+      "Persian Gulf"
+    ],
+    "answer": "Bay of Bengal",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the deepest lake in the world?",
+    "choices": [
+      "Lake Baikal",
+      "Lake Tanganyika",
+      "Lake Superior",
+      "Lake Victoria"
+    ],
+    "answer": "Lake Baikal",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the largest lake in Africa by area?",
+    "choices": [
+      "Lake Victoria",
+      "Lake Tanganyika",
+      "Lake Malawi",
+      "Lake Chad"
+    ],
+    "answer": "Lake Victoria",
+    "category": "Geography"
+  },
+  {
+    "text": "Lake Titicaca lies on the border between Peru and which country?",
+    "choices": [
+      "Chile",
+      "Ecuador",
+      "Bolivia",
+      "Argentina"
+    ],
+    "answer": "Bolivia",
+    "category": "Geography"
+  },
+  {
+    "text": "Lake Geneva is shared by Switzerland and which country?",
+    "choices": [
+      "Italy",
+      "Germany",
+      "France",
+      "Austria"
+    ],
+    "answer": "France",
+    "category": "Geography"
+  },
+  {
+    "text": "Mount Everest is part of which mountain range?",
+    "choices": [
+      "Andes",
+      "Alps",
+      "Himalayas",
+      "Rocky Mountains"
+    ],
+    "answer": "Himalayas",
+    "category": "Geography"
+  },
+  {
+    "text": "Mount Kilimanjaro is located in which country?",
+    "choices": [
+      "Kenya",
+      "Uganda",
+      "Tanzania",
+      "Ethiopia"
+    ],
+    "answer": "Tanzania",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the highest mountain in South America?",
+    "choices": [
+      "Chimborazo",
+      "Huascarán",
+      "Aconcagua",
+      "Cotopaxi"
+    ],
+    "answer": "Aconcagua",
+    "category": "Geography"
+  },
+  {
+    "text": "The Matterhorn lies on the border between Switzerland and which country?",
+    "choices": [
+      "France",
+      "Austria",
+      "Germany",
+      "Italy"
+    ],
+    "answer": "Italy",
+    "category": "Geography"
+  },
+  {
+    "text": "The Andes mountain range runs along the western side of which continent?",
+    "choices": [
+      "North America",
+      "Africa",
+      "South America",
+      "Asia"
+    ],
+    "answer": "South America",
+    "category": "Geography"
+  },
+  {
+    "text": "Which mountain range is traditionally considered a boundary between Europe and Asia?",
+    "choices": [
+      "Alps",
+      "Ural Mountains",
+      "Carpathian Mountains",
+      "Pyrenees"
+    ],
+    "answer": "Ural Mountains",
+    "category": "Geography"
+  },
+  {
+    "text": "The Pyrenees mountains form much of the border between France and which country?",
+    "choices": [
+      "Italy",
+      "Spain",
+      "Portugal",
+      "Switzerland"
+    ],
+    "answer": "Spain",
+    "category": "Geography"
+  },
+  {
+    "text": "Mount Fuji is located on which Japanese island?",
+    "choices": [
+      "Hokkaido",
+      "Kyushu",
+      "Honshu",
+      "Shikoku"
+    ],
+    "answer": "Honshu",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the largest hot desert in the world?",
+    "choices": [
+      "Arabian Desert",
+      "Sahara",
+      "Gobi Desert",
+      "Kalahari Desert"
+    ],
+    "answer": "Sahara",
+    "category": "Geography"
+  },
+  {
+    "text": "The Gobi Desert spans Mongolia and which other country?",
+    "choices": [
+      "Kazakhstan",
+      "Russia",
+      "China",
+      "India"
+    ],
+    "answer": "China",
+    "category": "Geography"
+  },
+  {
+    "text": "The Atacama Desert lies mostly in which country?",
+    "choices": [
+      "Chile",
+      "Peru",
+      "Argentina",
+      "Bolivia"
+    ],
+    "answer": "Chile",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the largest country in the world by area?",
+    "choices": [
+      "Canada",
+      "China",
+      "United States",
+      "Russia"
+    ],
+    "answer": "Russia",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the smallest country in the world by area?",
+    "choices": [
+      "Vatican City",
+      "Monaco",
+      "San Marino",
+      "Liechtenstein"
+    ],
+    "answer": "Vatican City",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the largest country in South America by area?",
+    "choices": [
+      "Argentina",
+      "Peru",
+      "Colombia",
+      "Brazil"
+    ],
+    "answer": "Brazil",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the largest country in Africa by area?",
+    "choices": [
+      "Democratic Republic of the Congo",
+      "Algeria",
+      "Libya",
+      "Nigeria"
+    ],
+    "answer": "Algeria",
+    "category": "Geography"
+  },
+  {
+    "text": "Which country is also an entire continent?",
+    "choices": [
+      "Australia",
+      "Greenland",
+      "Madagascar",
+      "New Zealand"
+    ],
+    "answer": "Australia",
+    "category": "Geography"
+  },
+  {
+    "text": "Which of these South American countries is landlocked?",
+    "choices": [
+      "Paraguay",
+      "Peru",
+      "Ecuador",
+      "Uruguay"
+    ],
+    "answer": "Paraguay",
+    "category": "Geography"
+  },
+  {
+    "text": "Which European country is doubly landlocked, surrounded only by landlocked countries?",
+    "choices": [
+      "Andorra",
+      "Luxembourg",
+      "San Marino",
+      "Liechtenstein"
+    ],
+    "answer": "Liechtenstein",
+    "category": "Geography"
+  },
+  {
+    "text": "The country of Lesotho is completely surrounded by which country?",
+    "choices": [
+      "South Africa",
+      "Botswana",
+      "Namibia",
+      "Zimbabwe"
+    ],
+    "answer": "South Africa",
+    "category": "Geography"
+  },
+  {
+    "text": "San Marino is completely surrounded by which country?",
+    "choices": [
+      "France",
+      "Switzerland",
+      "Austria",
+      "Italy"
+    ],
+    "answer": "Italy",
+    "category": "Geography"
+  },
+  {
+    "text": "Portugal shares a land border with only which country?",
+    "choices": [
+      "Spain",
+      "France",
+      "Morocco",
+      "Italy"
+    ],
+    "answer": "Spain",
+    "category": "Geography"
+  },
+  {
+    "text": "Which country lies between Nicaragua and Panama?",
+    "choices": [
+      "Costa Rica",
+      "Honduras",
+      "El Salvador",
+      "Guatemala"
+    ],
+    "answer": "Costa Rica",
+    "category": "Geography"
+  },
+  {
+    "text": "Haiti shares the island of Hispaniola with which country?",
+    "choices": [
+      "Cuba",
+      "Jamaica",
+      "Bahamas",
+      "Dominican Republic"
+    ],
+    "answer": "Dominican Republic",
+    "category": "Geography"
+  },
+  {
+    "text": "Brunei is located on which island?",
+    "choices": [
+      "Sumatra",
+      "Java",
+      "Mindanao",
+      "Borneo"
+    ],
+    "answer": "Borneo",
+    "category": "Geography"
+  },
+  {
+    "text": "Which continent has the most countries?",
+    "choices": [
+      "Asia",
+      "Europe",
+      "South America",
+      "Africa"
+    ],
+    "answer": "Africa",
+    "category": "Geography"
+  },
+  {
+    "text": "Which continent is the driest on Earth?",
+    "choices": [
+      "Australia",
+      "Antarctica",
+      "Africa",
+      "Asia"
+    ],
+    "answer": "Antarctica",
+    "category": "Geography"
+  },
+  {
+    "text": "The equator passes through which of these countries?",
+    "choices": [
+      "Kenya",
+      "Nigeria",
+      "Egypt",
+      "South Africa"
+    ],
+    "answer": "Kenya",
+    "category": "Geography"
+  },
+  {
+    "text": "The Prime Meridian passes through Greenwich, which is part of which city?",
+    "choices": [
+      "Paris",
+      "Madrid",
+      "Lisbon",
+      "London"
+    ],
+    "answer": "London",
+    "category": "Geography"
+  },
+  {
+    "text": "Geirangerfjord is located in which country?",
+    "choices": [
+      "Norway",
+      "Sweden",
+      "Iceland",
+      "Finland"
+    ],
+    "answer": "Norway",
+    "category": "Geography"
+  },
+  {
+    "text": "Which is the largest island in the world, not counting Australia?",
+    "choices": [
+      "New Guinea",
+      "Borneo",
+      "Greenland",
+      "Madagascar"
+    ],
+    "answer": "Greenland",
+    "category": "Geography"
+  },
+  {
+    "text": "The Canary Islands belong to which country?",
+    "choices": [
+      "Portugal",
+      "Morocco",
+      "Spain",
+      "France"
+    ],
+    "answer": "Spain",
+    "category": "Geography"
+  },
+  {
+    "text": "The Azores belong to which country?",
+    "choices": [
+      "Spain",
+      "Portugal",
+      "France",
+      "United Kingdom"
+    ],
+    "answer": "Portugal",
+    "category": "Geography"
+  },
+  {
+    "text": "The island of Corsica belongs to which country?",
+    "choices": [
+      "France",
+      "Italy",
+      "Spain",
+      "Greece"
+    ],
+    "answer": "France",
+    "category": "Geography"
+  },
+  {
+    "text": "Easter Island, famous for its moai statues, belongs to which country?",
+    "choices": [
+      "Peru",
+      "Ecuador",
+      "New Zealand",
+      "Chile"
+    ],
+    "answer": "Chile",
+    "category": "Geography"
+  },
+  {
+    "text": "The Galápagos Islands belong to which country?",
+    "choices": [
+      "Ecuador",
+      "Peru",
+      "Colombia",
+      "Chile"
+    ],
+    "answer": "Ecuador",
+    "category": "Geography"
+  },
+  {
+    "text": "The island of Bali is part of which country?",
+    "choices": [
+      "Indonesia",
+      "Philippines",
+      "Malaysia",
+      "Thailand"
+    ],
+    "answer": "Indonesia",
+    "category": "Geography"
+  },
+  {
+    "text": "The Great Barrier Reef lies off the coast of which Australian state?",
+    "choices": [
+      "New South Wales",
+      "Western Australia",
+      "Queensland",
+      "Victoria"
+    ],
+    "answer": "Queensland",
+    "category": "Geography"
+  },
+  {
+    "text": "Uluru (Ayers Rock) is located in which part of Australia?",
+    "choices": [
+      "Western Australia",
+      "South Australia",
+      "Northern Territory",
+      "Queensland"
+    ],
+    "answer": "Northern Territory",
+    "category": "Geography"
+  },
+  {
+    "text": "Machu Picchu is located in which country?",
+    "choices": [
+      "Bolivia",
+      "Ecuador",
+      "Colombia",
+      "Peru"
+    ],
+    "answer": "Peru",
+    "category": "Geography"
+  },
+  {
+    "text": "The ancient city of Petra is located in which country?",
+    "choices": [
+      "Egypt",
+      "Oman",
+      "Morocco",
+      "Jordan"
+    ],
+    "answer": "Jordan",
+    "category": "Geography"
+  },
+  {
+    "text": "Angkor Wat is located in which country?",
+    "choices": [
+      "Thailand",
+      "Laos",
+      "Myanmar",
+      "Cambodia"
+    ],
+    "answer": "Cambodia",
+    "category": "Geography"
+  },
+  {
+    "text": "The Taj Mahal is located in which Indian city?",
+    "choices": [
+      "Delhi",
+      "Agra",
+      "Jaipur",
+      "Mumbai"
+    ],
+    "answer": "Agra",
+    "category": "Geography"
+  },
+  {
+    "text": "The ancient Maya city of Chichén Itzá is in which country?",
+    "choices": [
+      "Guatemala",
+      "Mexico",
+      "Belize",
+      "Honduras"
+    ],
+    "answer": "Mexico",
+    "category": "Geography"
+  },
+  {
+    "text": "Stonehenge is located in which English county?",
+    "choices": [
+      "Somerset",
+      "Wiltshire",
+      "Devon",
+      "Kent"
+    ],
+    "answer": "Wiltshire",
+    "category": "Geography"
+  },
+  {
+    "text": "The Acropolis overlooks which city?",
+    "choices": [
+      "Rome",
+      "Athens",
+      "Istanbul",
+      "Naples"
+    ],
+    "answer": "Athens",
+    "category": "Geography"
+  },
+  {
+    "text": "Neuschwanstein Castle is located in which country?",
+    "choices": [
+      "Austria",
+      "Switzerland",
+      "Belgium",
+      "Germany"
+    ],
+    "answer": "Germany",
+    "category": "Geography"
+  },
+  {
+    "text": "The Sagrada Família is a famous landmark in which city?",
+    "choices": [
+      "Madrid",
+      "Barcelona",
+      "Seville",
+      "Valencia"
+    ],
+    "answer": "Barcelona",
+    "category": "Geography"
+  },
+  {
+    "text": "Which country's flag features a red maple leaf?",
+    "choices": [
+      "Switzerland",
+      "Austria",
+      "Denmark",
+      "Canada"
+    ],
+    "answer": "Canada",
+    "category": "Geography"
+  },
+  {
+    "text": "Which country's flag features a green cedar tree?",
+    "choices": [
+      "Cyprus",
+      "Jordan",
+      "Tunisia",
+      "Lebanon"
+    ],
+    "answer": "Lebanon",
+    "category": "Geography"
+  },
+  {
+    "text": "The flag of Japan shows a red circle on what color background?",
+    "choices": [
+      "Blue",
+      "White",
+      "Yellow",
+      "Green"
+    ],
+    "answer": "White",
+    "category": "Geography"
+  },
+  {
+    "text": "Which country has a national flag that is not rectangular?",
+    "choices": [
+      "Nepal",
+      "Bhutan",
+      "India",
+      "Bangladesh"
+    ],
+    "answer": "Nepal",
+    "category": "Geography"
+  },
+  {
+    "text": "Which country's national flag features a white dragon?",
+    "choices": [
+      "Bhutan",
+      "China",
+      "Vietnam",
+      "Mongolia"
+    ],
+    "answer": "Bhutan",
+    "category": "Geography"
+  },
+  {
+    "text": "Which country's flag is a red square with a white cross in the center?",
+    "choices": [
+      "Denmark",
+      "Switzerland",
+      "England",
+      "Georgia"
+    ],
+    "answer": "Switzerland",
+    "category": "Geography"
+  },
+  {
+    "text": "Which country's flag shows an eagle perched on a cactus eating a snake?",
+    "choices": [
+      "Peru",
+      "Guatemala",
+      "Mexico",
+      "Ecuador"
+    ],
+    "answer": "Mexico",
+    "category": "Geography"
+  },
+  {
+    "text": "Which country's flag bears the motto \"Ordem e Progresso\"?",
+    "choices": [
+      "Portugal",
+      "Argentina",
+      "Brazil",
+      "Angola"
+    ],
+    "answer": "Brazil",
+    "category": "Geography"
+  },
+  {
+    "text": "What symbol is at the center of the flag of India?",
+    "choices": [
+      "A gold star",
+      "A navy blue wheel",
+      "A white lotus",
+      "A red sun"
+    ],
+    "answer": "A navy blue wheel",
+    "category": "Geography"
+  }
+]

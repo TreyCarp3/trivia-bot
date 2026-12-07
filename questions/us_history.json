@@ -1,0 +1,1729 @@
+[
+ {
+  "text": "In what year was the Declaration of Independence adopted?",
+  "choices": [
+   "1781",
+   "1776",
+   "1774",
+   "1787"
+  ],
+  "answer": "1776",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who was the primary author of the Declaration of Independence?",
+  "choices": [
+   "John Adams",
+   "James Madison",
+   "Benjamin Franklin",
+   "Thomas Jefferson"
+  ],
+  "answer": "Thomas Jefferson",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which Founding Father is often called the \"Father of the Constitution\"?",
+  "choices": [
+   "John Jay",
+   "Thomas Jefferson",
+   "Alexander Hamilton",
+   "James Madison"
+  ],
+  "answer": "James Madison",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In which city was the U.S. Constitution drafted in 1787?",
+  "choices": [
+   "New York City",
+   "Baltimore",
+   "Boston",
+   "Philadelphia"
+  ],
+  "answer": "Philadelphia",
+  "category": "U.S. History"
+ },
+ {
+  "text": "What are the first ten amendments to the U.S. Constitution called?",
+  "choices": [
+   "The Great Compromise",
+   "The Bill of Rights",
+   "The Articles of Confederation",
+   "The Federalist Papers"
+  ],
+  "answer": "The Bill of Rights",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which state was the first to ratify the U.S. Constitution?",
+  "choices": [
+   "Virginia",
+   "New Jersey",
+   "Delaware",
+   "Pennsylvania"
+  ],
+  "answer": "Delaware",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which of the original 13 states was the last to ratify the Constitution, in 1790?",
+  "choices": [
+   "Rhode Island",
+   "North Carolina",
+   "New Hampshire",
+   "Georgia"
+  ],
+  "answer": "Rhode Island",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who wrote the influential 1776 pamphlet \"Common Sense\"?",
+  "choices": [
+   "Thomas Paine",
+   "Samuel Adams",
+   "John Hancock",
+   "Patrick Henry"
+  ],
+  "answer": "Thomas Paine",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Whose large signature on the Declaration of Independence became a slang term for a signature?",
+  "choices": [
+   "John Hancock",
+   "Samuel Adams",
+   "Roger Sherman",
+   "Benjamin Franklin"
+  ],
+  "answer": "John Hancock",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In what year did the Boston Tea Party take place?",
+  "choices": [
+   "1776",
+   "1770",
+   "1773",
+   "1765"
+  ],
+  "answer": "1773",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who made the famous midnight ride in April 1775 to warn that British troops were coming?",
+  "choices": [
+   "Paul Revere",
+   "Benedict Arnold",
+   "Ethan Allen",
+   "Nathan Hale"
+  ],
+  "answer": "Paul Revere",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which 1777 American victory convinced France to formally ally with the United States?",
+  "choices": [
+   "Battle of Trenton",
+   "Battle of Yorktown",
+   "Battle of Saratoga",
+   "Battle of Bunker Hill"
+  ],
+  "answer": "Battle of Saratoga",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which British general surrendered to Washington at Yorktown in 1781?",
+  "choices": [
+   "Charles Cornwallis",
+   "Thomas Gage",
+   "William Howe",
+   "John Burgoyne"
+  ],
+  "answer": "Charles Cornwallis",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which treaty formally ended the American Revolutionary War in 1783?",
+  "choices": [
+   "Treaty of Paris",
+   "Treaty of Utrecht",
+   "Treaty of Versailles",
+   "Treaty of Ghent"
+  ],
+  "answer": "Treaty of Paris",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Where did George Washington's Continental Army spend the harsh winter of 1777-78?",
+  "choices": [
+   "Yorktown",
+   "Lexington",
+   "Saratoga",
+   "Valley Forge"
+  ],
+  "answer": "Valley Forge",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which river did George Washington famously cross on Christmas night in 1776?",
+  "choices": [
+   "Susquehanna River",
+   "Delaware River",
+   "Potomac River",
+   "Hudson River"
+  ],
+  "answer": "Delaware River",
+  "category": "U.S. History"
+ },
+ {
+  "text": "What pen name did the authors of the Federalist Papers use?",
+  "choices": [
+   "Brutus",
+   "Cato",
+   "Poor Richard",
+   "Publius"
+  ],
+  "answer": "Publius",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who served as the first U.S. Secretary of the Treasury?",
+  "choices": [
+   "Robert Morris",
+   "Albert Gallatin",
+   "John Jay",
+   "Alexander Hamilton"
+  ],
+  "answer": "Alexander Hamilton",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who was the first Chief Justice of the U.S. Supreme Court?",
+  "choices": [
+   "John Jay",
+   "John Marshall",
+   "Oliver Ellsworth",
+   "Roger Taney"
+  ],
+  "answer": "John Jay",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which patriot declared \"Give me liberty, or give me death!\" in a 1775 speech?",
+  "choices": [
+   "Patrick Henry",
+   "John Adams",
+   "Samuel Adams",
+   "Thomas Paine"
+  ],
+  "answer": "Patrick Henry",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which founding document begins with the words \"We the People\"?",
+  "choices": [
+   "The Declaration of Independence",
+   "The Articles of Confederation",
+   "The Emancipation Proclamation",
+   "The U.S. Constitution"
+  ],
+  "answer": "The U.S. Constitution",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which 1786-87 uprising in Massachusetts exposed weaknesses in the Articles of Confederation?",
+  "choices": [
+   "Shays' Rebellion",
+   "Bacon's Rebellion",
+   "Stono Rebellion",
+   "Whiskey Rebellion"
+  ],
+  "answer": "Shays' Rebellion",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In which city was George Washington first inaugurated as president in 1789?",
+  "choices": [
+   "Boston",
+   "Philadelphia",
+   "New York City",
+   "Washington, D.C."
+  ],
+  "answer": "New York City",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who drew up the original 1791 plan for the city of Washington, D.C.?",
+  "choices": [
+   "Charles Bulfinch",
+   "Pierre L'Enfant",
+   "Frederick Law Olmsted",
+   "Benjamin Latrobe"
+  ],
+  "answer": "Pierre L'Enfant",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which amendment to the Constitution protects freedom of speech?",
+  "choices": [
+   "Fourth Amendment",
+   "Fifth Amendment",
+   "First Amendment",
+   "Second Amendment"
+  ],
+  "answer": "First Amendment",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which constitutional amendment abolished slavery in the United States?",
+  "choices": [
+   "14th Amendment",
+   "15th Amendment",
+   "13th Amendment",
+   "12th Amendment"
+  ],
+  "answer": "13th Amendment",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which constitutional amendment, ratified in 1920, guaranteed women the right to vote?",
+  "choices": [
+   "17th Amendment",
+   "18th Amendment",
+   "19th Amendment",
+   "21st Amendment"
+  ],
+  "answer": "19th Amendment",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which amendment limits a president to being elected no more than twice?",
+  "choices": [
+   "25th Amendment",
+   "27th Amendment",
+   "20th Amendment",
+   "22nd Amendment"
+  ],
+  "answer": "22nd Amendment",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which amendment, ratified in 1971, lowered the voting age to 18?",
+  "choices": [
+   "19th Amendment",
+   "24th Amendment",
+   "26th Amendment",
+   "23rd Amendment"
+  ],
+  "answer": "26th Amendment",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who was appointed commander of the Continental Army in 1775?",
+  "choices": [
+   "George Washington",
+   "Benedict Arnold",
+   "Horatio Gates",
+   "Nathanael Greene"
+  ],
+  "answer": "George Washington",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which French aristocrat became a major general in the Continental Army as a teenager?",
+  "choices": [
+   "Marquis de Lafayette",
+   "Baron von Steuben",
+   "Comte de Rochambeau",
+   "Casimir Pulaski"
+  ],
+  "answer": "Marquis de Lafayette",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Benjamin Franklin's famous kite experiment showed that lightning is a form of what?",
+  "choices": [
+   "Heat radiation",
+   "Magnetism",
+   "Static air pressure",
+   "Electricity"
+  ],
+  "answer": "Electricity",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which 1803 Supreme Court case established the principle of judicial review?",
+  "choices": [
+   "Marbury v. Madison",
+   "Dred Scott v. Sandford",
+   "Gibbons v. Ogden",
+   "McCulloch v. Maryland"
+  ],
+  "answer": "Marbury v. Madison",
+  "category": "U.S. History"
+ },
+ {
+  "text": "What was the first permanent English settlement in North America, founded in 1607?",
+  "choices": [
+   "Jamestown",
+   "Roanoke",
+   "St. Augustine",
+   "Plymouth"
+  ],
+  "answer": "Jamestown",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In what year did the Pilgrims arrive aboard the Mayflower?",
+  "choices": [
+   "1588",
+   "1650",
+   "1607",
+   "1620"
+  ],
+  "answer": "1620",
+  "category": "U.S. History"
+ },
+ {
+  "text": "What was New York City called when it was a Dutch colony?",
+  "choices": [
+   "New Amsterdam",
+   "Fort Orange",
+   "New Holland",
+   "New Netherland City"
+  ],
+  "answer": "New Amsterdam",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The so-called \"Lost Colony\" of the 1580s was located on which island?",
+  "choices": [
+   "Jamestown Island",
+   "Roanoke Island",
+   "Manhattan Island",
+   "Nantucket"
+  ],
+  "answer": "Roanoke Island",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The Mason-Dixon Line was first surveyed to settle a border dispute between which two colonies?",
+  "choices": [
+   "New York and New Jersey",
+   "Delaware and Virginia",
+   "Virginia and North Carolina",
+   "Pennsylvania and Maryland"
+  ],
+  "answer": "Pennsylvania and Maryland",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Plymouth Rock, linked to the Pilgrims' 1620 landing, is in which state?",
+  "choices": [
+   "Virginia",
+   "Rhode Island",
+   "Massachusetts",
+   "Connecticut"
+  ],
+  "answer": "Massachusetts",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who was the only president elected to more than two terms?",
+  "choices": [
+   "Woodrow Wilson",
+   "Theodore Roosevelt",
+   "Ulysses S. Grant",
+   "Franklin D. Roosevelt"
+  ],
+  "answer": "Franklin D. Roosevelt",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who was president during the War of 1812?",
+  "choices": [
+   "James Monroe",
+   "Thomas Jefferson",
+   "James Madison",
+   "John Adams"
+  ],
+  "answer": "James Madison",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which president made the Louisiana Purchase?",
+  "choices": [
+   "John Adams",
+   "Thomas Jefferson",
+   "James Madison",
+   "George Washington"
+  ],
+  "answer": "Thomas Jefferson",
+  "category": "U.S. History"
+ },
+ {
+  "text": "From which country did the U.S. buy the Louisiana Territory?",
+  "choices": [
+   "Mexico",
+   "Spain",
+   "France",
+   "Great Britain"
+  ],
+  "answer": "France",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which Secretary of State was the main author of the Monroe Doctrine?",
+  "choices": [
+   "John Quincy Adams",
+   "Daniel Webster",
+   "Henry Clay",
+   "James Madison"
+  ],
+  "answer": "John Quincy Adams",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which president's set of 1930s programs was known as the New Deal?",
+  "choices": [
+   "Franklin D. Roosevelt",
+   "Harry S. Truman",
+   "Herbert Hoover",
+   "Woodrow Wilson"
+  ],
+  "answer": "Franklin D. Roosevelt",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Lincoln's Gettysburg Address begins with which words?",
+  "choices": [
+   "Four score and seven years ago",
+   "With malice toward none",
+   "We hold these truths to be self-evident",
+   "When in the course of human events"
+  ],
+  "answer": "Four score and seven years ago",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In what year did the Emancipation Proclamation take effect?",
+  "choices": [
+   "1860",
+   "1865",
+   "1861",
+   "1863"
+  ],
+  "answer": "1863",
+  "category": "U.S. History"
+ },
+ {
+  "text": "From which country did the United States purchase Alaska in 1867?",
+  "choices": [
+   "Russia",
+   "Great Britain",
+   "Canada",
+   "Spain"
+  ],
+  "answer": "Russia",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which president resigned from office in 1974?",
+  "choices": [
+   "Richard Nixon",
+   "Lyndon B. Johnson",
+   "Andrew Johnson",
+   "Gerald Ford"
+  ],
+  "answer": "Richard Nixon",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who became president after Richard Nixon resigned?",
+  "choices": [
+   "Spiro Agnew",
+   "Gerald Ford",
+   "Jimmy Carter",
+   "Nelson Rockefeller"
+  ],
+  "answer": "Gerald Ford",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who was the first president to live in the White House?",
+  "choices": [
+   "George Washington",
+   "Thomas Jefferson",
+   "James Madison",
+   "John Adams"
+  ],
+  "answer": "John Adams",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who is the only person to have served as both president and Chief Justice?",
+  "choices": [
+   "Earl Warren",
+   "William Howard Taft",
+   "John Marshall",
+   "Charles Evans Hughes"
+  ],
+  "answer": "William Howard Taft",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which president was nicknamed \"Old Hickory\"?",
+  "choices": [
+   "Zachary Taylor",
+   "William Henry Harrison",
+   "James K. Polk",
+   "Andrew Jackson"
+  ],
+  "answer": "Andrew Jackson",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who was the first U.S. president to be impeached by the House?",
+  "choices": [
+   "John Tyler",
+   "Ulysses S. Grant",
+   "Richard Nixon",
+   "Andrew Johnson"
+  ],
+  "answer": "Andrew Johnson",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which president described his foreign policy as \"speak softly and carry a big stick\"?",
+  "choices": [
+   "Woodrow Wilson",
+   "William Howard Taft",
+   "Theodore Roosevelt",
+   "William McKinley"
+  ],
+  "answer": "Theodore Roosevelt",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who was the first president born after the Declaration of Independence was signed?",
+  "choices": [
+   "John Quincy Adams",
+   "Martin Van Buren",
+   "John Tyler",
+   "Andrew Jackson"
+  ],
+  "answer": "Martin Van Buren",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which president died just one month after his 1841 inauguration?",
+  "choices": [
+   "Zachary Taylor",
+   "John Tyler",
+   "James K. Polk",
+   "William Henry Harrison"
+  ],
+  "answer": "William Henry Harrison",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who was president when the stock market crashed in October 1929?",
+  "choices": [
+   "Warren G. Harding",
+   "Calvin Coolidge",
+   "Franklin D. Roosevelt",
+   "Herbert Hoover"
+  ],
+  "answer": "Herbert Hoover",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who became president when Franklin D. Roosevelt died in April 1945?",
+  "choices": [
+   "Dwight D. Eisenhower",
+   "Harry S. Truman",
+   "Henry Wallace",
+   "Alben Barkley"
+  ],
+  "answer": "Harry S. Truman",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which World War II general became the 34th president of the United States?",
+  "choices": [
+   "Douglas MacArthur",
+   "Dwight D. Eisenhower",
+   "Omar Bradley",
+   "George S. Patton"
+  ],
+  "answer": "Dwight D. Eisenhower",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which president signed the Civil Rights Act of 1964 into law?",
+  "choices": [
+   "John F. Kennedy",
+   "Dwight D. Eisenhower",
+   "Richard Nixon",
+   "Lyndon B. Johnson"
+  ],
+  "answer": "Lyndon B. Johnson",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which of these presidents is carved into Mount Rushmore?",
+  "choices": [
+   "Andrew Jackson",
+   "Theodore Roosevelt",
+   "John Adams",
+   "Franklin D. Roosevelt"
+  ],
+  "answer": "Theodore Roosevelt",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which sculptor led the carving of Mount Rushmore?",
+  "choices": [
+   "Daniel Chester French",
+   "Augustus Saint-Gaudens",
+   "Gutzon Borglum",
+   "Alexander Calder"
+  ],
+  "answer": "Gutzon Borglum",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which president set the goal of landing a man on the Moon before the end of the 1960s?",
+  "choices": [
+   "John F. Kennedy",
+   "Richard Nixon",
+   "Dwight D. Eisenhower",
+   "Lyndon B. Johnson"
+  ],
+  "answer": "John F. Kennedy",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which two candidates faced off in the first televised presidential debates in 1960?",
+  "choices": [
+   "Lyndon Johnson and Barry Goldwater",
+   "Dwight Eisenhower and Adlai Stevenson",
+   "Richard Nixon and Hubert Humphrey",
+   "John F. Kennedy and Richard Nixon"
+  ],
+  "answer": "John F. Kennedy and Richard Nixon",
+  "category": "U.S. History"
+ },
+ {
+  "text": "George Washington's plantation home on the Potomac River is called what?",
+  "choices": [
+   "Arlington House",
+   "Mount Vernon",
+   "Montpelier",
+   "Monticello"
+  ],
+  "answer": "Mount Vernon",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who was the 16th president of the United States?",
+  "choices": [
+   "Ulysses S. Grant",
+   "James Buchanan",
+   "Abraham Lincoln",
+   "Andrew Johnson"
+  ],
+  "answer": "Abraham Lincoln",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Gold found at Sutter's Mill in 1848 set off a gold rush in which present-day state?",
+  "choices": [
+   "Alaska",
+   "Colorado",
+   "California",
+   "Nevada"
+  ],
+  "answer": "California",
+  "category": "U.S. History"
+ },
+ {
+  "text": "What nickname was given to the gold seekers who rushed west in 1849?",
+  "choices": [
+   "Boomers",
+   "Forty-niners",
+   "Sooners",
+   "Mountain men"
+  ],
+  "answer": "Forty-niners",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Where was the golden spike driven to complete the first transcontinental railroad in 1869?",
+  "choices": [
+   "Cheyenne, Wyoming",
+   "Omaha, Nebraska",
+   "Sacramento, California",
+   "Promontory Summit, Utah"
+  ],
+  "answer": "Promontory Summit, Utah",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Many pioneers on the Oregon Trail began their journey in which state?",
+  "choices": [
+   "Ohio",
+   "Missouri",
+   "Kentucky",
+   "Illinois"
+  ],
+  "answer": "Missouri",
+  "category": "U.S. History"
+ },
+ {
+  "text": "What term described the 1800s belief that the U.S. was destined to expand across the continent?",
+  "choices": [
+   "Popular Sovereignty",
+   "Manifest Destiny",
+   "Monroe Doctrine",
+   "Gilded Age"
+  ],
+  "answer": "Manifest Destiny",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The Homestead Act of 1862 offered settlers how many acres of public land?",
+  "choices": [
+   "640",
+   "40",
+   "160",
+   "80"
+  ],
+  "answer": "160",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The Alamo, site of an 1836 battle, is in which present-day city?",
+  "choices": [
+   "San Antonio",
+   "Houston",
+   "El Paso",
+   "Austin"
+  ],
+  "answer": "San Antonio",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Texas won its independence in 1836 from which country?",
+  "choices": [
+   "Mexico",
+   "Great Britain",
+   "France",
+   "Spain"
+  ],
+  "answer": "Mexico",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which treaty ended the Mexican-American War in 1848?",
+  "choices": [
+   "Treaty of Ghent",
+   "Adams-Onis Treaty",
+   "Treaty of Guadalupe Hidalgo",
+   "Gadsden Treaty"
+  ],
+  "answer": "Treaty of Guadalupe Hidalgo",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who served as an interpreter and guide for the Lewis and Clark expedition?",
+  "choices": [
+   "Sacagawea",
+   "Squanto",
+   "Tecumseh",
+   "Pocahontas"
+  ],
+  "answer": "Sacagawea",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The forced removal along the \"Trail of Tears\" is most associated with which Native nation?",
+  "choices": [
+   "Iroquois",
+   "Cherokee",
+   "Apache",
+   "Sioux"
+  ],
+  "answer": "Cherokee",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which state was the 50th to join the Union?",
+  "choices": [
+   "Alaska",
+   "Hawaii",
+   "Arizona",
+   "New Mexico"
+  ],
+  "answer": "Hawaii",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which state was the first admitted to the Union after the original 13?",
+  "choices": [
+   "Ohio",
+   "Vermont",
+   "Kentucky",
+   "Tennessee"
+  ],
+  "answer": "Vermont",
+  "category": "U.S. History"
+ },
+ {
+  "text": "What were settlers called who illegally entered Oklahoma before the official 1889 land run?",
+  "choices": [
+   "Exodusters",
+   "Sooners",
+   "Boomers",
+   "Forty-niners"
+  ],
+  "answer": "Sooners",
+  "category": "U.S. History"
+ },
+ {
+  "text": "At which fort were the first shots of the Civil War fired in 1861?",
+  "choices": [
+   "Fort McHenry",
+   "Fort Ticonderoga",
+   "Fort Knox",
+   "Fort Sumter"
+  ],
+  "answer": "Fort Sumter",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Where did Robert E. Lee surrender to Ulysses S. Grant in April 1865?",
+  "choices": [
+   "Harpers Ferry",
+   "Richmond",
+   "Appomattox Court House",
+   "Gettysburg"
+  ],
+  "answer": "Appomattox Court House",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who served as president of the Confederate States of America?",
+  "choices": [
+   "Stonewall Jackson",
+   "Robert E. Lee",
+   "Alexander Stephens",
+   "Jefferson Davis"
+  ],
+  "answer": "Jefferson Davis",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The 1862 Battle of Antietam was fought in which state?",
+  "choices": [
+   "Virginia",
+   "Maryland",
+   "Pennsylvania",
+   "Tennessee"
+  ],
+  "answer": "Maryland",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which formerly enslaved woman became a famous \"conductor\" on the Underground Railroad?",
+  "choices": [
+   "Sojourner Truth",
+   "Phillis Wheatley",
+   "Harriet Tubman",
+   "Ida B. Wells"
+  ],
+  "answer": "Harriet Tubman",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who wrote the 1852 anti-slavery novel \"Uncle Tom's Cabin\"?",
+  "choices": [
+   "Louisa May Alcott",
+   "Frederick Douglass",
+   "Emily Dickinson",
+   "Harriet Beecher Stowe"
+  ],
+  "answer": "Harriet Beecher Stowe",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which major Civil War battle was fought in Pennsylvania in July 1863?",
+  "choices": [
+   "Gettysburg",
+   "Bull Run",
+   "Shiloh",
+   "Antietam"
+  ],
+  "answer": "Gettysburg",
+  "category": "U.S. History"
+ },
+ {
+  "text": "General William T. Sherman's 1864 \"March to the Sea\" ended at which city?",
+  "choices": [
+   "Savannah",
+   "Wilmington",
+   "Charleston",
+   "Atlanta"
+  ],
+  "answer": "Savannah",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which abolitionist and formerly enslaved man published the newspaper The North Star?",
+  "choices": [
+   "Booker T. Washington",
+   "Frederick Douglass",
+   "W.E.B. Du Bois",
+   "William Lloyd Garrison"
+  ],
+  "answer": "Frederick Douglass",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The 1848 Seneca Falls Convention was organized mainly to advance what cause?",
+  "choices": [
+   "Women's rights",
+   "Public schools",
+   "Labor unions",
+   "Native American rights"
+  ],
+  "answer": "Women's rights",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which state was the first to secede from the Union, in December 1860?",
+  "choices": [
+   "Virginia",
+   "Georgia",
+   "South Carolina",
+   "Mississippi"
+  ],
+  "answer": "South Carolina",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Harpers Ferry, site of John Brown's 1859 raid, is in which present-day state?",
+  "choices": [
+   "Pennsylvania",
+   "West Virginia",
+   "Maryland",
+   "Virginia"
+  ],
+  "answer": "West Virginia",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which 1896 Supreme Court case upheld \"separate but equal\" segregation?",
+  "choices": [
+   "Marbury v. Madison",
+   "Dred Scott v. Sandford",
+   "Brown v. Board of Education",
+   "Plessy v. Ferguson"
+  ],
+  "answer": "Plessy v. Ferguson",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The 1862 Battle of Hampton Roads was the first battle between what kind of ships?",
+  "choices": [
+   "Aircraft carriers",
+   "Submarines",
+   "Ironclad warships",
+   "Steam-powered riverboats"
+  ],
+  "answer": "Ironclad warships",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who invented the cotton gin in 1793?",
+  "choices": [
+   "Samuel Slater",
+   "Eli Whitney",
+   "Cyrus McCormick",
+   "John Deere"
+  ],
+  "answer": "Eli Whitney",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Thomas Edison was nicknamed \"The Wizard of\" which New Jersey place?",
+  "choices": [
+   "Hoboken",
+   "Menlo Park",
+   "Princeton",
+   "Newark"
+  ],
+  "answer": "Menlo Park",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Samuel Morse is best known for developing which invention?",
+  "choices": [
+   "The telegraph",
+   "The phonograph",
+   "The telephone",
+   "The radio"
+  ],
+  "answer": "The telegraph",
+  "category": "U.S. History"
+ },
+ {
+  "text": "What was the name of Charles Lindbergh's plane on his 1927 solo transatlantic flight?",
+  "choices": [
+   "Spirit of St. Louis",
+   "Enola Gay",
+   "Kitty Hawk",
+   "Winnie Mae"
+  ],
+  "answer": "Spirit of St. Louis",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In 1932, who became the first woman to fly solo across the Atlantic?",
+  "choices": [
+   "Jacqueline Cochran",
+   "Amelia Earhart",
+   "Harriet Quimby",
+   "Bessie Coleman"
+  ],
+  "answer": "Amelia Earhart",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In the 1880s \"War of the Currents,\" Edison's DC power competed against what system?",
+  "choices": [
+   "Steam power",
+   "Gas lighting",
+   "Battery storage",
+   "Alternating current (AC)"
+  ],
+  "answer": "Alternating current (AC)",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who developed the polio vaccine introduced to the public in 1955?",
+  "choices": [
+   "Louis Pasteur",
+   "Alexander Fleming",
+   "Albert Sabin",
+   "Jonas Salk"
+  ],
+  "answer": "Jonas Salk",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In 1947, who became the first pilot to officially break the sound barrier?",
+  "choices": [
+   "Chuck Yeager",
+   "John Glenn",
+   "Charles Lindbergh",
+   "Howard Hughes"
+  ],
+  "answer": "Chuck Yeager",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The Brooklyn Bridge, opened in 1883, spans which river?",
+  "choices": [
+   "Harlem River",
+   "Hudson River",
+   "Passaic River",
+   "East River"
+  ],
+  "answer": "East River",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which famous bridge opened in 1937 at the entrance to San Francisco Bay?",
+  "choices": [
+   "Verrazzano Bridge",
+   "Golden Gate Bridge",
+   "Brooklyn Bridge",
+   "Bay Bridge"
+  ],
+  "answer": "Golden Gate Bridge",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In what year did the U.S.-built Panama Canal open?",
+  "choices": [
+   "1898",
+   "1914",
+   "1903",
+   "1921"
+  ],
+  "answer": "1914",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which country gave the Statue of Liberty to the United States?",
+  "choices": [
+   "France",
+   "England",
+   "Italy",
+   "Spain"
+  ],
+  "answer": "France",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which French sculptor designed the Statue of Liberty?",
+  "choices": [
+   "Edgar Degas",
+   "Frederic Auguste Bartholdi",
+   "Auguste Rodin",
+   "Gustave Eiffel"
+  ],
+  "answer": "Frederic Auguste Bartholdi",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In which city is the Liberty Bell displayed?",
+  "choices": [
+   "New York City",
+   "Boston",
+   "Philadelphia",
+   "Washington, D.C."
+  ],
+  "answer": "Philadelphia",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which bird is the national emblem of the United States?",
+  "choices": [
+   "Bald eagle",
+   "Red-tailed hawk",
+   "Wild turkey",
+   "Golden eagle"
+  ],
+  "answer": "Bald eagle",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who wrote the words to \"The Star-Spangled Banner\"?",
+  "choices": [
+   "Irving Berlin",
+   "Samuel Francis Smith",
+   "Francis Scott Key",
+   "John Philip Sousa"
+  ],
+  "answer": "Francis Scott Key",
+  "category": "U.S. History"
+ },
+ {
+  "text": "\"The Star-Spangled Banner\" was inspired by the 1814 bombardment of which fort?",
+  "choices": [
+   "Fort Ticonderoga",
+   "Fort Sumter",
+   "Fort McHenry",
+   "Fort Knox"
+  ],
+  "answer": "Fort McHenry",
+  "category": "U.S. History"
+ },
+ {
+  "text": "What is the shape of the Washington Monument?",
+  "choices": [
+   "Dome",
+   "Pyramid",
+   "Arch",
+   "Obelisk"
+  ],
+  "answer": "Obelisk",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The 13 stripes on the U.S. flag represent what?",
+  "choices": [
+   "The first 13 presidents",
+   "The original 13 colonies",
+   "The 13 Revolutionary War battles",
+   "The signers of the Constitution"
+  ],
+  "answer": "The original 13 colonies",
+  "category": "U.S. History"
+ },
+ {
+  "text": "What does the motto \"E pluribus unum\" mean?",
+  "choices": [
+   "United we stand",
+   "In unity, strength",
+   "Out of many, one",
+   "Liberty and justice"
+  ],
+  "answer": "Out of many, one",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who designed the White House?",
+  "choices": [
+   "Thomas Jefferson",
+   "James Hoban",
+   "Pierre L'Enfant",
+   "Benjamin Latrobe"
+  ],
+  "answer": "James Hoban",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who designed the Vietnam Veterans Memorial in Washington, D.C.?",
+  "choices": [
+   "Frank Gehry",
+   "Frank Lloyd Wright",
+   "Maya Lin",
+   "I.M. Pei"
+  ],
+  "answer": "Maya Lin",
+  "category": "U.S. History"
+ },
+ {
+  "text": "During which war did British troops burn the White House?",
+  "choices": [
+   "Revolutionary War",
+   "French and Indian War",
+   "War of 1812",
+   "Civil War"
+  ],
+  "answer": "War of 1812",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which treaty ended the War of 1812?",
+  "choices": [
+   "Treaty of Ghent",
+   "Treaty of Versailles",
+   "Jay Treaty",
+   "Treaty of Paris"
+  ],
+  "answer": "Treaty of Ghent",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In which harbor is Ellis Island, the famous immigration station?",
+  "choices": [
+   "San Francisco Bay",
+   "New York Harbor",
+   "Baltimore Harbor",
+   "Boston Harbor"
+  ],
+  "answer": "New York Harbor",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which became the first U.S. national park in 1872?",
+  "choices": [
+   "Yellowstone",
+   "Grand Canyon",
+   "Glacier",
+   "Yosemite"
+  ],
+  "answer": "Yellowstone",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The USS Maine exploded in 1898 in the harbor of which city?",
+  "choices": [
+   "San Juan",
+   "Veracruz",
+   "Havana",
+   "Manila"
+  ],
+  "answer": "Havana",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which reformer co-founded the Chicago settlement house Hull House in 1889?",
+  "choices": [
+   "Jane Addams",
+   "Frances Perkins",
+   "Dorothea Dix",
+   "Clara Barton"
+  ],
+  "answer": "Jane Addams",
+  "category": "U.S. History"
+ },
+ {
+  "text": "A great fire in 1871 destroyed much of which American city?",
+  "choices": [
+   "New York City",
+   "Chicago",
+   "Boston",
+   "St. Louis"
+  ],
+  "answer": "Chicago",
+  "category": "U.S. History"
+ },
+ {
+  "text": "A massive earthquake and fire devastated which city in 1906?",
+  "choices": [
+   "San Francisco",
+   "San Diego",
+   "Los Angeles",
+   "Seattle"
+  ],
+  "answer": "San Francisco",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In what year did the United States enter World War I?",
+  "choices": [
+   "1914",
+   "1917",
+   "1915",
+   "1918"
+  ],
+  "answer": "1917",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Pearl Harbor was attacked on December 7 of which year?",
+  "choices": [
+   "1940",
+   "1939",
+   "1942",
+   "1941"
+  ],
+  "answer": "1941",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The D-Day landings of June 6, 1944, took place in which region of France?",
+  "choices": [
+   "Alsace",
+   "Normandy",
+   "Provence",
+   "Brittany"
+  ],
+  "answer": "Normandy",
+  "category": "U.S. History"
+ },
+ {
+  "text": "What was the code name for the Allied invasion of Normandy in 1944?",
+  "choices": [
+   "Operation Overlord",
+   "Operation Market Garden",
+   "Operation Husky",
+   "Operation Torch"
+  ],
+  "answer": "Operation Overlord",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The Manhattan Project was a World War II effort to develop what?",
+  "choices": [
+   "Codebreaking machines",
+   "The atomic bomb",
+   "The jet engine",
+   "Radar"
+  ],
+  "answer": "The atomic bomb",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In what year did the Cuban Missile Crisis take place?",
+  "choices": [
+   "1959",
+   "1962",
+   "1961",
+   "1965"
+  ],
+  "answer": "1962",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The 1930s Dust Bowl hit hardest in which region of the United States?",
+  "choices": [
+   "New England",
+   "Gulf Coast",
+   "Great Plains",
+   "Pacific Northwest"
+  ],
+  "answer": "Great Plains",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The 1917 Zimmermann Telegram proposed a German alliance with which country?",
+  "choices": [
+   "Canada",
+   "Spain",
+   "Mexico",
+   "Japan"
+  ],
+  "answer": "Mexico",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which program was created by a 1935 law signed by Franklin D. Roosevelt?",
+  "choices": [
+   "Interstate Highway System",
+   "Medicare",
+   "Social Security",
+   "Peace Corps"
+  ],
+  "answer": "Social Security",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which wartime icon represented women who worked in factories during World War II?",
+  "choices": [
+   "Molly Pitcher",
+   "Lady Liberty",
+   "Rosie the Riveter",
+   "Columbia"
+  ],
+  "answer": "Rosie the Riveter",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The most famous WWII \"code talkers\" in the Pacific used which Native American language?",
+  "choices": [
+   "Lakota",
+   "Cheyenne",
+   "Navajo",
+   "Cherokee"
+  ],
+  "answer": "Navajo",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The Tuskegee Airmen were African American servicemen who served in what role in WWII?",
+  "choices": [
+   "Submarine crews",
+   "Combat engineers",
+   "Code talkers",
+   "Military pilots"
+  ],
+  "answer": "Military pilots",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The Harlem Renaissance of the 1920s was centered in which city?",
+  "choices": [
+   "Philadelphia",
+   "Chicago",
+   "Detroit",
+   "New York City"
+  ],
+  "answer": "New York City",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who was the first woman elected to the U.S. Congress, in 1916?",
+  "choices": [
+   "Shirley Chisholm",
+   "Frances Perkins",
+   "Margaret Chase Smith",
+   "Jeannette Rankin"
+  ],
+  "answer": "Jeannette Rankin",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In 1981, who became the first woman to serve on the U.S. Supreme Court?",
+  "choices": [
+   "Ruth Bader Ginsburg",
+   "Sandra Day O'Connor",
+   "Sonia Sotomayor",
+   "Elena Kagan"
+  ],
+  "answer": "Sandra Day O'Connor",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who became the first woman to serve in a U.S. presidential Cabinet, in 1933?",
+  "choices": [
+   "Frances Perkins",
+   "Oveta Culp Hobby",
+   "Eleanor Roosevelt",
+   "Jeannette Rankin"
+  ],
+  "answer": "Frances Perkins",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Martin Luther King Jr. gave his \"I Have a Dream\" speech in front of which memorial?",
+  "choices": [
+   "Washington Monument",
+   "Jefferson Memorial",
+   "Lincoln Memorial",
+   "U.S. Capitol"
+  ],
+  "answer": "Lincoln Memorial",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Rosa Parks's 1955 arrest sparked a bus boycott in which city?",
+  "choices": [
+   "Memphis, Tennessee",
+   "Birmingham, Alabama",
+   "Montgomery, Alabama",
+   "Atlanta, Georgia"
+  ],
+  "answer": "Montgomery, Alabama",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In what year did the Supreme Court decide Brown v. Board of Education?",
+  "choices": [
+   "1948",
+   "1960",
+   "1964",
+   "1954"
+  ],
+  "answer": "1954",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The Little Rock Nine integrated a high school in which state in 1957?",
+  "choices": [
+   "Mississippi",
+   "Alabama",
+   "Tennessee",
+   "Arkansas"
+  ],
+  "answer": "Arkansas",
+  "category": "U.S. History"
+ },
+ {
+  "text": "In what year was the Voting Rights Act signed into law?",
+  "choices": [
+   "1964",
+   "1957",
+   "1965",
+   "1968"
+  ],
+  "answer": "1965",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who became the first African American justice of the U.S. Supreme Court?",
+  "choices": [
+   "W.E.B. Du Bois",
+   "Clarence Thomas",
+   "Charles Hamilton Houston",
+   "Thurgood Marshall"
+  ],
+  "answer": "Thurgood Marshall",
+  "category": "U.S. History"
+ },
+ {
+  "text": "The 1960 Greensboro lunch counter sit-ins took place in which state?",
+  "choices": [
+   "South Carolina",
+   "Georgia",
+   "North Carolina",
+   "Virginia"
+  ],
+  "answer": "North Carolina",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which suffragist was arrested for voting in the 1872 presidential election?",
+  "choices": [
+   "Elizabeth Cady Stanton",
+   "Alice Paul",
+   "Lucretia Mott",
+   "Susan B. Anthony"
+  ],
+  "answer": "Susan B. Anthony",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Juneteenth marks the 1865 announcement of emancipation in which state?",
+  "choices": [
+   "Texas",
+   "Mississippi",
+   "Louisiana",
+   "Georgia"
+  ],
+  "answer": "Texas",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Martin Luther King Jr. wrote a famous 1963 letter from a jail in which city?",
+  "choices": [
+   "Birmingham",
+   "Memphis",
+   "Montgomery",
+   "Selma"
+  ],
+  "answer": "Birmingham",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which territory became the first to grant women the right to vote, in 1869?",
+  "choices": [
+   "Utah",
+   "Wyoming",
+   "Washington",
+   "Colorado"
+  ],
+  "answer": "Wyoming",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Who was the first American to travel into space, in 1961?",
+  "choices": [
+   "Alan Shepard",
+   "Gus Grissom",
+   "John Glenn",
+   "Neil Armstrong"
+  ],
+  "answer": "Alan Shepard",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which Apollo 11 astronaut stayed in lunar orbit while the others walked on the Moon?",
+  "choices": [
+   "Jim Lovell",
+   "Michael Collins",
+   "Buzz Aldrin",
+   "Frank Borman"
+  ],
+  "answer": "Michael Collins",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which NASA program carried the first Americans into space?",
+  "choices": [
+   "Project Apollo",
+   "Project Skylab",
+   "Project Gemini",
+   "Project Mercury"
+  ],
+  "answer": "Project Mercury",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Which mission was the last Apollo flight to land on the Moon?",
+  "choices": [
+   "Apollo 18",
+   "Apollo 17",
+   "Apollo 20",
+   "Apollo 15"
+  ],
+  "answer": "Apollo 17",
+  "category": "U.S. History"
+ },
+ {
+  "text": "Apollo missions launched from which state?",
+  "choices": [
+   "California",
+   "Alabama",
+   "Florida",
+   "Texas"
+  ],
+  "answer": "Florida",
+  "category": "U.S. History"
+ }
+]

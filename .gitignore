@@ -1,0 +1,17 @@
+# Secrets: never commit tokens
+.env
+.env.*
+!.env.example
+
+# Game data (scores, used questions)
+*.db
+*.db-journal
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store

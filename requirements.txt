@@ -1,0 +1,4 @@
+# Install through your approved internal package registry. For production, generate a
+# hash-locked file (pip-compile --generate-hashes) and install with --require-hashes.
+slack_bolt==1.21.2
+APScheduler==3.10.4

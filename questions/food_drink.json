@@ -1,0 +1,1861 @@
+[
+ {
+  "text": "Paella, a rice dish cooked in a wide shallow pan, comes from which country?",
+  "choices": [
+   "Italy",
+   "Spain",
+   "Greece",
+   "Mexico"
+  ],
+  "answer": "Spain",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Kimchi, a spicy fermented vegetable dish, is a staple of which country's cuisine?",
+  "choices": [
+   "Japan",
+   "Thailand",
+   "Korea",
+   "Vietnam"
+  ],
+  "answer": "Korea",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Pho, a noodle soup usually served with fresh herbs, comes from which country?",
+  "choices": [
+   "Indonesia",
+   "Japan",
+   "Thailand",
+   "Vietnam"
+  ],
+  "answer": "Vietnam",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Pad thai is a stir-fried noodle dish from which country?",
+  "choices": [
+   "Malaysia",
+   "Thailand",
+   "Vietnam",
+   "Philippines"
+  ],
+  "answer": "Thailand",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Goulash, a paprika-seasoned stew, is a national dish of which country?",
+  "choices": [
+   "Norway",
+   "Hungary",
+   "Portugal",
+   "Ireland"
+  ],
+  "answer": "Hungary",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Haggis is a traditional dish most associated with which country?",
+  "choices": [
+   "Iceland",
+   "Denmark",
+   "Scotland",
+   "Wales"
+  ],
+  "answer": "Scotland",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Wiener schnitzel takes its name from which city?",
+  "choices": [
+   "Zurich",
+   "Munich",
+   "Vienna",
+   "Berlin"
+  ],
+  "answer": "Vienna",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Borscht gets its deep red color mainly from which vegetable?",
+  "choices": [
+   "Tomatoes",
+   "Red peppers",
+   "Red cabbage",
+   "Beets"
+  ],
+  "answer": "Beets",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which tomato-based Spanish soup is traditionally served cold?",
+  "choices": [
+   "Gazpacho",
+   "Mulligatawny",
+   "Bouillabaisse",
+   "Minestrone"
+  ],
+  "answer": "Gazpacho",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Bouillabaisse is a fish stew from which French port city?",
+  "choices": [
+   "Strasbourg",
+   "Paris",
+   "Lyon",
+   "Marseille"
+  ],
+  "answer": "Marseille",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Dim sum is most closely associated with which regional Chinese cuisine?",
+  "choices": [
+   "Shandong",
+   "Cantonese",
+   "Sichuan",
+   "Hunan"
+  ],
+  "answer": "Cantonese",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Mooncakes are traditionally eaten during which festival?",
+  "choices": [
+   "Mid-Autumn Festival",
+   "Dragon Boat Festival",
+   "Qingming Festival",
+   "Lantern Festival"
+  ],
+  "answer": "Mid-Autumn Festival",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Sichuan peppercorns are known for producing what sensation in the mouth?",
+  "choices": [
+   "Intense bitterness",
+   "A cooling, minty feeling",
+   "A tingling numbness",
+   "A salty taste"
+  ],
+  "answer": "A tingling numbness",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Tempura is a Japanese dish of foods prepared in what way?",
+  "choices": [
+   "Grilled on skewers",
+   "Simmered in miso broth",
+   "Served raw and sliced",
+   "Battered and deep-fried"
+  ],
+  "answer": "Battered and deep-fried",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "What is thinly sliced raw fish served without rice called in Japanese cuisine?",
+  "choices": [
+   "Maki",
+   "Nigiri",
+   "Sashimi",
+   "Onigiri"
+  ],
+  "answer": "Sashimi",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Soba noodles are made mainly from which type of flour?",
+  "choices": [
+   "Rice",
+   "Potato starch",
+   "Mung bean",
+   "Buckwheat"
+  ],
+  "answer": "Buckwheat",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Japanese dashi stock is classically made with kombu and what?",
+  "choices": [
+   "Pork bones",
+   "Chicken feet",
+   "Bonito flakes",
+   "Shrimp paste"
+  ],
+  "answer": "Bonito flakes",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Mochi is made by pounding which ingredient?",
+  "choices": [
+   "Potatoes",
+   "Glutinous (sticky) rice",
+   "Wheat flour",
+   "Cornmeal"
+  ],
+  "answer": "Glutinous (sticky) rice",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "The Japanese word 'wagyu' literally means what?",
+  "choices": [
+   "Grass-fed",
+   "Premium beef",
+   "Marbled meat",
+   "Japanese cow"
+  ],
+  "answer": "Japanese cow",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "The name of the Korean dish bibimbap means what?",
+  "choices": [
+   "Spicy soup",
+   "Fried noodles",
+   "Grilled beef",
+   "Mixed rice"
+  ],
+  "answer": "Mixed rice",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Bánh mì sandwiches are served on what kind of bread?",
+  "choices": [
+   "Naan",
+   "Pita",
+   "Tortilla",
+   "Baguette"
+  ],
+  "answer": "Baguette",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Naan is traditionally baked in what kind of oven?",
+  "choices": [
+   "Wood-fired pizza oven",
+   "Tandoor",
+   "Steam oven",
+   "Charcoal grill"
+  ],
+  "answer": "Tandoor",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Garam masala is a spice blend from which cuisine?",
+  "choices": [
+   "Indian",
+   "Mexican",
+   "Japanese",
+   "French"
+  ],
+  "answer": "Indian",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Paneer is a fresh, non-melting cheese common in which cuisine?",
+  "choices": [
+   "Brazilian",
+   "Indian",
+   "Korean",
+   "Swedish"
+  ],
+  "answer": "Indian",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Dal is a South Asian dish made mainly from what?",
+  "choices": [
+   "Rice noodles",
+   "Spinach",
+   "Potatoes",
+   "Lentils or other pulses"
+  ],
+  "answer": "Lentils or other pulses",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Vindaloo, shaped by Portuguese influence, is associated with which Indian state?",
+  "choices": [
+   "Punjab",
+   "Kashmir",
+   "Goa",
+   "Assam"
+  ],
+  "answer": "Goa",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Shakshuka features eggs poached in a sauce made mainly of what?",
+  "choices": [
+   "Yogurt and mint",
+   "Cream and cheese",
+   "Coconut milk",
+   "Tomatoes and peppers"
+  ],
+  "answer": "Tomatoes and peppers",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Hummus is traditionally made from which legume?",
+  "choices": [
+   "Chickpeas",
+   "Lentils",
+   "Kidney beans",
+   "Black beans"
+  ],
+  "answer": "Chickpeas",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Tzatziki is a yogurt sauce made with garlic and which vegetable?",
+  "choices": [
+   "Eggplant",
+   "Celery",
+   "Zucchini",
+   "Cucumber"
+  ],
+  "answer": "Cucumber",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Dolmades are made by wrapping a filling in which kind of leaves?",
+  "choices": [
+   "Lettuce leaves",
+   "Grape leaves",
+   "Banana leaves",
+   "Bamboo leaves"
+  ],
+  "answer": "Grape leaves",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Tabbouleh is a salad in which the dominant herb is usually what?",
+  "choices": [
+   "Dill",
+   "Basil",
+   "Parsley",
+   "Tarragon"
+  ],
+  "answer": "Parsley",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Injera, a spongy sourdough flatbread, is traditionally made from which grain?",
+  "choices": [
+   "Teff",
+   "Rice",
+   "Rye",
+   "Oats"
+  ],
+  "answer": "Teff",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Harissa, a hot chili paste, is most associated with which country?",
+  "choices": [
+   "Thailand",
+   "Mexico",
+   "Peru",
+   "Tunisia"
+  ],
+  "answer": "Tunisia",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Bobotie, spiced minced meat baked with an egg topping, is a dish of which country?",
+  "choices": [
+   "Egypt",
+   "South Africa",
+   "Morocco",
+   "Kenya"
+  ],
+  "answer": "South Africa",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Jollof rice is a popular one-pot rice dish from which region?",
+  "choices": [
+   "Scandinavia",
+   "West Africa",
+   "Central America",
+   "East Asia"
+  ],
+  "answer": "West Africa",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Feijoada, a black bean and pork stew, is considered a national dish of which country?",
+  "choices": [
+   "Colombia",
+   "Brazil",
+   "Chile",
+   "Argentina"
+  ],
+  "answer": "Brazil",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Mexican tamales are commonly steamed wrapped in what?",
+  "choices": [
+   "Rice paper",
+   "Seaweed",
+   "Corn husks",
+   "Grape leaves"
+  ],
+  "answer": "Corn husks",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Mole poblano, a sauce often including chocolate and chilies, comes from which country?",
+  "choices": [
+   "Peru",
+   "Mexico",
+   "Spain",
+   "Cuba"
+  ],
+  "answer": "Mexico",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Ceviche is raw seafood 'cooked' by marinating it in what?",
+  "choices": [
+   "Salt brine",
+   "Soy sauce",
+   "Olive oil",
+   "Citrus juice"
+  ],
+  "answer": "Citrus juice",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Jerk seasoning is most associated with which country?",
+  "choices": [
+   "Cuba",
+   "Brazil",
+   "Philippines",
+   "Jamaica"
+  ],
+  "answer": "Jamaica",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Poutine, fries topped with cheese curds and gravy, comes from which Canadian province?",
+  "choices": [
+   "Quebec",
+   "British Columbia",
+   "Alberta",
+   "Ontario"
+  ],
+  "answer": "Quebec",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Key lime pie is most associated with which U.S. state?",
+  "choices": [
+   "Oregon",
+   "Florida",
+   "Maine",
+   "Michigan"
+  ],
+  "answer": "Florida",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which vegetable is a classic thickener for Louisiana gumbo?",
+  "choices": [
+   "Okra",
+   "Cauliflower",
+   "Celery",
+   "Turnip"
+  ],
+  "answer": "Okra",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Smørrebrød, the open-faced rye bread sandwich, is a tradition of which country?",
+  "choices": [
+   "Greece",
+   "Spain",
+   "Denmark",
+   "Portugal"
+  ],
+  "answer": "Denmark",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Gravlax is raw salmon cured with salt, sugar and which herb?",
+  "choices": [
+   "Oregano",
+   "Rosemary",
+   "Dill",
+   "Basil"
+  ],
+  "answer": "Dill",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Skyr, a thick cultured dairy product, is traditional in which country?",
+  "choices": [
+   "India",
+   "Greece",
+   "Turkey",
+   "Iceland"
+  ],
+  "answer": "Iceland",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Cheese fondue is a national dish of which country?",
+  "choices": [
+   "Norway",
+   "Poland",
+   "Switzerland",
+   "Portugal"
+  ],
+  "answer": "Switzerland",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Osso buco is a Milanese dish of braised what?",
+  "choices": [
+   "Pork belly",
+   "Lamb ribs",
+   "Duck legs",
+   "Veal shanks"
+  ],
+  "answer": "Veal shanks",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Farfalle pasta is named for its resemblance to what?",
+  "choices": [
+   "Ears",
+   "Butterflies",
+   "Little worms",
+   "Shells"
+  ],
+  "answer": "Butterflies",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "A pizza Margherita is topped with tomato, mozzarella and which herb?",
+  "choices": [
+   "Rosemary",
+   "Thyme",
+   "Basil",
+   "Oregano"
+  ],
+  "answer": "Basil",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Traditional pesto alla genovese includes which nut?",
+  "choices": [
+   "Pine nuts",
+   "Hazelnuts",
+   "Peanuts",
+   "Cashews"
+  ],
+  "answer": "Pine nuts",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Arborio is a variety of what, prized for making risotto?",
+  "choices": [
+   "Wheat",
+   "Barley",
+   "Corn",
+   "Rice"
+  ],
+  "answer": "Rice",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Polenta, a northern Italian staple, is usually made by cooking what?",
+  "choices": [
+   "Semolina",
+   "Rice flour",
+   "Cornmeal",
+   "Potato"
+  ],
+  "answer": "Cornmeal",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Prosciutto is a dry-cured version of what?",
+  "choices": [
+   "Beef brisket",
+   "Lamb shoulder",
+   "Duck breast",
+   "Ham (pork leg)"
+  ],
+  "answer": "Ham (pork leg)",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Halloumi, a firm cheese that can be grilled, traditionally comes from which island?",
+  "choices": [
+   "Sicily",
+   "Cyprus",
+   "Malta",
+   "Iceland"
+  ],
+  "answer": "Cyprus",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Roquefort blue cheese is made from the milk of which animal?",
+  "choices": [
+   "Goat",
+   "Sheep",
+   "Cow",
+   "Water buffalo"
+  ],
+  "answer": "Sheep",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Feta is a brined cheese most associated with which country?",
+  "choices": [
+   "Sweden",
+   "Ireland",
+   "Greece",
+   "Japan"
+  ],
+  "answer": "Greece",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Ghee is a type of clarified what?",
+  "choices": [
+   "Butter",
+   "Cream cheese",
+   "Coconut oil",
+   "Yogurt"
+  ],
+  "answer": "Butter",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which soft Italian cheese is a key ingredient in tiramisu?",
+  "choices": [
+   "Pecorino",
+   "Mascarpone",
+   "Gorgonzola",
+   "Provolone"
+  ],
+  "answer": "Mascarpone",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which spice comes from the stigmas of a crocus flower?",
+  "choices": [
+   "Saffron",
+   "Paprika",
+   "Sumac",
+   "Turmeric"
+  ],
+  "answer": "Saffron",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which spice is made from the dried inner bark of a tree?",
+  "choices": [
+   "Cumin",
+   "Cinnamon",
+   "Cardamom",
+   "Nutmeg"
+  ],
+  "answer": "Cinnamon",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Mace is a spice made from the lacy red covering of which other spice's seed?",
+  "choices": [
+   "Allspice",
+   "Cardamom",
+   "Nutmeg",
+   "Star anise"
+  ],
+  "answer": "Nutmeg",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Cloves, the spice, are which dried part of the plant?",
+  "choices": [
+   "Roots",
+   "Flower buds",
+   "Bark",
+   "Seeds"
+  ],
+  "answer": "Flower buds",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which spice gives many curries their bright yellow color?",
+  "choices": [
+   "Cardamom",
+   "Turmeric",
+   "Cinnamon",
+   "Cumin"
+  ],
+  "answer": "Turmeric",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which compound makes chili peppers taste hot?",
+  "choices": [
+   "Caffeine",
+   "Chlorophyll",
+   "Capsaicin",
+   "Lactose"
+  ],
+  "answer": "Capsaicin",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "A chipotle is what kind of chili pepper, dried and smoked?",
+  "choices": [
+   "Habanero",
+   "Cayenne",
+   "Bell pepper",
+   "Jalapeño"
+  ],
+  "answer": "Jalapeño",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Vanilla comes from the pods of what type of plant?",
+  "choices": [
+   "Palm",
+   "Orchid",
+   "Lily",
+   "Rose"
+  ],
+  "answer": "Orchid",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Chocolate is made from the seeds of which tree?",
+  "choices": [
+   "Tamarind",
+   "Cacao",
+   "Kola",
+   "Carob"
+  ],
+  "answer": "Cacao",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "White chocolate is made from sugar, milk and which part of the cacao bean?",
+  "choices": [
+   "Cocoa powder",
+   "Cacao husks",
+   "Cacao pulp",
+   "Cocoa butter"
+  ],
+  "answer": "Cocoa butter",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Real wasabi is a plant in the same family as which vegetable?",
+  "choices": [
+   "Cabbage",
+   "Celery",
+   "Onion",
+   "Ginger"
+  ],
+  "answer": "Cabbage",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "In the United States, the leaves of the coriander plant are usually called what?",
+  "choices": [
+   "Parsley",
+   "Cilantro",
+   "Tarragon",
+   "Chervil"
+  ],
+  "answer": "Cilantro",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Tahini is a paste made from which seeds?",
+  "choices": [
+   "Pumpkin",
+   "Sunflower",
+   "Sesame",
+   "Poppy"
+  ],
+  "answer": "Sesame",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Miso is a paste made primarily from which fermented ingredient?",
+  "choices": [
+   "Soybeans",
+   "Cabbage",
+   "Seaweed",
+   "Fish"
+  ],
+  "answer": "Soybeans",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Umami taste is most closely linked to which compound?",
+  "choices": [
+   "Sucrose",
+   "Caffeine",
+   "Citric acid",
+   "Glutamate"
+  ],
+  "answer": "Glutamate",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Garum was a fermented condiment in ancient Rome made mainly from what?",
+  "choices": [
+   "Honey",
+   "Olives",
+   "Fish",
+   "Figs"
+  ],
+  "answer": "Fish",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Gelatin is made from which animal protein?",
+  "choices": [
+   "Collagen",
+   "Keratin",
+   "Casein",
+   "Albumin"
+  ],
+  "answer": "Collagen",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which substance naturally found in fruit helps jams and jellies set?",
+  "choices": [
+   "Pectin",
+   "Gluten",
+   "Casein",
+   "Lecithin"
+  ],
+  "answer": "Pectin",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Tapioca is extracted from which starchy root?",
+  "choices": [
+   "Cassava",
+   "Parsnip",
+   "Taro",
+   "Sweet potato"
+  ],
+  "answer": "Cassava",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Maple syrup is made by boiling down what?",
+  "choices": [
+   "Flower nectar",
+   "Fruit juice",
+   "Tree bark",
+   "Tree sap"
+  ],
+  "answer": "Tree sap",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Pink Himalayan salt is mostly mined in which country?",
+  "choices": [
+   "Pakistan",
+   "Mongolia",
+   "Nepal",
+   "Bhutan"
+  ],
+  "answer": "Pakistan",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Cutting onions releases an eye-irritating compound containing which element?",
+  "choices": [
+   "Chlorine",
+   "Sodium",
+   "Iron",
+   "Sulfur"
+  ],
+  "answer": "Sulfur",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "What is the main ingredient in guacamole?",
+  "choices": [
+   "Cucumber",
+   "Avocado",
+   "Green pea",
+   "Tomatillo"
+  ],
+  "answer": "Avocado",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Botanically, a tomato is classified as a what?",
+  "choices": [
+   "Vegetable",
+   "Legume",
+   "Fruit",
+   "Root"
+  ],
+  "answer": "Fruit",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which of these is botanically a berry?",
+  "choices": [
+   "Strawberry",
+   "Cherry",
+   "Banana",
+   "Raspberry"
+  ],
+  "answer": "Banana",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Botanically, peanuts are what?",
+  "choices": [
+   "Grains",
+   "Legumes",
+   "Tree nuts",
+   "Palm seeds"
+  ],
+  "answer": "Legumes",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which nut grows attached to the bottom of a fleshy fruit called an 'apple'?",
+  "choices": [
+   "Almond",
+   "Cashew",
+   "Pecan",
+   "Walnut"
+  ],
+  "answer": "Cashew",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Almonds are closely related to which fruit?",
+  "choices": [
+   "Orange",
+   "Grape",
+   "Peach",
+   "Banana"
+  ],
+  "answer": "Peach",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Kiwifruit is native to which country?",
+  "choices": [
+   "Brazil",
+   "New Zealand",
+   "China",
+   "Australia"
+  ],
+  "answer": "China",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "The grapefruit arose as a hybrid of sweet orange and which fruit?",
+  "choices": [
+   "Pomelo",
+   "Lemon",
+   "Lime",
+   "Kumquat"
+  ],
+  "answer": "Pomelo",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which spiky Southeast Asian fruit is famous for its powerful odor?",
+  "choices": [
+   "Papaya",
+   "Durian",
+   "Mangosteen",
+   "Lychee"
+  ],
+  "answer": "Durian",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Dragon fruit grows on what kind of plant?",
+  "choices": [
+   "Cactus",
+   "Palm tree",
+   "Oak tree",
+   "Rose bush"
+  ],
+  "answer": "Cactus",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Prunes are dried what?",
+  "choices": [
+   "Plums",
+   "Grapes",
+   "Figs",
+   "Apricots"
+  ],
+  "answer": "Plums",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Quinoa is most closely related to which plant?",
+  "choices": [
+   "Spinach",
+   "Rice",
+   "Oats",
+   "Wheat"
+  ],
+  "answer": "Spinach",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "The potato was first domesticated in which region?",
+  "choices": [
+   "Central Asia",
+   "Ireland",
+   "West Africa",
+   "The Andes of South America"
+  ],
+  "answer": "The Andes of South America",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "A globe artichoke is which edible part of a thistle plant?",
+  "choices": [
+   "Leaf stem",
+   "Root",
+   "Flower bud",
+   "Seed pod"
+  ],
+  "answer": "Flower bud",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which part of the rhubarb plant is eaten?",
+  "choices": [
+   "The roots",
+   "The leaves",
+   "The flowers",
+   "The stalks"
+  ],
+  "answer": "The stalks",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "What is a single segment of a garlic bulb called?",
+  "choices": [
+   "A clove",
+   "A knob",
+   "A sprig",
+   "A pod"
+  ],
+  "answer": "A clove",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "In British English, eggplant is usually called what?",
+  "choices": [
+   "Courgette",
+   "Swede",
+   "Aubergine",
+   "Marrow"
+  ],
+  "answer": "Aubergine",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Mushrooms belong to which biological kingdom?",
+  "choices": [
+   "Bacteria",
+   "Animals",
+   "Plants",
+   "Fungi"
+  ],
+  "answer": "Fungi",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Sauerkraut is made by fermenting which vegetable?",
+  "choices": [
+   "Carrot",
+   "Cucumber",
+   "Cabbage",
+   "Turnip"
+  ],
+  "answer": "Cabbage",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which French phrase describes having all ingredients prepped before cooking?",
+  "choices": [
+   "Bain-marie",
+   "Amuse-bouche",
+   "Sous vide",
+   "Mise en place"
+  ],
+  "answer": "Mise en place",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "In sous vide cooking, sealed food is cooked in what?",
+  "choices": [
+   "Hot oil",
+   "A temperature-controlled water bath",
+   "A wood-fired oven",
+   "A pressure cooker"
+  ],
+  "answer": "A temperature-controlled water bath",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "What does the Italian cooking term 'al dente' literally mean?",
+  "choices": [
+   "Well done",
+   "From the pot",
+   "To the tooth",
+   "To the fork"
+  ],
+  "answer": "To the tooth",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Cutting vegetables 'julienne' means cutting them into what shape?",
+  "choices": [
+   "Wedges",
+   "Thin rounds",
+   "Thin matchsticks",
+   "Small cubes"
+  ],
+  "answer": "Thin matchsticks",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Chiffonade is a technique for cutting leafy herbs into what?",
+  "choices": [
+   "Thin ribbons",
+   "Thick wedges",
+   "Fine powder",
+   "Tiny cubes"
+  ],
+  "answer": "Thin ribbons",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which technique sears food, then cooks it slowly covered with a little liquid?",
+  "choices": [
+   "Braising",
+   "Blanching",
+   "Broiling",
+   "Poaching"
+  ],
+  "answer": "Braising",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Briefly boiling vegetables, then plunging them into ice water, is called what?",
+  "choices": [
+   "Blanching",
+   "Curing",
+   "Basting",
+   "Glazing"
+  ],
+  "answer": "Blanching",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Adding liquid to a hot pan to loosen browned bits is called what?",
+  "choices": [
+   "Tempering",
+   "Deglazing",
+   "Folding",
+   "Emulsifying"
+  ],
+  "answer": "Deglazing",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Gently combining whipped egg whites into a batter without deflating them is called what?",
+  "choices": [
+   "Kneading",
+   "Folding",
+   "Whisking",
+   "Creaming"
+  ],
+  "answer": "Folding",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Duck confit is duck cooked slowly in what?",
+  "choices": [
+   "Seawater",
+   "Sugar syrup",
+   "Milk",
+   "Its own fat"
+  ],
+  "answer": "Its own fat",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "The Maillard reaction, which browns food, occurs between amino acids and what?",
+  "choices": [
+   "Salt",
+   "Sugars",
+   "Vitamins",
+   "Water"
+  ],
+  "answer": "Sugars",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "A roux, used to thicken sauces, is cooked flour and what?",
+  "choices": [
+   "Vinegar",
+   "Egg yolk",
+   "Fat, such as butter",
+   "Water"
+  ],
+  "answer": "Fat, such as butter",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which French mother sauce is milk thickened with a white roux?",
+  "choices": [
+   "Béchamel",
+   "Hollandaise",
+   "Velouté",
+   "Espagnole"
+  ],
+  "answer": "Béchamel",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Mayonnaise is an emulsion of oil and which ingredient?",
+  "choices": [
+   "Butter",
+   "Gelatin",
+   "Egg yolks",
+   "Cream"
+  ],
+  "answer": "Egg yolks",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "The French flavor base mirepoix combines onions, celery and what?",
+  "choices": [
+   "Tomatoes",
+   "Carrots",
+   "Garlic",
+   "Mushrooms"
+  ],
+  "answer": "Carrots",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which French chef is famed for organizing the professional kitchen brigade system?",
+  "choices": [
+   "Auguste Escoffier",
+   "Louis Pasteur",
+   "Jacques Cartier",
+   "Claude Monet"
+  ],
+  "answer": "Auguste Escoffier",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Pasteurization, heating food to kill microbes, is named after whom?",
+  "choices": [
+   "Robert Koch",
+   "Marie Curie",
+   "Louis Pasteur",
+   "Joseph Lister"
+  ],
+  "answer": "Louis Pasteur",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "USDA guidance puts the food 'danger zone' for bacterial growth at roughly what range?",
+  "choices": [
+   "0 to 32 degrees F",
+   "40 to 140 degrees F",
+   "212 to 300 degrees F",
+   "150 to 212 degrees F"
+  ],
+  "answer": "40 to 140 degrees F",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "What is the USDA's recommended minimum internal temperature for cooked chicken?",
+  "choices": [
+   "145 degrees F",
+   "200 degrees F",
+   "125 degrees F",
+   "165 degrees F"
+  ],
+  "answer": "165 degrees F",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Nixtamalization, used to make corn tortillas, soaks corn in what?",
+  "choices": [
+   "An alkaline solution such as limewater",
+   "Vinegar",
+   "Salt brine",
+   "Sugar syrup"
+  ],
+  "answer": "An alkaline solution such as limewater",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "What makes popcorn kernels pop?",
+  "choices": [
+   "Water inside turning to steam",
+   "Sugar caramelizing",
+   "Oil absorbed by the hull",
+   "Trapped air expanding"
+  ],
+  "answer": "Water inside turning to steam",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Yeast makes bread dough rise by producing which gas?",
+  "choices": [
+   "Nitrogen",
+   "Hydrogen",
+   "Oxygen",
+   "Carbon dioxide"
+  ],
+  "answer": "Carbon dioxide",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "What is the chemical name for baking soda?",
+  "choices": [
+   "Calcium carbonate",
+   "Sodium chloride",
+   "Potassium nitrate",
+   "Sodium bicarbonate"
+  ],
+  "answer": "Sodium bicarbonate",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Kneading bread dough mainly develops what?",
+  "choices": [
+   "Fat",
+   "Yeast",
+   "Gluten",
+   "Sugar"
+  ],
+  "answer": "Gluten",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Gluten is a protein found in which grain?",
+  "choices": [
+   "Millet",
+   "Rice",
+   "Quinoa",
+   "Wheat"
+  ],
+  "answer": "Wheat",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Sourdough bread rises thanks to what?",
+  "choices": [
+   "Baking soda",
+   "Baking powder",
+   "Whipped egg whites",
+   "A starter of wild yeast and bacteria"
+  ],
+  "answer": "A starter of wild yeast and bacteria",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "What is traditionally done to bagels just before they are baked?",
+  "choices": [
+   "They are fried",
+   "They are boiled",
+   "They are grilled",
+   "They are frozen"
+  ],
+  "answer": "They are boiled",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Traditional German pretzels get their dark, glossy crust from a dip in what?",
+  "choices": [
+   "Vinegar",
+   "Honey syrup",
+   "A lye solution",
+   "Olive oil"
+  ],
+  "answer": "A lye solution",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Focaccia is a flat, oven-baked bread from which country?",
+  "choices": [
+   "Ireland",
+   "Italy",
+   "Germany",
+   "Sweden"
+  ],
+  "answer": "Italy",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "White flour is milled mostly from which part of the wheat kernel?",
+  "choices": [
+   "Husk",
+   "Germ",
+   "Endosperm",
+   "Bran"
+  ],
+  "answer": "Endosperm",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Éclairs and profiteroles are made from which pastry?",
+  "choices": [
+   "Phyllo",
+   "Shortcrust",
+   "Puff pastry",
+   "Choux pastry"
+  ],
+  "answer": "Choux pastry",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which technique creates the flaky layers in croissant dough?",
+  "choices": [
+   "Laminating (folding butter into dough)",
+   "Clarifying",
+   "Tempering",
+   "Creaming"
+  ],
+  "answer": "Laminating (folding butter into dough)",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Meringue is made by whipping egg whites with what?",
+  "choices": [
+   "Flour",
+   "Butter",
+   "Sugar",
+   "Milk"
+  ],
+  "answer": "Sugar",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Pound cake got its name from using a pound each of what?",
+  "choices": [
+   "Flour, butter, eggs and sugar",
+   "Chocolate, butter, nuts and flour",
+   "Flour, milk, yeast and salt",
+   "Cream, honey, nuts and fruit"
+  ],
+  "answer": "Flour, butter, eggs and sugar",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "In chocolate making, what is 'tempering'?",
+  "choices": [
+   "Mixing with cream",
+   "Adding salt",
+   "Aging in barrels",
+   "Controlled heating and cooling"
+  ],
+  "answer": "Controlled heating and cooling",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Ganache is made from chocolate and what?",
+  "choices": [
+   "Cream",
+   "Flour",
+   "Gelatin",
+   "Egg whites"
+  ],
+  "answer": "Cream",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "What forms the hard top layer of crème brûlée?",
+  "choices": [
+   "Baked meringue",
+   "Toasted coconut",
+   "Caramelized sugar",
+   "Chocolate shell"
+  ],
+  "answer": "Caramelized sugar",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "The Italian dessert name 'panna cotta' literally means what?",
+  "choices": [
+   "Cooked cream",
+   "Little cake",
+   "Sweet bread",
+   "Cold milk"
+  ],
+  "answer": "Cooked cream",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Sachertorte, a chocolate cake from Vienna, has a thin layer of which jam?",
+  "choices": [
+   "Apricot",
+   "Raspberry",
+   "Blackcurrant",
+   "Strawberry"
+  ],
+  "answer": "Apricot",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Tres leches cake is soaked in three kinds of what?",
+  "choices": [
+   "Syrup",
+   "Fruit juice",
+   "Coffee",
+   "Milk"
+  ],
+  "answer": "Milk",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Sorbet differs from ice cream mainly because it contains no what?",
+  "choices": [
+   "Dairy",
+   "Water",
+   "Sugar",
+   "Fruit"
+  ],
+  "answer": "Dairy",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "An affogato is espresso poured over what?",
+  "choices": [
+   "Hot chocolate",
+   "Whipped cream",
+   "Ice cream",
+   "Crushed ice"
+  ],
+  "answer": "Ice cream",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "A cappuccino is espresso topped with what?",
+  "choices": [
+   "Steamed milk and milk foam",
+   "Whipped cream and chocolate",
+   "Sweetened condensed milk",
+   "Hot water only"
+  ],
+  "answer": "Steamed milk and milk foam",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "An Americano is espresso diluted with what?",
+  "choices": [
+   "Tea",
+   "Hot water",
+   "Cold cream",
+   "Steamed milk"
+  ],
+  "answer": "Hot water",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Espresso is made by forcing what through finely ground coffee?",
+  "choices": [
+   "Boiling syrup",
+   "Pressurized hot water",
+   "Cold milk",
+   "Steam only"
+  ],
+  "answer": "Pressurized hot water",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "The Italian word 'macchiato' means what?",
+  "choices": [
+   "Stained or marked",
+   "Small cup",
+   "Foamy",
+   "Strong"
+  ],
+  "answer": "Stained or marked",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "A café mocha adds which flavor to espresso and steamed milk?",
+  "choices": [
+   "Chocolate",
+   "Hazelnut",
+   "Vanilla",
+   "Caramel"
+  ],
+  "answer": "Chocolate",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Coffee 'beans' are actually what?",
+  "choices": [
+   "Tree nuts",
+   "Legume pods",
+   "Seeds of a fruit",
+   "Dried roots"
+  ],
+  "answer": "Seeds of a fruit",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "The Coffea arabica plant is native to which country?",
+  "choices": [
+   "Ethiopia",
+   "Brazil",
+   "Vietnam",
+   "Colombia"
+  ],
+  "answer": "Ethiopia",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Turkish coffee is traditionally brewed in a small long-handled pot called what?",
+  "choices": [
+   "A samovar",
+   "A tagine",
+   "A moka pot",
+   "A cezve"
+  ],
+  "answer": "A cezve",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Green, black and oolong teas all come from which plant?",
+  "choices": [
+   "Camellia sinensis",
+   "Hibiscus",
+   "Peppermint",
+   "Rooibos"
+  ],
+  "answer": "Camellia sinensis",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Rooibos, a caffeine-free herbal tea, comes from which country?",
+  "choices": [
+   "Argentina",
+   "Japan",
+   "South Africa",
+   "Sri Lanka"
+  ],
+  "answer": "South Africa",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Matcha is a finely ground powder of which type of tea?",
+  "choices": [
+   "Chamomile",
+   "Rooibos",
+   "Black tea",
+   "Green tea"
+  ],
+  "answer": "Green tea",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "In Hindi and many other languages, the word 'chai' simply means what?",
+  "choices": [
+   "Milk",
+   "Spice",
+   "Tea",
+   "Sweet"
+  ],
+  "answer": "Tea",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Earl Grey tea is flavored with oil from which citrus fruit?",
+  "choices": [
+   "Lime",
+   "Bergamot",
+   "Yuzu",
+   "Grapefruit"
+  ],
+  "answer": "Bergamot",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which type of tea is partially oxidized, between green and black tea?",
+  "choices": [
+   "Matcha",
+   "Rooibos",
+   "Oolong",
+   "White tea"
+  ],
+  "answer": "Oolong",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Yerba mate, a caffeinated drink sipped from a gourd, is traditional in which region?",
+  "choices": [
+   "South America",
+   "Southeast Asia",
+   "West Africa",
+   "Scandinavia"
+  ],
+  "answer": "South America",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which vitamin, plentiful in citrus fruits, prevents scurvy?",
+  "choices": [
+   "Vitamin C",
+   "Vitamin D",
+   "Vitamin A",
+   "Vitamin K"
+  ],
+  "answer": "Vitamin C",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which mineral is a key part of hemoglobin, which carries oxygen in blood?",
+  "choices": [
+   "Zinc",
+   "Potassium",
+   "Calcium",
+   "Iron"
+  ],
+  "answer": "Iron",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which mineral is the most abundant in human bones?",
+  "choices": [
+   "Iron",
+   "Calcium",
+   "Magnesium",
+   "Sodium"
+  ],
+  "answer": "Calcium",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Bananas are a well-known source of which mineral?",
+  "choices": [
+   "Mercury",
+   "Potassium",
+   "Iodine",
+   "Fluoride"
+  ],
+  "answer": "Potassium",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "How many calories does one gram of fat provide?",
+  "choices": [
+   "6",
+   "12",
+   "4",
+   "9"
+  ],
+  "answer": "9",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Lactose is the natural sugar found in what?",
+  "choices": [
+   "Honey",
+   "Milk",
+   "Grain",
+   "Fruit"
+  ],
+  "answer": "Milk",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "The body converts beta-carotene, found in carrots, into which vitamin?",
+  "choices": [
+   "Vitamin C",
+   "Vitamin B6",
+   "Vitamin A",
+   "Vitamin D"
+  ],
+  "answer": "Vitamin A",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Vitamin K is best known for its role in what?",
+  "choices": [
+   "Hair growth",
+   "Blood clotting",
+   "Night vision",
+   "Hearing"
+  ],
+  "answer": "Blood clotting",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which vitamin is found naturally almost only in animal foods?",
+  "choices": [
+   "Vitamin C",
+   "Vitamin K",
+   "Folate",
+   "Vitamin B12"
+  ],
+  "answer": "Vitamin B12",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which of these is an oily fish especially rich in omega-3 fats?",
+  "choices": [
+   "Salmon",
+   "Tilapia",
+   "Haddock",
+   "Cod"
+  ],
+  "answer": "Salmon",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Which part of an egg contains nearly all of its fat?",
+  "choices": [
+   "The shell",
+   "The white",
+   "The membrane",
+   "The yolk"
+  ],
+  "answer": "The yolk",
+  "category": "Food & Drink"
+ },
+ {
+  "text": "Honey is made by bees from what?",
+  "choices": [
+   "Flower nectar",
+   "Tree sap",
+   "Pollen alone",
+   "Fruit juice"
+  ],
+  "answer": "Flower nectar",
+  "category": "Food & Drink"
+ }
+]

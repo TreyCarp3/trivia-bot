@@ -1,0 +1,1872 @@
+[
+  {
+    "text": "The first image of a black hole, released in 2019, showed the one in which galaxy?",
+    "choices": [
+      "The Milky Way",
+      "Andromeda",
+      "Messier 87 (M87)",
+      "Triangulum"
+    ],
+    "answer": "Messier 87 (M87)",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which space telescope was launched by NASA in 1990?",
+    "choices": [
+      "Hubble",
+      "Spitzer",
+      "James Webb",
+      "Kepler"
+    ],
+    "answer": "Hubble",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Atoms of the same element with different numbers of neutrons are called what?",
+    "choices": [
+      "Allotropes",
+      "Polymers",
+      "Isomers",
+      "Isotopes"
+    ],
+    "answer": "Isotopes",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is molten rock called while it is still beneath Earth's surface?",
+    "choices": [
+      "Lava",
+      "Obsidian",
+      "Magma",
+      "Basalt"
+    ],
+    "answer": "Magma",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the bending of light as it passes from one medium into another called?",
+    "choices": [
+      "Diffraction",
+      "Refraction",
+      "Polarization",
+      "Reflection"
+    ],
+    "answer": "Refraction",
+    "category": "Science & Space"
+  },
+  {
+    "text": "In 2012, the Higgs boson was discovered using which particle accelerator?",
+    "choices": [
+      "Stanford Linear Collider",
+      "Large Hadron Collider",
+      "Tevatron",
+      "Relativistic Heavy Ion Collider"
+    ],
+    "answer": "Large Hadron Collider",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which gas makes up most of Earth's atmosphere?",
+    "choices": [
+      "Argon",
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen"
+    ],
+    "answer": "Nitrogen",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is a particle of light called?",
+    "choices": [
+      "Muon",
+      "Neutrino",
+      "Photon",
+      "Phonon"
+    ],
+    "answer": "Photon",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is a monsoon?",
+    "choices": [
+      "A single giant thunderstorm",
+      "A seasonal reversal of prevailing winds",
+      "A cold ocean current",
+      "A tornado that forms over water"
+    ],
+    "answer": "A seasonal reversal of prevailing winds",
+    "category": "Science & Space"
+  },
+  {
+    "text": "A redshift in a distant galaxy's light indicates the galaxy is doing what?",
+    "choices": [
+      "Moving away from us",
+      "Moving toward us",
+      "Getting hotter",
+      "Collapsing inward"
+    ],
+    "answer": "Moving away from us",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the Sun's outer atmosphere, visible during a total solar eclipse, called?",
+    "choices": [
+      "Core",
+      "Photosphere",
+      "Chromosphere",
+      "Corona"
+    ],
+    "answer": "Corona",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Icicle-shaped mineral formations hanging from cave ceilings are called what?",
+    "choices": [
+      "Stalagmites",
+      "Columns",
+      "Geodes",
+      "Stalactites"
+    ],
+    "answer": "Stalactites",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Who was the first woman to travel into space, in 1963?",
+    "choices": [
+      "Peggy Whitson",
+      "Svetlana Savitskaya",
+      "Sally Ride",
+      "Valentina Tereshkova"
+    ],
+    "answer": "Valentina Tereshkova",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What type of plate boundary is California's San Andreas Fault?",
+    "choices": [
+      "Convergent",
+      "Divergent",
+      "Transform",
+      "Subduction"
+    ],
+    "answer": "Transform",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which famous comet returns to the inner solar system about every 75 to 76 years?",
+    "choices": [
+      "Hale-Bopp",
+      "Encke",
+      "Swift-Tuttle",
+      "Halley's Comet"
+    ],
+    "answer": "Halley's Comet",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which 0-to-12 scale estimates wind force from observed sea or land conditions?",
+    "choices": [
+      "Fujita scale",
+      "Beaufort scale",
+      "Douglas scale",
+      "Saffir-Simpson scale"
+    ],
+    "answer": "Beaufort scale",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which NASA rover landed in Mars's Jezero Crater in 2021?",
+    "choices": [
+      "Curiosity",
+      "Perseverance",
+      "Spirit",
+      "Opportunity"
+    ],
+    "answer": "Perseverance",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Who published an early version of the periodic table in 1869?",
+    "choices": [
+      "Antoine Lavoisier",
+      "Dmitri Mendeleev",
+      "Niels Bohr",
+      "John Dalton"
+    ],
+    "answer": "Dmitri Mendeleev",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Who discovered X-rays in 1895?",
+    "choices": [
+      "Wilhelm Röntgen",
+      "Ernest Rutherford",
+      "Henri Becquerel",
+      "Marie Curie"
+    ],
+    "answer": "Wilhelm Röntgen",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the largest planet in our solar system?",
+    "choices": [
+      "Jupiter",
+      "Neptune",
+      "Saturn",
+      "Uranus"
+    ],
+    "answer": "Jupiter",
+    "category": "Science & Space"
+  },
+  {
+    "text": "In a vacuum, how do a feather and a hammer fall when dropped together?",
+    "choices": [
+      "At the same rate",
+      "The feather falls faster",
+      "Neither one falls",
+      "The hammer falls faster"
+    ],
+    "answer": "At the same rate",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What color does blue litmus paper turn in an acid?",
+    "choices": [
+      "Purple",
+      "Yellow",
+      "Red",
+      "Green"
+    ],
+    "answer": "Red",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which type of tall, towering cloud is associated with thunderstorms?",
+    "choices": [
+      "Cirrus",
+      "Stratus",
+      "Cumulonimbus",
+      "Altostratus"
+    ],
+    "answer": "Cumulonimbus",
+    "category": "Science & Space"
+  },
+  {
+    "text": "The ozone layer is found mainly in which layer of the atmosphere?",
+    "choices": [
+      "Stratosphere",
+      "Exosphere",
+      "Mesosphere",
+      "Troposphere"
+    ],
+    "answer": "Stratosphere",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the calm center of a hurricane called?",
+    "choices": [
+      "The eye",
+      "The rainband",
+      "The eyewall",
+      "The funnel"
+    ],
+    "answer": "The eye",
+    "category": "Science & Space"
+  },
+  {
+    "text": "A star pattern like the Summer Triangle that isn't an official constellation is called what?",
+    "choices": [
+      "An asterism",
+      "A quasar",
+      "A star cluster",
+      "A nebula"
+    ],
+    "answer": "An asterism",
+    "category": "Science & Space"
+  },
+  {
+    "text": "At what temperature are the Celsius and Fahrenheit scales equal?",
+    "choices": [
+      "−40 degrees",
+      "−32 degrees",
+      "0 degrees",
+      "100 degrees"
+    ],
+    "answer": "−40 degrees",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Rust is mainly made of which compound?",
+    "choices": [
+      "Iron chloride",
+      "Copper carbonate",
+      "Iron oxide",
+      "Iron sulfide"
+    ],
+    "answer": "Iron oxide",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which theory says the universe began from an extremely hot, dense state?",
+    "choices": [
+      "The Big Bang theory",
+      "Uniformitarianism",
+      "The Steady State theory",
+      "Panspermia"
+    ],
+    "answer": "The Big Bang theory",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which planet is tilted about 98 degrees, so it essentially orbits on its side?",
+    "choices": [
+      "Uranus",
+      "Venus",
+      "Neptune",
+      "Saturn"
+    ],
+    "answer": "Uranus",
+    "category": "Science & Space"
+  },
+  {
+    "text": "NASA's Artemis program is named after the twin sister of which Greek god?",
+    "choices": [
+      "Zeus",
+      "Ares",
+      "Apollo",
+      "Hermes"
+    ],
+    "answer": "Apollo",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Triton, a large moon that orbits backward, belongs to which planet?",
+    "choices": [
+      "Jupiter",
+      "Saturn",
+      "Neptune",
+      "Uranus"
+    ],
+    "answer": "Neptune",
+    "category": "Science & Space"
+  },
+  {
+    "text": "The red supergiant Betelgeuse is found in which constellation?",
+    "choices": [
+      "Scorpius",
+      "Orion",
+      "Ursa Major",
+      "Taurus"
+    ],
+    "answer": "Orion",
+    "category": "Science & Space"
+  },
+  {
+    "text": "At sea level, water boils at what temperature in Celsius?",
+    "choices": [
+      "100°C",
+      "90°C",
+      "110°C",
+      "212°C"
+    ],
+    "answer": "100°C",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the chemical symbol for gold?",
+    "choices": [
+      "Gd",
+      "Au",
+      "Go",
+      "Ga"
+    ],
+    "answer": "Au",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which spectral class does the Sun belong to?",
+    "choices": [
+      "M",
+      "G",
+      "O",
+      "B"
+    ],
+    "answer": "G",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which planet is known as the Red Planet?",
+    "choices": [
+      "Mars",
+      "Jupiter",
+      "Mercury",
+      "Venus"
+    ],
+    "answer": "Mars",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which space agency's Rosetta mission landed the Philae probe on a comet in 2014?",
+    "choices": [
+      "Roscosmos",
+      "JAXA",
+      "European Space Agency",
+      "NASA"
+    ],
+    "answer": "European Space Agency",
+    "category": "Science & Space"
+  },
+  {
+    "text": "In 1610, Galileo discovered four large moons orbiting which planet?",
+    "choices": [
+      "Mars",
+      "Saturn",
+      "Jupiter",
+      "Uranus"
+    ],
+    "answer": "Jupiter",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What do you call a metal mixed with other elements, such as bronze or steel?",
+    "choices": [
+      "Isotope",
+      "Compound",
+      "Ore",
+      "Alloy"
+    ],
+    "answer": "Alloy",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What happens to the boiling point of water at high altitudes?",
+    "choices": [
+      "It stays the same",
+      "It becomes the freezing point",
+      "It decreases",
+      "It increases"
+    ],
+    "answer": "It decreases",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What force keeps the planets in orbit around the Sun?",
+    "choices": [
+      "Static electricity",
+      "Friction",
+      "Magnetism",
+      "Gravity"
+    ],
+    "answer": "Gravity",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the atomic number of carbon?",
+    "choices": [
+      "14",
+      "8",
+      "12",
+      "6"
+    ],
+    "answer": "6",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Who was the first American woman to travel into space?",
+    "choices": [
+      "Sally Ride",
+      "Eileen Collins",
+      "Mae Jemison",
+      "Christa McAuliffe"
+    ],
+    "answer": "Sally Ride",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What mainly generates Earth's magnetic field?",
+    "choices": [
+      "Molten iron moving in the outer core",
+      "The solar wind striking the atmosphere",
+      "The Moon's gravitational pull",
+      "Magnetic rocks in the crust"
+    ],
+    "answer": "Molten iron moving in the outer core",
+    "category": "Science & Space"
+  },
+  {
+    "text": "In the Northern Hemisphere, hurricanes rotate in which direction?",
+    "choices": [
+      "It varies from storm to storm",
+      "Clockwise",
+      "Counterclockwise",
+      "They do not rotate"
+    ],
+    "answer": "Counterclockwise",
+    "category": "Science & Space"
+  },
+  {
+    "text": "About how long does sunlight take to reach Earth?",
+    "choices": [
+      "About 8 seconds",
+      "About 8 hours",
+      "About 1 second",
+      "About 8 minutes"
+    ],
+    "answer": "About 8 minutes",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the boundary between Earth's crust and mantle commonly called?",
+    "choices": [
+      "Conrad discontinuity",
+      "Gutenberg discontinuity",
+      "Lehmann discontinuity",
+      "The Moho"
+    ],
+    "answer": "The Moho",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What was the name of the Apollo 11 lunar module?",
+    "choices": [
+      "Eagle",
+      "Columbia",
+      "Falcon",
+      "Intrepid"
+    ],
+    "answer": "Eagle",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What effect of Earth's rotation deflects winds and ocean currents?",
+    "choices": [
+      "Greenhouse effect",
+      "Venturi effect",
+      "Coriolis effect",
+      "Doppler effect"
+    ],
+    "answer": "Coriolis effect",
+    "category": "Science & Space"
+  },
+  {
+    "text": "About how long does the Moon take to go through a full cycle of phases?",
+    "choices": [
+      "About 60 days",
+      "About 14 days",
+      "About 29.5 days",
+      "About 7 days"
+    ],
+    "answer": "About 29.5 days",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which Soviet and later Russian space station orbited Earth from 1986 to 2001?",
+    "choices": [
+      "Salyut 7",
+      "Skylab",
+      "Tiangong",
+      "Mir"
+    ],
+    "answer": "Mir",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Other than the Sun, which star is closest to Earth?",
+    "choices": [
+      "Betelgeuse",
+      "Polaris",
+      "Proxima Centauri",
+      "Sirius"
+    ],
+    "answer": "Proxima Centauri",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What most commonly triggers a tsunami?",
+    "choices": [
+      "Strong winds",
+      "An undersea earthquake",
+      "High tides",
+      "A hurricane"
+    ],
+    "answer": "An undersea earthquake",
+    "category": "Science & Space"
+  },
+  {
+    "text": "At roughly what altitude above the equator do geostationary satellites orbit?",
+    "choices": [
+      "About 400 km",
+      "About 36,000 km",
+      "About 2,000 km",
+      "About 100,000 km"
+    ],
+    "answer": "About 36,000 km",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the largest moon in our solar system?",
+    "choices": [
+      "Ganymede",
+      "Callisto",
+      "Titan",
+      "Io"
+    ],
+    "answer": "Ganymede",
+    "category": "Science & Space"
+  },
+  {
+    "text": "The main asteroid belt lies between the orbits of which two planets?",
+    "choices": [
+      "Mars and Jupiter",
+      "Earth and Mars",
+      "Jupiter and Saturn",
+      "Venus and Earth"
+    ],
+    "answer": "Mars and Jupiter",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Who performed the first spacewalk, in 1965?",
+    "choices": [
+      "Alexei Leonov",
+      "Ed White",
+      "Yuri Gagarin",
+      "Gherman Titov"
+    ],
+    "answer": "Alexei Leonov",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What was the name of the first artificial satellite, launched in 1957?",
+    "choices": [
+      "Vanguard 1",
+      "Telstar 1",
+      "Sputnik 1",
+      "Explorer 1"
+    ],
+    "answer": "Sputnik 1",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which of the four fundamental forces of nature is the weakest?",
+    "choices": [
+      "Electromagnetism",
+      "Weak nuclear force",
+      "Strong nuclear force",
+      "Gravity"
+    ],
+    "answer": "Gravity",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which metal is a liquid at normal room temperature?",
+    "choices": [
+      "Mercury",
+      "Sodium",
+      "Tin",
+      "Lead"
+    ],
+    "answer": "Mercury",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the most abundant element in Earth's crust by mass?",
+    "choices": [
+      "Aluminum",
+      "Silicon",
+      "Iron",
+      "Oxygen"
+    ],
+    "answer": "Oxygen",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is absolute zero on the Celsius scale?",
+    "choices": [
+      "−373.15°C",
+      "−200°C",
+      "−100°C",
+      "−273.15°C"
+    ],
+    "answer": "−273.15°C",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Mount Fuji is an example of which type of volcano?",
+    "choices": [
+      "Shield volcano",
+      "Stratovolcano",
+      "Lava dome",
+      "Cinder cone"
+    ],
+    "answer": "Stratovolcano",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the region of icy bodies beyond Neptune, which includes Pluto, called?",
+    "choices": [
+      "Asteroid Belt",
+      "Oort Cloud",
+      "Van Allen Belt",
+      "Kuiper Belt"
+    ],
+    "answer": "Kuiper Belt",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which gas is known for smelling like rotten eggs?",
+    "choices": [
+      "Hydrogen sulfide",
+      "Carbon monoxide",
+      "Methane",
+      "Ammonia"
+    ],
+    "answer": "Hydrogen sulfide",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the main cause of Earth's seasons?",
+    "choices": [
+      "Changes in the Sun's energy output",
+      "The Moon's gravitational pull",
+      "Changes in Earth's distance from the Sun",
+      "The tilt of Earth's axis"
+    ],
+    "answer": "The tilt of Earth's axis",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the average distance from Earth to the Moon?",
+    "choices": [
+      "About 150 million km",
+      "About 3.8 million km",
+      "About 38,000 km",
+      "About 384,000 km"
+    ],
+    "answer": "About 384,000 km",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Protons and neutrons are made of which smaller particles?",
+    "choices": [
+      "Electrons",
+      "Photons",
+      "Neutrinos",
+      "Quarks"
+    ],
+    "answer": "Quarks",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the horseshoe of volcanoes and earthquakes around the Pacific called?",
+    "choices": [
+      "The Ring of Ice",
+      "The Ring of Fire",
+      "The Circle of Thunder",
+      "The Pacific Arc"
+    ],
+    "answer": "The Ring of Fire",
+    "category": "Science & Space"
+  },
+  {
+    "text": "According to Kepler's first law, planets orbit the Sun in what shape?",
+    "choices": [
+      "Perfect circles",
+      "Ellipses",
+      "Spirals",
+      "Parabolas"
+    ],
+    "answer": "Ellipses",
+    "category": "Science & Space"
+  },
+  {
+    "text": "In a flame test, sodium compounds produce a flame of what color?",
+    "choices": [
+      "Crimson",
+      "Yellow-orange",
+      "Green",
+      "Violet"
+    ],
+    "answer": "Yellow-orange",
+    "category": "Science & Space"
+  },
+  {
+    "text": "In 2019, which country made the first soft landing on the far side of the Moon?",
+    "choices": [
+      "China",
+      "Russia",
+      "India",
+      "United States"
+    ],
+    "answer": "China",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Ernest Rutherford's gold foil experiment led to the discovery of what?",
+    "choices": [
+      "The photon",
+      "The neutron",
+      "The atomic nucleus",
+      "The electron"
+    ],
+    "answer": "The atomic nucleus",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which planet has the most prominent, easily seen ring system?",
+    "choices": [
+      "Venus",
+      "Mars",
+      "Saturn",
+      "Jupiter"
+    ],
+    "answer": "Saturn",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is a substance that speeds up a chemical reaction without being used up?",
+    "choices": [
+      "Catalyst",
+      "Reactant",
+      "Inhibitor",
+      "Solvent"
+    ],
+    "answer": "Catalyst",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which Apollo mission aborted its Moon landing after an oxygen tank failure in 1970?",
+    "choices": [
+      "Apollo 13",
+      "Apollo 11",
+      "Apollo 8",
+      "Apollo 15"
+    ],
+    "answer": "Apollo 13",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Who was the first person to walk on the Moon?",
+    "choices": [
+      "Yuri Gagarin",
+      "Buzz Aldrin",
+      "John Glenn",
+      "Neil Armstrong"
+    ],
+    "answer": "Neil Armstrong",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which element did Marie Curie name after her home country?",
+    "choices": [
+      "Radium",
+      "Polonium",
+      "Curium",
+      "Francium"
+    ],
+    "answer": "Polonium",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the main cause of ocean tides on Earth?",
+    "choices": [
+      "The Moon's gravity",
+      "Ocean currents",
+      "Wind",
+      "Underwater earthquakes"
+    ],
+    "answer": "The Moon's gravity",
+    "category": "Science & Space"
+  },
+  {
+    "text": "During a total lunar eclipse, the Moon typically takes on what color?",
+    "choices": [
+      "Blue",
+      "Bright white",
+      "Green",
+      "Reddish"
+    ],
+    "answer": "Reddish",
+    "category": "Science & Space"
+  },
+  {
+    "text": "In what year did Apollo 11 land on the Moon?",
+    "choices": [
+      "1969",
+      "1967",
+      "1965",
+      "1972"
+    ],
+    "answer": "1969",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What are the zones of charged particles trapped by Earth's magnetic field called?",
+    "choices": [
+      "Coriolis belts",
+      "Kuiper belts",
+      "Magellanic belts",
+      "Van Allen belts"
+    ],
+    "answer": "Van Allen belts",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Who proposed the idea of continental drift in 1912?",
+    "choices": [
+      "James Hutton",
+      "Alfred Wegener",
+      "Charles Darwin",
+      "Charles Lyell"
+    ],
+    "answer": "Alfred Wegener",
+    "category": "Science & Space"
+  },
+  {
+    "text": "The James Webb Space Telescope mainly observes which kind of light?",
+    "choices": [
+      "Radio",
+      "Infrared",
+      "X-ray",
+      "Ultraviolet"
+    ],
+    "answer": "Infrared",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the chemical name for common table salt?",
+    "choices": [
+      "Calcium carbonate",
+      "Sodium chloride",
+      "Potassium chloride",
+      "Magnesium sulfate"
+    ],
+    "answer": "Sodium chloride",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which physicist's constant relates a photon's energy to its frequency?",
+    "choices": [
+      "Charles-Augustin de Coulomb",
+      "Ludwig Boltzmann",
+      "Amedeo Avogadro",
+      "Max Planck"
+    ],
+    "answer": "Max Planck",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is an atom or molecule with a net electric charge called?",
+    "choices": [
+      "An isomer",
+      "A nucleon",
+      "An ion",
+      "A quark"
+    ],
+    "answer": "An ion",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the process called when a solid turns directly into a gas?",
+    "choices": [
+      "Evaporation",
+      "Sublimation",
+      "Deposition",
+      "Condensation"
+    ],
+    "answer": "Sublimation",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Who was the first human to travel into space?",
+    "choices": [
+      "Yuri Gagarin",
+      "Alan Shepard",
+      "Neil Armstrong",
+      "John Glenn"
+    ],
+    "answer": "Yuri Gagarin",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the SI unit of electric current?",
+    "choices": [
+      "Tesla",
+      "Ampere",
+      "Coulomb",
+      "Volt"
+    ],
+    "answer": "Ampere",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the hardest naturally occurring mineral?",
+    "choices": [
+      "Topaz",
+      "Quartz",
+      "Diamond",
+      "Corundum"
+    ],
+    "answer": "Diamond",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which element has the chemical symbol W?",
+    "choices": [
+      "Titanium",
+      "Xenon",
+      "Tungsten",
+      "Vanadium"
+    ],
+    "answer": "Tungsten",
+    "category": "Science & Space"
+  },
+  {
+    "text": "In Einstein's equation E = mc², what does the c stand for?",
+    "choices": [
+      "Degrees Celsius",
+      "The speed of light",
+      "Electric charge",
+      "The gravitational constant"
+    ],
+    "answer": "The speed of light",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Hurricanes are rated Category 1 to 5 on which scale?",
+    "choices": [
+      "Beaufort scale",
+      "Mercalli scale",
+      "Richter scale",
+      "Saffir-Simpson scale"
+    ],
+    "answer": "Saffir-Simpson scale",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the name of the enormous canyon system on Mars?",
+    "choices": [
+      "Valles Marineris",
+      "Elysium Mons",
+      "Hellas Planitia",
+      "Utopia Planitia"
+    ],
+    "answer": "Valles Marineris",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which acid gives vinegar its sour taste?",
+    "choices": [
+      "Acetic acid",
+      "Sulfuric acid",
+      "Citric acid",
+      "Hydrochloric acid"
+    ],
+    "answer": "Acetic acid",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the name of the largest volcano on Mars?",
+    "choices": [
+      "Olympus Mons",
+      "Valles Marineris",
+      "Tharsis Tholus",
+      "Mauna Kea"
+    ],
+    "answer": "Olympus Mons",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which scale is used in the US to rate tornado strength?",
+    "choices": [
+      "Mercalli scale",
+      "Enhanced Fujita scale",
+      "Mohs scale",
+      "Saffir-Simpson scale"
+    ],
+    "answer": "Enhanced Fujita scale",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is a giant cloud of gas and dust in space, where stars can form, called?",
+    "choices": [
+      "Nebula",
+      "Pulsar",
+      "Comet",
+      "Quasar"
+    ],
+    "answer": "Nebula",
+    "category": "Science & Space"
+  },
+  {
+    "text": "In 2006, Pluto was reclassified as what kind of object?",
+    "choices": [
+      "Asteroid",
+      "Dwarf planet",
+      "Comet",
+      "Moon"
+    ],
+    "answer": "Dwarf planet",
+    "category": "Science & Space"
+  },
+  {
+    "text": "One parsec equals about how many light-years?",
+    "choices": [
+      "0.5",
+      "10",
+      "100",
+      "3.26"
+    ],
+    "answer": "3.26",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the name of the supermassive black hole at the center of the Milky Way?",
+    "choices": [
+      "Sagittarius A*",
+      "Sirius B",
+      "Centaurus A",
+      "Cygnus X-1"
+    ],
+    "answer": "Sagittarius A*",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which planet was discovered in 1846 after its position was predicted mathematically?",
+    "choices": [
+      "Saturn",
+      "Neptune",
+      "Uranus",
+      "Pluto"
+    ],
+    "answer": "Neptune",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What causes the sound of thunder?",
+    "choices": [
+      "Raindrops hitting the ground",
+      "Air expanding rapidly after being heated by lightning",
+      "Clouds colliding with each other",
+      "Wind rushing between clouds"
+    ],
+    "answer": "Air expanding rapidly after being heated by lightning",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which isotope is used in radiocarbon dating?",
+    "choices": [
+      "Carbon-13",
+      "Carbon-14",
+      "Carbon-16",
+      "Carbon-12"
+    ],
+    "answer": "Carbon-14",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which star is the brightest in Earth's night sky?",
+    "choices": [
+      "Polaris",
+      "Betelgeuse",
+      "Sirius",
+      "Vega"
+    ],
+    "answer": "Sirius",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the approximate acceleration due to gravity at Earth's surface?",
+    "choices": [
+      "98 m/s²",
+      "9.8 m/s²",
+      "3.7 m/s²",
+      "1.6 m/s²"
+    ],
+    "answer": "9.8 m/s²",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which NASA program first landed astronauts on the Moon?",
+    "choices": [
+      "Mercury",
+      "Artemis",
+      "Apollo",
+      "Gemini"
+    ],
+    "answer": "Apollo",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which mineral is the softest, rated 1 on the Mohs hardness scale?",
+    "choices": [
+      "Gypsum",
+      "Quartz",
+      "Calcite",
+      "Talc"
+    ],
+    "answer": "Talc",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is a space rock called once it survives its fall and lands on Earth?",
+    "choices": [
+      "Meteor",
+      "Asteroid",
+      "Meteorite",
+      "Comet"
+    ],
+    "answer": "Meteorite",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which physicist proposed in 1913 an atomic model with electrons in fixed orbits?",
+    "choices": [
+      "John Dalton",
+      "J.J. Thomson",
+      "Ernest Rutherford",
+      "Niels Bohr"
+    ],
+    "answer": "Niels Bohr",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is dry ice?",
+    "choices": [
+      "Solid oxygen",
+      "Solid carbon dioxide",
+      "Frozen methane",
+      "Frozen nitrogen"
+    ],
+    "answer": "Solid carbon dioxide",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which gas law says a gas's volume falls as its pressure rises, at constant temperature?",
+    "choices": [
+      "Avogadro's law",
+      "Boyle's law",
+      "Charles's law",
+      "Hooke's law"
+    ],
+    "answer": "Boyle's law",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which thin, wispy, high-altitude clouds are made of ice crystals?",
+    "choices": [
+      "Cumulus",
+      "Nimbostratus",
+      "Cirrus",
+      "Stratus"
+    ],
+    "answer": "Cirrus",
+    "category": "Science & Space"
+  },
+  {
+    "text": "El Niño involves unusually warm surface waters in which ocean?",
+    "choices": [
+      "Atlantic",
+      "Indian",
+      "Pacific",
+      "Arctic"
+    ],
+    "answer": "Pacific",
+    "category": "Science & Space"
+  },
+  {
+    "text": "In 2012, which spacecraft became the first human-made object to reach interstellar space?",
+    "choices": [
+      "Voyager 2",
+      "New Horizons",
+      "Pioneer 10",
+      "Voyager 1"
+    ],
+    "answer": "Voyager 1",
+    "category": "Science & Space"
+  },
+  {
+    "text": "The daytime sky appears blue mainly because of what process?",
+    "choices": [
+      "Rayleigh scattering of sunlight",
+      "Absorption of light by ozone",
+      "Sunlight reflecting off the oceans",
+      "Refraction through ice crystals"
+    ],
+    "answer": "Rayleigh scattering of sunlight",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Earth's inner core is made mostly of which metals?",
+    "choices": [
+      "Iron and nickel",
+      "Lead and zinc",
+      "Silicon and aluminum",
+      "Copper and tin"
+    ],
+    "answer": "Iron and nickel",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the name of the galaxy that contains our solar system?",
+    "choices": [
+      "Whirlpool",
+      "The Milky Way",
+      "Andromeda",
+      "Triangulum"
+    ],
+    "answer": "The Milky Way",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Why does ice float on liquid water?",
+    "choices": [
+      "Ice is denser than liquid water",
+      "Surface tension holds it up",
+      "Ice is less dense than liquid water",
+      "Ice is repelled by water molecules"
+    ],
+    "answer": "Ice is less dense than liquid water",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the approximate value of Avogadro's number?",
+    "choices": [
+      "6.67 × 10^-11",
+      "1.60 × 10^-19",
+      "6.022 × 10^23",
+      "3.00 × 10^8"
+    ],
+    "answer": "6.022 × 10^23",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which type of rock forms when magma or lava cools and hardens?",
+    "choices": [
+      "Igneous",
+      "Sedimentary",
+      "Evaporite",
+      "Metamorphic"
+    ],
+    "answer": "Igneous",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the pH of pure water at 25°C?",
+    "choices": [
+      "0",
+      "5",
+      "14",
+      "7"
+    ],
+    "answer": "7",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the approximate age of Earth?",
+    "choices": [
+      "About 45 billion years",
+      "About 450 million years",
+      "About 13.8 billion years",
+      "About 4.5 billion years"
+    ],
+    "answer": "About 4.5 billion years",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Sunspot activity rises and falls in a cycle lasting roughly how many years?",
+    "choices": [
+      "1",
+      "11",
+      "5",
+      "50"
+    ],
+    "answer": "11",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What was the first United States space station, launched in 1973?",
+    "choices": [
+      "Freedom",
+      "Skylab",
+      "Salyut 1",
+      "Spacelab"
+    ],
+    "answer": "Skylab",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which space shuttle flew the first shuttle mission into space, in 1981?",
+    "choices": [
+      "Enterprise",
+      "Discovery",
+      "Columbia",
+      "Challenger"
+    ],
+    "answer": "Columbia",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which planet has the highest average surface temperature?",
+    "choices": [
+      "Mercury",
+      "Venus",
+      "Jupiter",
+      "Mars"
+    ],
+    "answer": "Venus",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which astronomer discovered Uranus in 1781?",
+    "choices": [
+      "Galileo Galilei",
+      "Johannes Kepler",
+      "William Herschel",
+      "Tycho Brahe"
+    ],
+    "answer": "William Herschel",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What force opposes motion between two surfaces that are touching?",
+    "choices": [
+      "Gravity",
+      "Inertia",
+      "Momentum",
+      "Friction"
+    ],
+    "answer": "Friction",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the chemical symbol for potassium?",
+    "choices": [
+      "K",
+      "P",
+      "Po",
+      "Pt"
+    ],
+    "answer": "K",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What was the supercontinent that held nearly all landmasses about 250 million years ago?",
+    "choices": [
+      "Rodinia",
+      "Gondwana",
+      "Pangaea",
+      "Laurasia"
+    ],
+    "answer": "Pangaea",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Who formulated the three laws of motion published in 1687?",
+    "choices": [
+      "Johannes Kepler",
+      "Isaac Newton",
+      "Galileo Galilei",
+      "Albert Einstein"
+    ],
+    "answer": "Isaac Newton",
+    "category": "Science & Space"
+  },
+  {
+    "text": "About how fast does sound travel through air at room temperature?",
+    "choices": [
+      "About 343 meters per second",
+      "About 34 meters per second",
+      "About 3,430 meters per second",
+      "About 30,000 meters per second"
+    ],
+    "answer": "About 343 meters per second",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the most abundant element in the universe?",
+    "choices": [
+      "Carbon",
+      "Hydrogen",
+      "Oxygen",
+      "Helium"
+    ],
+    "answer": "Hydrogen",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Why do we always see the same side of the Moon from Earth?",
+    "choices": [
+      "The far side never receives sunlight",
+      "Earth's shadow hides the far side",
+      "It is tidally locked to Earth",
+      "It does not rotate at all"
+    ],
+    "answer": "It is tidally locked to Earth",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the boundary around a black hole beyond which nothing can escape?",
+    "choices": [
+      "Singularity",
+      "Photon sphere",
+      "Event horizon",
+      "Accretion disk"
+    ],
+    "answer": "Event horizon",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which nonmetal element is a liquid at room temperature?",
+    "choices": [
+      "Iodine",
+      "Fluorine",
+      "Chlorine",
+      "Bromine"
+    ],
+    "answer": "Bromine",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Approximately how fast does light travel in a vacuum?",
+    "choices": [
+      "About 300,000 km per second",
+      "About 150,000 km per second",
+      "About 3,000,000 km per second",
+      "About 30,000 km per second"
+    ],
+    "answer": "About 300,000 km per second",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the approximate age of the universe?",
+    "choices": [
+      "About 2 billion years",
+      "About 500 million years",
+      "About 13.8 billion years",
+      "About 100 billion years"
+    ],
+    "answer": "About 13.8 billion years",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which scientist developed the general theory of relativity?",
+    "choices": [
+      "Isaac Newton",
+      "Albert Einstein",
+      "James Clerk Maxwell",
+      "Niels Bohr"
+    ],
+    "answer": "Albert Einstein",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which planet is famous for the giant storm called the Great Red Spot?",
+    "choices": [
+      "Mars",
+      "Jupiter",
+      "Venus",
+      "Neptune"
+    ],
+    "answer": "Jupiter",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which NASA spacecraft flew past Pluto in 2015?",
+    "choices": [
+      "New Horizons",
+      "Juno",
+      "Voyager 2",
+      "Cassini"
+    ],
+    "answer": "New Horizons",
+    "category": "Science & Space"
+  },
+  {
+    "text": "In which layer of the atmosphere does nearly all weather occur?",
+    "choices": [
+      "Mesosphere",
+      "Stratosphere",
+      "Thermosphere",
+      "Troposphere"
+    ],
+    "answer": "Troposphere",
+    "category": "Science & Space"
+  },
+  {
+    "text": "How many astronauts flew aboard each NASA Gemini mission?",
+    "choices": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "answer": "2",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the fast, narrow band of wind high in the atmosphere called?",
+    "choices": [
+      "Monsoon",
+      "Trade wind",
+      "Jet stream",
+      "Gulf Stream"
+    ],
+    "answer": "Jet stream",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What was the first rover NASA landed on Mars, in 1997?",
+    "choices": [
+      "Opportunity",
+      "Curiosity",
+      "Spirit",
+      "Sojourner"
+    ],
+    "answer": "Sojourner",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What causes the aurora borealis (Northern Lights)?",
+    "choices": [
+      "Moonlight reflecting off polar ice",
+      "Volcanic ash in the stratosphere",
+      "Lightning in the upper atmosphere",
+      "Charged solar particles hitting the upper atmosphere"
+    ],
+    "answer": "Charged solar particles hitting the upper atmosphere",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which comet broke apart and crashed into Jupiter in 1994?",
+    "choices": [
+      "Shoemaker-Levy 9",
+      "Tempel 1",
+      "Hyakutake",
+      "Hale-Bopp"
+    ],
+    "answer": "Shoemaker-Levy 9",
+    "category": "Science & Space"
+  },
+  {
+    "text": "The Perseid meteor shower peaks in which month?",
+    "choices": [
+      "October",
+      "January",
+      "April",
+      "August"
+    ],
+    "answer": "August",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the outermost solid layer of Earth called?",
+    "choices": [
+      "Mantle",
+      "Asthenosphere",
+      "Crust",
+      "Outer core"
+    ],
+    "answer": "Crust",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the dense central part of an atom called?",
+    "choices": [
+      "Valence shell",
+      "Nucleus",
+      "Electron cloud",
+      "Orbital"
+    ],
+    "answer": "Nucleus",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the chemical symbol for iron?",
+    "choices": [
+      "In",
+      "I",
+      "Fe",
+      "Ir"
+    ],
+    "answer": "Fe",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Nuclear fusion in the Sun's core turns hydrogen into which element?",
+    "choices": [
+      "Carbon",
+      "Lithium",
+      "Helium",
+      "Oxygen"
+    ],
+    "answer": "Helium",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which planet's average density is lower than that of water?",
+    "choices": [
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+    ],
+    "answer": "Saturn",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is a chemical reaction that releases heat called?",
+    "choices": [
+      "Exothermic",
+      "Adiabatic",
+      "Isothermal",
+      "Endothermic"
+    ],
+    "answer": "Exothermic",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the huge explosion of a massive star at the end of its life called?",
+    "choices": [
+      "Protostar",
+      "Supernova",
+      "Red giant",
+      "Brown dwarf"
+    ],
+    "answer": "Supernova",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which subatomic particle carries a negative electric charge?",
+    "choices": [
+      "Positron",
+      "Electron",
+      "Proton",
+      "Neutron"
+    ],
+    "answer": "Electron",
+    "category": "Science & Space"
+  },
+  {
+    "text": "The noble gases make up which group of the periodic table?",
+    "choices": [
+      "Group 2",
+      "Group 1",
+      "Group 18",
+      "Group 17"
+    ],
+    "answer": "Group 18",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is a rapidly spinning neutron star that emits regular beams of radiation called?",
+    "choices": [
+      "Red dwarf",
+      "Brown dwarf",
+      "Quasar",
+      "Pulsar"
+    ],
+    "answer": "Pulsar",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which star is commonly known as the North Star?",
+    "choices": [
+      "Betelgeuse",
+      "Sirius",
+      "Vega",
+      "Polaris"
+    ],
+    "answer": "Polaris",
+    "category": "Science & Space"
+  },
+  {
+    "text": "In the early 1990s, NASA's Magellan probe mapped which planet with radar?",
+    "choices": [
+      "Mars",
+      "Mercury",
+      "Uranus",
+      "Venus"
+    ],
+    "answer": "Venus",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which planet is the only one not named after a Greek or Roman god?",
+    "choices": [
+      "Neptune",
+      "Earth",
+      "Uranus",
+      "Mars"
+    ],
+    "answer": "Earth",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which of Saturn's moons has a thick atmosphere and lakes of liquid methane?",
+    "choices": [
+      "Mimas",
+      "Enceladus",
+      "Titan",
+      "Rhea"
+    ],
+    "answer": "Titan",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Newton's third law says every action has an equal and opposite what?",
+    "choices": [
+      "Reaction",
+      "Acceleration",
+      "Velocity",
+      "Momentum"
+    ],
+    "answer": "Reaction",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What is the point on Earth's surface directly above an earthquake's origin called?",
+    "choices": [
+      "Epicenter",
+      "Fault line",
+      "Hypocenter",
+      "Focus"
+    ],
+    "answer": "Epicenter",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which moon of Saturn sprays jets of water ice from its south pole?",
+    "choices": [
+      "Mimas",
+      "Titan",
+      "Iapetus",
+      "Enceladus"
+    ],
+    "answer": "Enceladus",
+    "category": "Science & Space"
+  },
+  {
+    "text": "Which planet is closest to the Sun?",
+    "choices": [
+      "Venus",
+      "Mars",
+      "Earth",
+      "Mercury"
+    ],
+    "answer": "Mercury",
+    "category": "Science & Space"
+  },
+  {
+    "text": "What causes a solar eclipse?",
+    "choices": [
+      "A dust cloud passing in front of the Sun",
+      "Venus passing in front of the Sun",
+      "The Moon passing between the Sun and Earth",
+      "Earth passing between the Sun and the Moon"
+    ],
+    "answer": "The Moon passing between the Sun and Earth",
+    "category": "Science & Space"
+  }
+]
