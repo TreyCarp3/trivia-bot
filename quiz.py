@@ -1,10 +1,10 @@
-"""Runs one quiz: posts questions, closes each after 5 minutes, announces the results.
+"""Runs one quiz: posts questions, closes each after 15 seconds, announces the results.
 
 Takes a Slack WebClient and an APScheduler scheduler, so it has no import-time
 dependency on either and the message builders can be tested on their own.
 """
 import logging
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 
 import config
 from db import BankExhausted, QuizExists, Store, quarter_for
@@ -17,11 +17,7 @@ def utcnow() -> datetime:
     return datetime.now(timezone.utc)
 
 
-def et_time(dt: datetime) -> str:
-    return dt.astimezone(config.TZ).strftime("%-I:%M %p ET")
-
-
-def question_blocks(quiz_id: int, q: dict, total: int, closes_at: datetime) -> list:
+def question_blocks(quiz_id: int, q: dict, total: int) -> list:
     header = f"*Question {q['position']} of {total}*"
     if q.get("category"):
         header += f"  ·  _{q['category']}_"
@@ -41,7 +37,7 @@ def question_blocks(quiz_id: int, q: dict, total: int, closes_at: datetime) -> l
             ],
         },
         {"type": "context", "elements": [{"type": "mrkdwn", "text":
-            f"{config.POINTS_PER_CORRECT} pts if correct · one try · closes at *{et_time(closes_at)}*"}]},
+            f"⏱️ *{config.ANSWER_SECONDS} seconds* to answer · {config.POINTS_PER_CORRECT} pts if correct · one try"}]},
     ]
 
 
@@ -96,12 +92,14 @@ class TriviaRunner:
         spacing = config.QUESTION_SPACING
         self.client.chat_postMessage(channel=self.channel, text=(
             f"🧠 *Trivia time!* {self.n} questions, {config.POINTS_PER_CORRECT} pts each. "
-            f"You get one try per question, and each one closes 5 minutes after it posts."
+            f"One try per question, and you have {config.ANSWER_SECONDS} seconds to answer each one, so be quick! "
+            f"First question in {int(config.QUESTION_SPACING.total_seconds())} seconds."
         ))
+        now = now + spacing  # brief heads-up so people can get to the channel
         for pos in range(1, self.n + 1):
             self.scheduler.add_job(self.post_question, "date", run_date=now + spacing * (pos - 1),
                                    args=[quiz_id, pos], id=f"trivia-{quiz_id}-post-{pos}",
-                                   misfire_grace_time=120)
+                                   misfire_grace_time=60)
         self.warn_if_low_bank()
 
     def post_question(self, quiz_id: int, pos: int):
@@ -109,9 +107,9 @@ class TriviaRunner:
         posted_at = utcnow()
         closes_at = posted_at + config.ANSWER_WINDOW
         resp = self.client.chat_postMessage(channel=self.channel, text=f"Question {pos}: {q['text']}",
-                                            blocks=question_blocks(quiz_id, q, self.n, closes_at))
+                                            blocks=question_blocks(quiz_id, q, self.n))
         self.store.mark_posted(quiz_id, q["id"], resp["ts"], posted_at, closes_at)
-        self.scheduler.add_job(self.close_question, "date", run_date=closes_at + timedelta(seconds=2),
+        self.scheduler.add_job(self.close_question, "date", run_date=closes_at + config.REVEAL_DELAY,
                                args=[quiz_id, pos], id=f"trivia-{quiz_id}-close-{pos}",
                                misfire_grace_time=600)
 

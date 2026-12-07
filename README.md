@@ -4,8 +4,10 @@ A Slack trivia game that runs Tuesdays and Thursdays at 9:30 AM ET.
 
 ## Rules
 
-- 5 questions per quiz, posted one every 5 minutes: 9:30, 9:35, 9:40, 9:45 and 9:50.
-- Each question closes **5 minutes after it posts**. A late click gets "Time's up."
+- At 9:30:00 the bot posts a heads-up. Then 5 questions post 30 seconds apart: 9:30:30, 9:31:00, 9:31:30,
+  9:32:00 and 9:32:30. The winner and leaderboard post at about 9:32:47.
+- Each question closes **15 seconds after it posts**, so there's no time to look answers up. A late click
+  gets "Time's up." The correct answer is then shown until the next question posts.
 - One try per question. A correct answer is worth **10 pts**. There's no speed bonus.
 - The **daily winner** is whoever has the most points. Tied players are co-winners.
 - The **quarterly tally** builds across quizzes and resets each calendar quarter (Jan–Mar, Apr–Jun, Jul–Sep, Oct–Dec).
@@ -13,7 +15,12 @@ A Slack trivia game that runs Tuesdays and Thursdays at 9:30 AM ET.
   **1,560 questions** (5/day × 2 days/week × 52 weeks × 3 years).
 - No holiday skipping.
 
-To post all five questions at 9:30 instead (all closing at 9:35), set `QUESTION_SPACING_MINUTES=0`.
+To change the timing, set `ANSWER_SECONDS` (default 15) and `QUESTION_SPACING_SECONDS` (default 30). The
+spacing must be at least 5 seconds longer than the answer time, so each answer is revealed before the next
+question posts.
+
+The 15 seconds is measured on the server from the moment Slack confirms the question posted. Someone whose
+Slack app is a second or two slow to show the message gets slightly less time.
 
 ## Files
 
@@ -21,7 +28,7 @@ To post all five questions at 9:30 instead (all closing at 9:35), set `QUESTION_
 |---|---|
 | `app.py` | Slack Bolt app (Socket Mode), button handler, `/trivia` command, Tue/Thu 9:30 ET schedule |
 | `quiz.py` | Runs one quiz: posts each question, closes it, reveals the answer, posts winner and leaderboard |
-| `db.py` | SQLite storage, no-repeat question picking, 5-minute check, scoring |
+| `db.py` | SQLite storage, no-repeat question picking, 15-second deadline check, scoring |
 | `bank.py` | Validate and load question bank files; check years of runway |
 | `config.py` | Rules and schedule; reads secrets from environment variables |
 | `questions/*.json` | Draft question bank: 1,676 questions in 10 categories (3.2 years with no repeats) |
@@ -94,14 +101,14 @@ each letter is the right answer, so you can keep the answers spread across A–D
 python3 -m unittest discover -s tests -v
 ```
 
-The tests use only the Python standard library. They cover the no-repeat rule, the 5-minute window, one try
+The tests use only the Python standard library. They cover the no-repeat rule, the 15-second window, one try
 per question, co-winners, the calendar-quarter reset and a full simulated quiz.
 
 ## Before production
 
-- **Restarts:** scheduled close jobs live in memory. If the app restarts during the 25-minute quiz, answers
-  are still cut off on time (the database enforces the deadline), but that day's reveal and results
-  message won't post. Use APScheduler's SQLAlchemy job store, or run one process only and avoid deploying
-  during 9:30–9:55 Tue/Thu.
+- **Restarts:** scheduled close jobs live in memory. If the app restarts during the 3-minute quiz, answers
+  are still cut off on time (the database enforces the deadline), but that day's remaining questions,
+  reveals and results won't post. Use APScheduler's SQLAlchemy job store, or avoid deploying during
+  9:30–9:35 Tue/Thu.
 - **Database:** SQLite is fine for a single always-on process. Use Postgres if you run more than one instance.
 - **Hosting:** Socket Mode needs one always-on process (a container or VM), with no public URL.

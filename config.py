@@ -17,10 +17,16 @@ DB_PATH = os.environ.get("TRIVIA_DB_PATH", "trivia.db")
 # Game rules
 QUESTIONS_PER_QUIZ = 5
 POINTS_PER_CORRECT = 10
-ANSWER_WINDOW = timedelta(minutes=5)  # each question closes 5 min after it posts
-# Gap between questions: 5 = one question every 5 min (9:30, 9:35 ... 9:50).
-# 0 = all five post at 9:30 and all close at 9:35.
-QUESTION_SPACING = timedelta(minutes=int(os.environ.get("QUESTION_SPACING_MINUTES", "5")))
+# Each question closes this many seconds after it posts. Short on purpose: no time to look answers up.
+ANSWER_SECONDS = int(os.environ.get("ANSWER_SECONDS", "15"))
+ANSWER_WINDOW = timedelta(seconds=ANSWER_SECONDS)
+# Seconds from one question posting to the next. The gap after a question closes is when
+# players see the correct answer. Default 30: questions at 9:30:00, 9:30:30 ... 9:32:00.
+QUESTION_SPACING = timedelta(seconds=int(os.environ.get("QUESTION_SPACING_SECONDS", "30")))
+REVEAL_DELAY = timedelta(seconds=2)  # close + reveal runs this long after the deadline
+if QUESTION_SPACING < ANSWER_WINDOW + REVEAL_DELAY + timedelta(seconds=3):
+    raise SystemExit("QUESTION_SPACING_SECONDS must be at least ANSWER_SECONDS + 5, "
+                     "so each answer is revealed before the next question posts")
 
 # Schedule: Tuesday and Thursday, 9:30 AM ET
 SCHEDULE_DAYS = "tue,thu"

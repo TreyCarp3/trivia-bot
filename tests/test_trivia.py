@@ -50,16 +50,18 @@ class StoreTests(unittest.TestCase):
         with self.assertRaises(db.QuizExists):
             store.create_quiz(date(2026, 1, 6), "C1", 5)
 
-    def test_five_minute_window_and_one_try(self):
+    def test_fifteen_second_window_and_one_try(self):
+        self.assertEqual(config.ANSWER_WINDOW, timedelta(seconds=15))
         store = make_store()
         quiz = store.create_quiz(date(2026, 1, 6), "C1", 5)
         t0 = datetime(2026, 1, 6, 14, 30, tzinfo=UTC)
         q = open_question(store, quiz, 1, t0)
         right, wrong = q["answer_idx"], (q["answer_idx"] + 1) % 4
-        self.assertEqual(store.record_answer(quiz, q["id"], "U1", right, t0 + timedelta(minutes=4, seconds=59)), db.CORRECT)
-        self.assertEqual(store.record_answer(quiz, q["id"], "U1", wrong, t0 + timedelta(minutes=1)), db.DUPLICATE)
-        self.assertEqual(store.record_answer(quiz, q["id"], "U2", wrong, t0 + timedelta(minutes=2)), db.INCORRECT)
-        self.assertEqual(store.record_answer(quiz, q["id"], "U3", right, t0 + timedelta(minutes=5, seconds=1)), db.CLOSED)
+        self.assertEqual(store.record_answer(quiz, q["id"], "U1", right, t0 + timedelta(seconds=14)), db.CORRECT)
+        self.assertEqual(store.record_answer(quiz, q["id"], "U1", wrong, t0 + timedelta(seconds=5)), db.DUPLICATE)
+        self.assertEqual(store.record_answer(quiz, q["id"], "U2", wrong, t0 + timedelta(seconds=15)), db.INCORRECT)
+        self.assertEqual(store.record_answer(quiz, q["id"], "U3", right, t0 + timedelta(seconds=16)), db.CLOSED)
+        self.assertEqual(store.record_answer(quiz, q["id"], "U4", right, t0 + timedelta(minutes=2)), db.CLOSED)
         self.assertEqual(store.question_stats(quiz, q["id"]), (2, 1))
 
     def test_unposted_question_is_not_answerable(self):
@@ -128,9 +130,12 @@ class RunnerTests(unittest.TestCase):
         runner = TriviaRunner(store, client, sched, "C1")
         runner.start_quiz(now=datetime(2026, 12, 8, 14, 30, tzinfo=UTC))  # Tue 9:30 AM ET
         post_times = sorted(j[0] for j in sched.jobs)
-        self.assertEqual([t.astimezone(config.TZ).strftime("%H:%M") for t in post_times],
-                         ["09:30", "09:35", "09:40", "09:45", "09:50"])
+        self.assertEqual([t.astimezone(config.TZ).strftime("%H:%M:%S") for t in post_times],
+                         ["09:30:30", "09:31:00", "09:31:30", "09:32:00", "09:32:30"])
+        self.assertIn("15 seconds", client.posts[0]["text"])
         sched.run_all()
+        question_note = client.posts[1]["blocks"][-1]["elements"][0]["text"]
+        self.assertIn("15 seconds", question_note)
         self.assertEqual(len(client.posts), 1 + 5 + 1)  # intro, 5 questions, results
         self.assertEqual(len(client.updates), 5)  # each question closed and answer revealed
         self.assertIn("No correct answers", client.posts[-1]["text"])

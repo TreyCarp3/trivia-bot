@@ -20,7 +20,7 @@ ANSWER_REPLIES = {
     db.CORRECT: f"✅ Correct! +{config.POINTS_PER_CORRECT} pts",
     db.INCORRECT: "❌ Not quite. The answer is revealed when the question closes.",
     db.DUPLICATE: "You already answered this one. One try per question.",
-    db.CLOSED: "⏰ Time's up. Answers have to come in within 5 minutes of the question posting.",
+    db.CLOSED: f"⏰ Time's up. Answers have to come in within {config.ANSWER_SECONDS} seconds of the question posting.",
     db.UNKNOWN: "That question isn't active.",
 }
 

@@ -33,7 +33,7 @@ CREATE TABLE IF NOT EXISTS quiz_questions (
     position    INTEGER NOT NULL,
     message_ts  TEXT,
     posted_at   TEXT,                   -- UTC ISO time; NULL until posted
-    closes_at   TEXT,                   -- posted_at + 5 minutes
+    closes_at   TEXT,                   -- posted_at + answer window (15 seconds)
     PRIMARY KEY (quiz_id, question_id),
     UNIQUE (quiz_id, position)
 );
